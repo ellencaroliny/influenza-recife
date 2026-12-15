@@ -1,0 +1,4077 @@
+ano,arq,sem,faixa,casos,obitos
+2019,influenza_A_total,15,2 a 4 anos,1,0
+2019,influenza_A_total,17,15 a 49 anos,2,0
+2019,influenza_A_total,17,2 a 4 anos,1,0
+2019,influenza_A_total,18,15 a 49 anos,1,0
+2019,influenza_A_total,18,50 a 64 anos,2,0
+2019,influenza_A_total,18,65 anos ou +,1,0
+2019,influenza_A_total,18,< 2 anos,1,0
+2019,influenza_A_total,19,15 a 49 anos,1,0
+2019,influenza_A_total,19,50 a 64 anos,2,0
+2019,influenza_A_total,19,65 anos ou +,1,0
+2019,influenza_A_total,19,< 2 anos,1,0
+2019,influenza_A_total,20,15 a 49 anos,3,1
+2019,influenza_A_total,20,65 anos ou +,1,0
+2019,influenza_A_total,20,< 2 anos,1,0
+2019,influenza_A_total,21,15 a 49 anos,2,0
+2019,influenza_A_total,21,2 a 4 anos,1,0
+2019,influenza_A_total,21,50 a 64 anos,1,0
+2019,influenza_A_total,21,65 anos ou +,1,0
+2019,influenza_A_total,21,< 2 anos,4,0
+2019,influenza_A_total,22,65 anos ou +,1,0
+2019,influenza_A_total,22,< 2 anos,2,0
+2019,influenza_A_total,24,15 a 49 anos,1,1
+2019,influenza_A_total,26,< 2 anos,1,0
+2019,influenza_A_total,29,< 2 anos,1,0
+2019,influenza_A_total,39,65 anos ou +,1,0
+2019,influenza_B_total,5,< 2 anos,1,0
+2019,influenza_B_total,8,< 2 anos,1,0
+2019,influenza_B_total,11,< 2 anos,1,0
+2019,influenza_B_total,17,< 2 anos,1,0
+2019,influenza_B_total,19,15 a 49 anos,1,0
+2019,influenza_B_total,21,15 a 49 anos,1,0
+2019,influenza_B_total,30,< 2 anos,1,0
+2019,influenza_B_total,33,2 a 4 anos,1,0
+2019,influenza_B_total,36,5 a 14 anos,1,0
+2019,influenza_B_total,36,< 2 anos,1,0
+2019,influenza_B_total,52,< 2 anos,1,0
+2019,influenza_geral,5,< 2 anos,1,0
+2019,influenza_geral,8,< 2 anos,1,0
+2019,influenza_geral,11,< 2 anos,1,0
+2019,influenza_geral,15,2 a 4 anos,1,0
+2019,influenza_geral,17,15 a 49 anos,2,0
+2019,influenza_geral,17,2 a 4 anos,1,0
+2019,influenza_geral,17,< 2 anos,1,0
+2019,influenza_geral,18,15 a 49 anos,1,0
+2019,influenza_geral,18,50 a 64 anos,2,0
+2019,influenza_geral,18,65 anos ou +,1,0
+2019,influenza_geral,18,< 2 anos,1,0
+2019,influenza_geral,19,15 a 49 anos,2,0
+2019,influenza_geral,19,50 a 64 anos,2,0
+2019,influenza_geral,19,65 anos ou +,1,0
+2019,influenza_geral,19,< 2 anos,1,0
+2019,influenza_geral,20,15 a 49 anos,3,1
+2019,influenza_geral,20,65 anos ou +,1,0
+2019,influenza_geral,20,< 2 anos,1,0
+2019,influenza_geral,21,15 a 49 anos,3,0
+2019,influenza_geral,21,2 a 4 anos,1,0
+2019,influenza_geral,21,50 a 64 anos,1,0
+2019,influenza_geral,21,65 anos ou +,1,0
+2019,influenza_geral,21,< 2 anos,4,0
+2019,influenza_geral,22,65 anos ou +,1,0
+2019,influenza_geral,22,< 2 anos,2,0
+2019,influenza_geral,24,15 a 49 anos,1,1
+2019,influenza_geral,26,< 2 anos,1,0
+2019,influenza_geral,29,< 2 anos,1,0
+2019,influenza_geral,30,< 2 anos,1,0
+2019,influenza_geral,33,2 a 4 anos,1,0
+2019,influenza_geral,36,5 a 14 anos,1,0
+2019,influenza_geral,36,< 2 anos,1,0
+2019,influenza_geral,39,65 anos ou +,1,0
+2019,influenza_geral,52,< 2 anos,1,0
+2019,influenza_h1n1,15,2 a 4 anos,1,0
+2019,influenza_h1n1,17,15 a 49 anos,2,0
+2019,influenza_h1n1,17,2 a 4 anos,1,0
+2019,influenza_h1n1,18,15 a 49 anos,1,0
+2019,influenza_h1n1,18,50 a 64 anos,2,0
+2019,influenza_h1n1,18,< 2 anos,1,0
+2019,influenza_h1n1,19,50 a 64 anos,1,0
+2019,influenza_h1n1,19,65 anos ou +,1,0
+2019,influenza_h1n1,20,15 a 49 anos,3,1
+2019,influenza_h1n1,20,65 anos ou +,1,0
+2019,influenza_h1n1,20,< 2 anos,1,0
+2019,influenza_h1n1,21,15 a 49 anos,2,0
+2019,influenza_h1n1,21,50 a 64 anos,1,0
+2019,influenza_h1n1,21,< 2 anos,4,0
+2019,influenza_h1n1,22,65 anos ou +,1,0
+2019,influenza_h1n1,22,< 2 anos,2,0
+2019,influenza_h1n1,24,15 a 49 anos,1,1
+2019,influenza_h1n1,26,< 2 anos,1,0
+2019,influenza_h1n1,29,< 2 anos,1,0
+2019,influenza_h3n2,18,65 anos ou +,1,0
+2019,influenza_h3n2,19,15 a 49 anos,1,0
+2019,influenza_h3n2,19,50 a 64 anos,1,0
+2019,influenza_h3n2,19,< 2 anos,1,0
+2019,influenza_h3n2,21,2 a 4 anos,1,0
+2019,influenza_h3n2,39,65 anos ou +,1,0
+2019,srag_total,1,2 a 4 anos,3,0
+2019,srag_total,1,< 2 anos,9,0
+2019,srag_total,1,Sem informação,1,0
+2019,srag_total,2,15 a 49 anos,1,0
+2019,srag_total,2,2 a 4 anos,2,0
+2019,srag_total,2,< 2 anos,6,0
+2019,srag_total,3,2 a 4 anos,2,0
+2019,srag_total,3,< 2 anos,8,0
+2019,srag_total,3,Sem informação,2,0
+2019,srag_total,4,2 a 4 anos,3,0
+2019,srag_total,4,5 a 14 anos,2,0
+2019,srag_total,4,50 a 64 anos,1,0
+2019,srag_total,4,65 anos ou +,1,0
+2019,srag_total,4,< 2 anos,9,0
+2019,srag_total,4,Sem informação,1,0
+2019,srag_total,5,65 anos ou +,1,0
+2019,srag_total,5,< 2 anos,12,0
+2019,srag_total,6,2 a 4 anos,2,0
+2019,srag_total,6,5 a 14 anos,1,0
+2019,srag_total,6,< 2 anos,14,0
+2019,srag_total,7,15 a 49 anos,1,0
+2019,srag_total,7,2 a 4 anos,7,0
+2019,srag_total,7,5 a 14 anos,1,0
+2019,srag_total,7,65 anos ou +,1,0
+2019,srag_total,7,< 2 anos,27,0
+2019,srag_total,8,2 a 4 anos,8,0
+2019,srag_total,8,5 a 14 anos,1,0
+2019,srag_total,8,50 a 64 anos,2,0
+2019,srag_total,8,65 anos ou +,1,0
+2019,srag_total,8,< 2 anos,30,0
+2019,srag_total,9,15 a 49 anos,2,0
+2019,srag_total,9,2 a 4 anos,4,0
+2019,srag_total,9,5 a 14 anos,1,0
+2019,srag_total,9,65 anos ou +,2,0
+2019,srag_total,9,< 2 anos,26,1
+2019,srag_total,10,15 a 49 anos,2,0
+2019,srag_total,10,2 a 4 anos,6,0
+2019,srag_total,10,50 a 64 anos,1,0
+2019,srag_total,10,65 anos ou +,3,0
+2019,srag_total,10,< 2 anos,35,0
+2019,srag_total,11,15 a 49 anos,1,0
+2019,srag_total,11,5 a 14 anos,2,0
+2019,srag_total,11,65 anos ou +,1,0
+2019,srag_total,11,< 2 anos,28,0
+2019,srag_total,12,15 a 49 anos,1,0
+2019,srag_total,12,2 a 4 anos,5,0
+2019,srag_total,12,5 a 14 anos,2,0
+2019,srag_total,12,65 anos ou +,3,0
+2019,srag_total,12,< 2 anos,17,0
+2019,srag_total,13,15 a 49 anos,1,0
+2019,srag_total,13,2 a 4 anos,3,0
+2019,srag_total,13,5 a 14 anos,2,0
+2019,srag_total,13,< 2 anos,17,0
+2019,srag_total,14,15 a 49 anos,1,0
+2019,srag_total,14,5 a 14 anos,1,0
+2019,srag_total,14,65 anos ou +,1,0
+2019,srag_total,14,< 2 anos,16,0
+2019,srag_total,14,Sem informação,2,0
+2019,srag_total,15,15 a 49 anos,1,0
+2019,srag_total,15,2 a 4 anos,5,0
+2019,srag_total,15,< 2 anos,14,0
+2019,srag_total,16,15 a 49 anos,3,1
+2019,srag_total,16,2 a 4 anos,1,0
+2019,srag_total,16,< 2 anos,6,0
+2019,srag_total,16,Sem informação,1,0
+2019,srag_total,17,15 a 49 anos,4,0
+2019,srag_total,17,2 a 4 anos,3,0
+2019,srag_total,17,65 anos ou +,2,0
+2019,srag_total,17,< 2 anos,7,0
+2019,srag_total,18,15 a 49 anos,2,0
+2019,srag_total,18,2 a 4 anos,1,0
+2019,srag_total,18,5 a 14 anos,4,0
+2019,srag_total,18,50 a 64 anos,2,0
+2019,srag_total,18,65 anos ou +,3,0
+2019,srag_total,18,< 2 anos,9,0
+2019,srag_total,19,15 a 49 anos,3,0
+2019,srag_total,19,2 a 4 anos,3,0
+2019,srag_total,19,50 a 64 anos,2,0
+2019,srag_total,19,65 anos ou +,1,0
+2019,srag_total,19,< 2 anos,4,0
+2019,srag_total,20,15 a 49 anos,3,1
+2019,srag_total,20,2 a 4 anos,2,0
+2019,srag_total,20,50 a 64 anos,1,0
+2019,srag_total,20,65 anos ou +,2,0
+2019,srag_total,20,< 2 anos,9,0
+2019,srag_total,21,15 a 49 anos,6,1
+2019,srag_total,21,2 a 4 anos,2,0
+2019,srag_total,21,5 a 14 anos,1,0
+2019,srag_total,21,50 a 64 anos,1,0
+2019,srag_total,21,65 anos ou +,2,0
+2019,srag_total,21,< 2 anos,6,0
+2019,srag_total,22,15 a 49 anos,1,0
+2019,srag_total,22,2 a 4 anos,2,0
+2019,srag_total,22,5 a 14 anos,1,0
+2019,srag_total,22,65 anos ou +,3,0
+2019,srag_total,22,< 2 anos,8,0
+2019,srag_total,23,15 a 49 anos,2,0
+2019,srag_total,23,2 a 4 anos,2,0
+2019,srag_total,23,< 2 anos,8,1
+2019,srag_total,24,15 a 49 anos,2,1
+2019,srag_total,24,2 a 4 anos,1,0
+2019,srag_total,24,5 a 14 anos,2,0
+2019,srag_total,24,65 anos ou +,2,0
+2019,srag_total,24,< 2 anos,8,0
+2019,srag_total,24,Sem informação,1,0
+2019,srag_total,25,15 a 49 anos,2,0
+2019,srag_total,25,5 a 14 anos,1,0
+2019,srag_total,25,50 a 64 anos,1,0
+2019,srag_total,25,< 2 anos,8,0
+2019,srag_total,26,15 a 49 anos,1,0
+2019,srag_total,26,2 a 4 anos,1,0
+2019,srag_total,26,5 a 14 anos,1,0
+2019,srag_total,26,50 a 64 anos,3,0
+2019,srag_total,26,65 anos ou +,1,0
+2019,srag_total,26,< 2 anos,10,1
+2019,srag_total,27,2 a 4 anos,1,0
+2019,srag_total,27,65 anos ou +,1,0
+2019,srag_total,27,< 2 anos,9,0
+2019,srag_total,28,15 a 49 anos,4,0
+2019,srag_total,28,2 a 4 anos,3,0
+2019,srag_total,28,5 a 14 anos,1,0
+2019,srag_total,28,65 anos ou +,3,1
+2019,srag_total,28,< 2 anos,6,0
+2019,srag_total,29,15 a 49 anos,1,0
+2019,srag_total,29,2 a 4 anos,2,0
+2019,srag_total,29,5 a 14 anos,1,1
+2019,srag_total,29,65 anos ou +,1,0
+2019,srag_total,29,< 2 anos,9,0
+2019,srag_total,29,Sem informação,1,0
+2019,srag_total,30,2 a 4 anos,2,0
+2019,srag_total,30,5 a 14 anos,2,0
+2019,srag_total,30,< 2 anos,4,0
+2019,srag_total,31,2 a 4 anos,2,0
+2019,srag_total,31,5 a 14 anos,1,0
+2019,srag_total,31,< 2 anos,10,0
+2019,srag_total,31,Sem informação,1,0
+2019,srag_total,32,15 a 49 anos,1,0
+2019,srag_total,32,2 a 4 anos,3,0
+2019,srag_total,32,5 a 14 anos,2,0
+2019,srag_total,32,< 2 anos,11,0
+2019,srag_total,32,Sem informação,1,0
+2019,srag_total,33,2 a 4 anos,6,0
+2019,srag_total,33,5 a 14 anos,1,0
+2019,srag_total,33,50 a 64 anos,1,0
+2019,srag_total,33,65 anos ou +,1,0
+2019,srag_total,33,< 2 anos,7,0
+2019,srag_total,33,Sem informação,4,0
+2019,srag_total,34,15 a 49 anos,2,0
+2019,srag_total,34,2 a 4 anos,1,0
+2019,srag_total,34,< 2 anos,9,0
+2019,srag_total,35,15 a 49 anos,2,0
+2019,srag_total,35,2 a 4 anos,2,0
+2019,srag_total,35,5 a 14 anos,1,0
+2019,srag_total,35,65 anos ou +,4,0
+2019,srag_total,35,< 2 anos,12,0
+2019,srag_total,35,Sem informação,1,0
+2019,srag_total,36,15 a 49 anos,2,0
+2019,srag_total,36,5 a 14 anos,3,0
+2019,srag_total,36,65 anos ou +,3,0
+2019,srag_total,36,< 2 anos,9,0
+2019,srag_total,37,15 a 49 anos,1,0
+2019,srag_total,37,2 a 4 anos,2,0
+2019,srag_total,37,< 2 anos,8,0
+2019,srag_total,38,2 a 4 anos,4,0
+2019,srag_total,38,5 a 14 anos,5,0
+2019,srag_total,38,50 a 64 anos,1,0
+2019,srag_total,38,< 2 anos,10,0
+2019,srag_total,39,2 a 4 anos,2,0
+2019,srag_total,39,5 a 14 anos,2,0
+2019,srag_total,39,50 a 64 anos,1,0
+2019,srag_total,39,65 anos ou +,1,0
+2019,srag_total,39,< 2 anos,10,0
+2019,srag_total,40,2 a 4 anos,3,0
+2019,srag_total,40,50 a 64 anos,1,0
+2019,srag_total,40,< 2 anos,5,0
+2019,srag_total,41,15 a 49 anos,2,0
+2019,srag_total,41,2 a 4 anos,2,0
+2019,srag_total,41,65 anos ou +,2,0
+2019,srag_total,41,< 2 anos,11,0
+2019,srag_total,42,2 a 4 anos,3,0
+2019,srag_total,42,< 2 anos,9,0
+2019,srag_total,42,Sem informação,1,0
+2019,srag_total,43,15 a 49 anos,2,0
+2019,srag_total,43,2 a 4 anos,1,0
+2019,srag_total,43,50 a 64 anos,2,0
+2019,srag_total,43,< 2 anos,7,0
+2019,srag_total,44,15 a 49 anos,1,0
+2019,srag_total,44,2 a 4 anos,1,0
+2019,srag_total,44,5 a 14 anos,1,0
+2019,srag_total,44,< 2 anos,6,0
+2019,srag_total,45,2 a 4 anos,3,0
+2019,srag_total,45,5 a 14 anos,5,0
+2019,srag_total,45,65 anos ou +,2,0
+2019,srag_total,45,< 2 anos,11,0
+2019,srag_total,46,15 a 49 anos,1,0
+2019,srag_total,46,2 a 4 anos,3,0
+2019,srag_total,46,5 a 14 anos,2,0
+2019,srag_total,46,< 2 anos,16,1
+2019,srag_total,47,2 a 4 anos,6,1
+2019,srag_total,47,5 a 14 anos,1,0
+2019,srag_total,47,50 a 64 anos,1,0
+2019,srag_total,47,65 anos ou +,2,0
+2019,srag_total,47,< 2 anos,12,0
+2019,srag_total,48,5 a 14 anos,2,0
+2019,srag_total,48,< 2 anos,14,1
+2019,srag_total,49,15 a 49 anos,1,0
+2019,srag_total,49,2 a 4 anos,1,0
+2019,srag_total,49,5 a 14 anos,2,0
+2019,srag_total,49,< 2 anos,12,0
+2019,srag_total,50,2 a 4 anos,1,0
+2019,srag_total,50,5 a 14 anos,1,0
+2019,srag_total,50,50 a 64 anos,1,0
+2019,srag_total,50,< 2 anos,6,0
+2019,srag_total,51,2 a 4 anos,2,1
+2019,srag_total,51,50 a 64 anos,1,0
+2019,srag_total,51,< 2 anos,6,0
+2019,srag_total,52,15 a 49 anos,1,0
+2019,srag_total,52,2 a 4 anos,1,0
+2019,srag_total,52,5 a 14 anos,1,0
+2019,srag_total,52,65 anos ou +,1,0
+2019,srag_total,52,< 2 anos,5,0
+2019,vsr,9,< 2 anos,1,0
+2019,vsr,13,< 2 anos,1,0
+2020,influenza_A_total,8,5 a 14 anos,1,0
+2020,influenza_A_total,9,15 a 49 anos,3,0
+2020,influenza_A_total,9,5 a 14 anos,1,0
+2020,influenza_A_total,10,15 a 49 anos,1,0
+2020,influenza_A_total,10,2 a 4 anos,2,0
+2020,influenza_A_total,10,50 a 64 anos,2,0
+2020,influenza_A_total,11,15 a 49 anos,6,1
+2020,influenza_A_total,11,50 a 64 anos,1,0
+2020,influenza_A_total,11,65 anos ou +,1,0
+2020,influenza_A_total,11,Sem informação,1,0
+2020,influenza_A_total,12,15 a 49 anos,6,0
+2020,influenza_A_total,12,2 a 4 anos,3,0
+2020,influenza_A_total,12,5 a 14 anos,3,0
+2020,influenza_A_total,12,50 a 64 anos,5,0
+2020,influenza_A_total,12,65 anos ou +,6,1
+2020,influenza_A_total,12,< 2 anos,2,0
+2020,influenza_A_total,12,Sem informação,1,0
+2020,influenza_A_total,13,15 a 49 anos,3,0
+2020,influenza_A_total,13,5 a 14 anos,1,0
+2020,influenza_A_total,13,50 a 64 anos,2,0
+2020,influenza_A_total,13,65 anos ou +,4,1
+2020,influenza_A_total,14,50 a 64 anos,1,0
+2020,influenza_A_total,14,65 anos ou +,1,1
+2020,influenza_A_total,14,< 2 anos,1,0
+2020,influenza_A_total,15,15 a 49 anos,2,0
+2020,influenza_A_total,15,< 2 anos,1,0
+2020,influenza_A_total,16,50 a 64 anos,1,0
+2020,influenza_A_total,16,< 2 anos,1,0
+2020,influenza_A_total,17,50 a 64 anos,1,1
+2020,influenza_B_total,5,< 2 anos,1,0
+2020,influenza_B_total,6,< 2 anos,1,0
+2020,influenza_B_total,7,< 2 anos,1,1
+2020,influenza_B_total,9,15 a 49 anos,1,0
+2020,influenza_B_total,11,15 a 49 anos,2,1
+2020,influenza_B_total,11,< 2 anos,1,0
+2020,influenza_B_total,12,15 a 49 anos,2,0
+2020,influenza_B_total,12,2 a 4 anos,1,0
+2020,influenza_B_total,12,50 a 64 anos,1,0
+2020,influenza_B_total,13,15 a 49 anos,2,0
+2020,influenza_B_total,13,5 a 14 anos,1,1
+2020,influenza_B_total,13,50 a 64 anos,1,0
+2020,influenza_B_total,14,15 a 49 anos,1,0
+2020,influenza_geral,5,< 2 anos,1,0
+2020,influenza_geral,6,< 2 anos,1,0
+2020,influenza_geral,7,< 2 anos,1,1
+2020,influenza_geral,8,5 a 14 anos,1,0
+2020,influenza_geral,9,15 a 49 anos,4,0
+2020,influenza_geral,9,5 a 14 anos,1,0
+2020,influenza_geral,10,15 a 49 anos,1,0
+2020,influenza_geral,10,2 a 4 anos,2,0
+2020,influenza_geral,10,50 a 64 anos,2,0
+2020,influenza_geral,11,15 a 49 anos,8,2
+2020,influenza_geral,11,50 a 64 anos,1,0
+2020,influenza_geral,11,65 anos ou +,1,0
+2020,influenza_geral,11,< 2 anos,1,0
+2020,influenza_geral,11,Sem informação,1,0
+2020,influenza_geral,12,15 a 49 anos,8,0
+2020,influenza_geral,12,2 a 4 anos,4,0
+2020,influenza_geral,12,5 a 14 anos,3,0
+2020,influenza_geral,12,50 a 64 anos,6,0
+2020,influenza_geral,12,65 anos ou +,6,3
+2020,influenza_geral,12,< 2 anos,2,0
+2020,influenza_geral,12,Sem informação,1,0
+2020,influenza_geral,13,15 a 49 anos,5,0
+2020,influenza_geral,13,5 a 14 anos,2,1
+2020,influenza_geral,13,50 a 64 anos,3,0
+2020,influenza_geral,13,65 anos ou +,4,1
+2020,influenza_geral,14,15 a 49 anos,1,0
+2020,influenza_geral,14,50 a 64 anos,1,0
+2020,influenza_geral,14,65 anos ou +,1,1
+2020,influenza_geral,14,< 2 anos,1,0
+2020,influenza_geral,15,15 a 49 anos,2,0
+2020,influenza_geral,15,< 2 anos,1,0
+2020,influenza_geral,16,50 a 64 anos,1,1
+2020,influenza_geral,16,< 2 anos,1,0
+2020,influenza_geral,17,50 a 64 anos,1,1
+2020,influenza_h1n1,9,15 a 49 anos,3,0
+2020,influenza_h1n1,9,5 a 14 anos,1,0
+2020,influenza_h1n1,10,15 a 49 anos,1,0
+2020,influenza_h1n1,10,2 a 4 anos,1,0
+2020,influenza_h1n1,10,50 a 64 anos,2,0
+2020,influenza_h1n1,11,15 a 49 anos,4,1
+2020,influenza_h1n1,11,65 anos ou +,1,0
+2020,influenza_h1n1,12,15 a 49 anos,1,0
+2020,influenza_h1n1,12,5 a 14 anos,1,0
+2020,influenza_h1n1,12,65 anos ou +,2,0
+2020,influenza_h3n2,13,65 anos ou +,1,1
+2020,influenza_h3n2,17,50 a 64 anos,1,1
+2020,srag_total,1,15 a 49 anos,2,0
+2020,srag_total,1,2 a 4 anos,1,0
+2020,srag_total,1,5 a 14 anos,1,0
+2020,srag_total,1,65 anos ou +,1,0
+2020,srag_total,1,< 2 anos,2,0
+2020,srag_total,2,2 a 4 anos,2,0
+2020,srag_total,2,5 a 14 anos,2,0
+2020,srag_total,2,50 a 64 anos,2,0
+2020,srag_total,2,< 2 anos,2,0
+2020,srag_total,3,15 a 49 anos,1,0
+2020,srag_total,3,2 a 4 anos,1,0
+2020,srag_total,3,5 a 14 anos,2,0
+2020,srag_total,3,50 a 64 anos,1,1
+2020,srag_total,3,< 2 anos,4,0
+2020,srag_total,4,2 a 4 anos,1,0
+2020,srag_total,4,65 anos ou +,1,0
+2020,srag_total,4,< 2 anos,2,0
+2020,srag_total,4,Sem informação,1,0
+2020,srag_total,5,2 a 4 anos,2,1
+2020,srag_total,5,65 anos ou +,3,0
+2020,srag_total,5,< 2 anos,3,0
+2020,srag_total,6,2 a 4 anos,1,0
+2020,srag_total,6,5 a 14 anos,3,0
+2020,srag_total,6,50 a 64 anos,2,0
+2020,srag_total,6,65 anos ou +,1,1
+2020,srag_total,6,< 2 anos,3,0
+2020,srag_total,7,65 anos ou +,1,0
+2020,srag_total,7,< 2 anos,6,1
+2020,srag_total,8,15 a 49 anos,3,0
+2020,srag_total,8,2 a 4 anos,1,0
+2020,srag_total,8,5 a 14 anos,2,0
+2020,srag_total,8,50 a 64 anos,3,1
+2020,srag_total,8,< 2 anos,5,0
+2020,srag_total,9,15 a 49 anos,9,0
+2020,srag_total,9,2 a 4 anos,2,0
+2020,srag_total,9,5 a 14 anos,2,0
+2020,srag_total,9,50 a 64 anos,1,0
+2020,srag_total,9,< 2 anos,3,0
+2020,srag_total,9,Sem informação,1,0
+2020,srag_total,10,15 a 49 anos,6,0
+2020,srag_total,10,2 a 4 anos,2,0
+2020,srag_total,10,50 a 64 anos,3,0
+2020,srag_total,10,65 anos ou +,3,1
+2020,srag_total,10,< 2 anos,12,0
+2020,srag_total,11,15 a 49 anos,31,2
+2020,srag_total,11,2 a 4 anos,6,0
+2020,srag_total,11,5 a 14 anos,3,0
+2020,srag_total,11,50 a 64 anos,9,0
+2020,srag_total,11,65 anos ou +,4,1
+2020,srag_total,11,< 2 anos,6,0
+2020,srag_total,11,Sem informação,1,0
+2020,srag_total,12,15 a 49 anos,62,2
+2020,srag_total,12,2 a 4 anos,12,0
+2020,srag_total,12,5 a 14 anos,10,0
+2020,srag_total,12,50 a 64 anos,40,9
+2020,srag_total,12,65 anos ou +,47,22
+2020,srag_total,12,< 2 anos,10,0
+2020,srag_total,12,Sem informação,5,0
+2020,srag_total,13,15 a 49 anos,44,3
+2020,srag_total,13,2 a 4 anos,3,0
+2020,srag_total,13,5 a 14 anos,4,1
+2020,srag_total,13,50 a 64 anos,39,10
+2020,srag_total,13,65 anos ou +,49,28
+2020,srag_total,13,< 2 anos,7,0
+2020,srag_total,13,Sem informação,11,1
+2020,srag_total,14,15 a 49 anos,86,14
+2020,srag_total,14,2 a 4 anos,1,0
+2020,srag_total,14,5 a 14 anos,5,0
+2020,srag_total,14,50 a 64 anos,61,19
+2020,srag_total,14,65 anos ou +,72,47
+2020,srag_total,14,< 2 anos,7,1
+2020,srag_total,14,Sem informação,18,1
+2020,srag_total,15,15 a 49 anos,169,22
+2020,srag_total,15,2 a 4 anos,3,0
+2020,srag_total,15,5 a 14 anos,2,0
+2020,srag_total,15,50 a 64 anos,121,38
+2020,srag_total,15,65 anos ou +,142,96
+2020,srag_total,15,< 2 anos,15,1
+2020,srag_total,15,Sem informação,13,7
+2020,srag_total,16,15 a 49 anos,162,13
+2020,srag_total,16,2 a 4 anos,4,0
+2020,srag_total,16,5 a 14 anos,3,0
+2020,srag_total,16,50 a 64 anos,178,57
+2020,srag_total,16,65 anos ou +,196,135
+2020,srag_total,16,< 2 anos,11,0
+2020,srag_total,16,Sem informação,10,2
+2020,srag_total,17,15 a 49 anos,215,34
+2020,srag_total,17,2 a 4 anos,1,0
+2020,srag_total,17,5 a 14 anos,3,0
+2020,srag_total,17,50 a 64 anos,214,82
+2020,srag_total,17,65 anos ou +,251,137
+2020,srag_total,17,< 2 anos,8,2
+2020,srag_total,17,Sem informação,7,1
+2020,srag_total,18,15 a 49 anos,166,34
+2020,srag_total,18,2 a 4 anos,1,0
+2020,srag_total,18,50 a 64 anos,212,83
+2020,srag_total,18,65 anos ou +,286,158
+2020,srag_total,18,< 2 anos,6,2
+2020,srag_total,18,Sem informação,4,2
+2020,srag_total,19,15 a 49 anos,142,31
+2020,srag_total,19,2 a 4 anos,3,1
+2020,srag_total,19,5 a 14 anos,2,1
+2020,srag_total,19,50 a 64 anos,152,52
+2020,srag_total,19,65 anos ou +,295,174
+2020,srag_total,19,< 2 anos,4,1
+2020,srag_total,19,Sem informação,1,0
+2020,srag_total,20,15 a 49 anos,132,18
+2020,srag_total,20,2 a 4 anos,2,0
+2020,srag_total,20,5 a 14 anos,2,0
+2020,srag_total,20,50 a 64 anos,158,59
+2020,srag_total,20,65 anos ou +,271,148
+2020,srag_total,20,< 2 anos,6,0
+2020,srag_total,21,15 a 49 anos,109,15
+2020,srag_total,21,50 a 64 anos,100,38
+2020,srag_total,21,65 anos ou +,178,98
+2020,srag_total,21,< 2 anos,5,0
+2020,srag_total,21,Sem informação,4,2
+2020,srag_total,22,15 a 49 anos,77,9
+2020,srag_total,22,2 a 4 anos,2,0
+2020,srag_total,22,5 a 14 anos,3,0
+2020,srag_total,22,50 a 64 anos,90,33
+2020,srag_total,22,65 anos ou +,167,82
+2020,srag_total,22,< 2 anos,3,1
+2020,srag_total,22,Sem informação,3,2
+2020,srag_total,23,15 a 49 anos,64,10
+2020,srag_total,23,5 a 14 anos,3,0
+2020,srag_total,23,50 a 64 anos,79,25
+2020,srag_total,23,65 anos ou +,127,55
+2020,srag_total,23,< 2 anos,6,0
+2020,srag_total,23,Sem informação,1,1
+2020,srag_total,24,15 a 49 anos,43,3
+2020,srag_total,24,5 a 14 anos,1,0
+2020,srag_total,24,50 a 64 anos,58,18
+2020,srag_total,24,65 anos ou +,87,34
+2020,srag_total,24,< 2 anos,6,0
+2020,srag_total,25,15 a 49 anos,47,7
+2020,srag_total,25,2 a 4 anos,2,0
+2020,srag_total,25,5 a 14 anos,5,0
+2020,srag_total,25,50 a 64 anos,42,11
+2020,srag_total,25,65 anos ou +,64,29
+2020,srag_total,25,< 2 anos,5,0
+2020,srag_total,26,15 a 49 anos,32,4
+2020,srag_total,26,5 a 14 anos,2,0
+2020,srag_total,26,50 a 64 anos,39,13
+2020,srag_total,26,65 anos ou +,52,22
+2020,srag_total,26,< 2 anos,4,0
+2020,srag_total,27,15 a 49 anos,32,2
+2020,srag_total,27,2 a 4 anos,4,0
+2020,srag_total,27,5 a 14 anos,4,0
+2020,srag_total,27,50 a 64 anos,47,13
+2020,srag_total,27,65 anos ou +,70,37
+2020,srag_total,27,< 2 anos,6,0
+2020,srag_total,28,15 a 49 anos,36,8
+2020,srag_total,28,2 a 4 anos,1,0
+2020,srag_total,28,5 a 14 anos,8,0
+2020,srag_total,28,50 a 64 anos,39,12
+2020,srag_total,28,65 anos ou +,80,33
+2020,srag_total,28,< 2 anos,7,0
+2020,srag_total,28,Sem informação,1,0
+2020,srag_total,29,15 a 49 anos,37,6
+2020,srag_total,29,2 a 4 anos,7,0
+2020,srag_total,29,5 a 14 anos,5,0
+2020,srag_total,29,50 a 64 anos,35,7
+2020,srag_total,29,65 anos ou +,78,32
+2020,srag_total,29,< 2 anos,14,1
+2020,srag_total,29,Sem informação,1,0
+2020,srag_total,30,15 a 49 anos,36,5
+2020,srag_total,30,2 a 4 anos,8,0
+2020,srag_total,30,5 a 14 anos,15,0
+2020,srag_total,30,50 a 64 anos,42,10
+2020,srag_total,30,65 anos ou +,50,16
+2020,srag_total,30,< 2 anos,14,1
+2020,srag_total,31,15 a 49 anos,34,6
+2020,srag_total,31,2 a 4 anos,15,0
+2020,srag_total,31,5 a 14 anos,13,0
+2020,srag_total,31,50 a 64 anos,40,10
+2020,srag_total,31,65 anos ou +,78,24
+2020,srag_total,31,< 2 anos,11,0
+2020,srag_total,32,15 a 49 anos,37,5
+2020,srag_total,32,2 a 4 anos,13,0
+2020,srag_total,32,5 a 14 anos,7,0
+2020,srag_total,32,50 a 64 anos,27,10
+2020,srag_total,32,65 anos ou +,54,18
+2020,srag_total,32,< 2 anos,17,0
+2020,srag_total,33,15 a 49 anos,34,1
+2020,srag_total,33,2 a 4 anos,13,0
+2020,srag_total,33,5 a 14 anos,14,0
+2020,srag_total,33,50 a 64 anos,40,4
+2020,srag_total,33,65 anos ou +,47,14
+2020,srag_total,33,< 2 anos,13,0
+2020,srag_total,34,15 a 49 anos,40,4
+2020,srag_total,34,2 a 4 anos,14,0
+2020,srag_total,34,5 a 14 anos,12,0
+2020,srag_total,34,50 a 64 anos,20,2
+2020,srag_total,34,65 anos ou +,51,18
+2020,srag_total,34,< 2 anos,17,0
+2020,srag_total,35,15 a 49 anos,42,1
+2020,srag_total,35,2 a 4 anos,16,1
+2020,srag_total,35,5 a 14 anos,17,0
+2020,srag_total,35,50 a 64 anos,22,3
+2020,srag_total,35,65 anos ou +,60,17
+2020,srag_total,35,< 2 anos,12,0
+2020,srag_total,36,15 a 49 anos,32,7
+2020,srag_total,36,2 a 4 anos,13,0
+2020,srag_total,36,5 a 14 anos,10,0
+2020,srag_total,36,50 a 64 anos,33,11
+2020,srag_total,36,65 anos ou +,68,27
+2020,srag_total,36,< 2 anos,13,0
+2020,srag_total,37,15 a 49 anos,23,4
+2020,srag_total,37,2 a 4 anos,6,0
+2020,srag_total,37,5 a 14 anos,12,0
+2020,srag_total,37,50 a 64 anos,37,6
+2020,srag_total,37,65 anos ou +,66,18
+2020,srag_total,37,< 2 anos,19,0
+2020,srag_total,38,15 a 49 anos,28,4
+2020,srag_total,38,2 a 4 anos,14,0
+2020,srag_total,38,5 a 14 anos,12,0
+2020,srag_total,38,50 a 64 anos,33,7
+2020,srag_total,38,65 anos ou +,58,18
+2020,srag_total,38,< 2 anos,10,0
+2020,srag_total,38,Sem informação,2,0
+2020,srag_total,39,15 a 49 anos,24,3
+2020,srag_total,39,2 a 4 anos,14,0
+2020,srag_total,39,5 a 14 anos,10,0
+2020,srag_total,39,50 a 64 anos,28,6
+2020,srag_total,39,65 anos ou +,49,14
+2020,srag_total,39,< 2 anos,10,0
+2020,srag_total,40,15 a 49 anos,27,1
+2020,srag_total,40,2 a 4 anos,6,0
+2020,srag_total,40,5 a 14 anos,9,0
+2020,srag_total,40,50 a 64 anos,26,7
+2020,srag_total,40,65 anos ou +,46,17
+2020,srag_total,40,< 2 anos,10,0
+2020,srag_total,41,15 a 49 anos,18,6
+2020,srag_total,41,2 a 4 anos,3,0
+2020,srag_total,41,5 a 14 anos,5,0
+2020,srag_total,41,50 a 64 anos,27,9
+2020,srag_total,41,65 anos ou +,47,13
+2020,srag_total,41,< 2 anos,8,0
+2020,srag_total,42,15 a 49 anos,39,6
+2020,srag_total,42,2 a 4 anos,6,0
+2020,srag_total,42,5 a 14 anos,5,0
+2020,srag_total,42,50 a 64 anos,27,5
+2020,srag_total,42,65 anos ou +,56,22
+2020,srag_total,42,< 2 anos,8,0
+2020,srag_total,43,15 a 49 anos,44,4
+2020,srag_total,43,2 a 4 anos,7,0
+2020,srag_total,43,5 a 14 anos,11,0
+2020,srag_total,43,50 a 64 anos,37,8
+2020,srag_total,43,65 anos ou +,72,32
+2020,srag_total,43,< 2 anos,10,0
+2020,srag_total,43,Sem informação,1,0
+2020,srag_total,44,15 a 49 anos,39,2
+2020,srag_total,44,2 a 4 anos,4,0
+2020,srag_total,44,5 a 14 anos,4,0
+2020,srag_total,44,50 a 64 anos,44,9
+2020,srag_total,44,65 anos ou +,83,31
+2020,srag_total,44,< 2 anos,8,0
+2020,srag_total,45,15 a 49 anos,46,3
+2020,srag_total,45,5 a 14 anos,6,0
+2020,srag_total,45,50 a 64 anos,49,12
+2020,srag_total,45,65 anos ou +,95,42
+2020,srag_total,45,< 2 anos,9,0
+2020,srag_total,45,Sem informação,1,0
+2020,srag_total,46,15 a 49 anos,35,0
+2020,srag_total,46,2 a 4 anos,5,0
+2020,srag_total,46,5 a 14 anos,8,0
+2020,srag_total,46,50 a 64 anos,59,22
+2020,srag_total,46,65 anos ou +,81,29
+2020,srag_total,46,< 2 anos,17,0
+2020,srag_total,47,15 a 49 anos,45,5
+2020,srag_total,47,2 a 4 anos,2,0
+2020,srag_total,47,5 a 14 anos,3,0
+2020,srag_total,47,50 a 64 anos,75,17
+2020,srag_total,47,65 anos ou +,85,42
+2020,srag_total,47,< 2 anos,14,0
+2020,srag_total,48,15 a 49 anos,53,4
+2020,srag_total,48,2 a 4 anos,1,0
+2020,srag_total,48,5 a 14 anos,4,0
+2020,srag_total,48,50 a 64 anos,54,13
+2020,srag_total,48,65 anos ou +,83,31
+2020,srag_total,48,< 2 anos,3,0
+2020,srag_total,48,Sem informação,1,0
+2020,srag_total,49,15 a 49 anos,51,9
+2020,srag_total,49,2 a 4 anos,1,0
+2020,srag_total,49,50 a 64 anos,61,16
+2020,srag_total,49,65 anos ou +,92,40
+2020,srag_total,49,< 2 anos,4,0
+2020,srag_total,50,15 a 49 anos,53,11
+2020,srag_total,50,2 a 4 anos,2,0
+2020,srag_total,50,5 a 14 anos,3,0
+2020,srag_total,50,50 a 64 anos,62,13
+2020,srag_total,50,65 anos ou +,127,49
+2020,srag_total,50,< 2 anos,4,0
+2020,srag_total,51,15 a 49 anos,48,4
+2020,srag_total,51,2 a 4 anos,3,0
+2020,srag_total,51,5 a 14 anos,4,0
+2020,srag_total,51,50 a 64 anos,43,11
+2020,srag_total,51,65 anos ou +,101,44
+2020,srag_total,51,< 2 anos,11,0
+2020,srag_total,52,15 a 49 anos,40,9
+2020,srag_total,52,2 a 4 anos,3,0
+2020,srag_total,52,5 a 14 anos,5,0
+2020,srag_total,52,50 a 64 anos,60,14
+2020,srag_total,52,65 anos ou +,100,45
+2020,srag_total,52,< 2 anos,4,0
+2020,srag_total,53,15 a 49 anos,47,6
+2020,srag_total,53,2 a 4 anos,6,0
+2020,srag_total,53,5 a 14 anos,1,0
+2020,srag_total,53,50 a 64 anos,50,12
+2020,srag_total,53,65 anos ou +,100,33
+2020,srag_total,53,< 2 anos,8,0
+2020,srag_total,53,Sem informação,1,0
+2020,covid,9,15 a 49 anos,1,0
+2020,covid,10,15 a 49 anos,1,0
+2020,covid,10,2 a 4 anos,1,0
+2020,covid,10,50 a 64 anos,2,0
+2020,covid,10,65 anos ou +,1,1
+2020,covid,11,15 a 49 anos,6,0
+2020,covid,11,50 a 64 anos,3,0
+2020,covid,11,65 anos ou +,3,1
+2020,covid,12,15 a 49 anos,15,1
+2020,covid,12,2 a 4 anos,3,0
+2020,covid,12,50 a 64 anos,17,5
+2020,covid,12,65 anos ou +,17,11
+2020,covid,12,Sem informação,2,0
+2020,covid,13,15 a 49 anos,15,1
+2020,covid,13,50 a 64 anos,17,8
+2020,covid,13,65 anos ou +,24,19
+2020,covid,13,< 2 anos,2,0
+2020,covid,13,Sem informação,7,1
+2020,covid,14,15 a 49 anos,56,10
+2020,covid,14,50 a 64 anos,42,14
+2020,covid,14,65 anos ou +,48,36
+2020,covid,14,< 2 anos,1,0
+2020,covid,14,Sem informação,16,1
+2020,covid,15,15 a 49 anos,134,19
+2020,covid,15,50 a 64 anos,82,29
+2020,covid,15,65 anos ou +,101,75
+2020,covid,15,< 2 anos,4,1
+2020,covid,15,Sem informação,9,4
+2020,covid,16,15 a 49 anos,127,9
+2020,covid,16,2 a 4 anos,1,0
+2020,covid,16,5 a 14 anos,2,0
+2020,covid,16,50 a 64 anos,141,50
+2020,covid,16,65 anos ou +,143,104
+2020,covid,16,< 2 anos,6,0
+2020,covid,16,Sem informação,7,2
+2020,covid,17,15 a 49 anos,164,25
+2020,covid,17,5 a 14 anos,1,0
+2020,covid,17,50 a 64 anos,167,67
+2020,covid,17,65 anos ou +,190,114
+2020,covid,17,< 2 anos,4,0
+2020,covid,17,Sem informação,4,1
+2020,covid,18,15 a 49 anos,122,24
+2020,covid,18,2 a 4 anos,1,0
+2020,covid,18,50 a 64 anos,161,64
+2020,covid,18,65 anos ou +,222,136
+2020,covid,18,< 2 anos,2,1
+2020,covid,18,Sem informação,3,1
+2020,covid,19,15 a 49 anos,103,23
+2020,covid,19,2 a 4 anos,1,0
+2020,covid,19,5 a 14 anos,1,1
+2020,covid,19,50 a 64 anos,121,47
+2020,covid,19,65 anos ou +,221,146
+2020,covid,19,< 2 anos,2,1
+2020,covid,19,Sem informação,1,0
+2020,covid,20,15 a 49 anos,85,10
+2020,covid,20,5 a 14 anos,1,0
+2020,covid,20,50 a 64 anos,124,46
+2020,covid,20,65 anos ou +,202,118
+2020,covid,20,< 2 anos,3,0
+2020,covid,21,15 a 49 anos,75,9
+2020,covid,21,50 a 64 anos,71,28
+2020,covid,21,65 anos ou +,130,81
+2020,covid,21,Sem informação,4,2
+2020,covid,22,15 a 49 anos,43,7
+2020,covid,22,2 a 4 anos,1,0
+2020,covid,22,50 a 64 anos,50,21
+2020,covid,22,65 anos ou +,103,59
+2020,covid,22,< 2 anos,1,1
+2020,covid,22,Sem informação,1,0
+2020,covid,23,15 a 49 anos,33,6
+2020,covid,23,5 a 14 anos,1,0
+2020,covid,23,50 a 64 anos,47,14
+2020,covid,23,65 anos ou +,76,37
+2020,covid,23,< 2 anos,3,0
+2020,covid,23,Sem informação,1,1
+2020,covid,24,15 a 49 anos,26,3
+2020,covid,24,50 a 64 anos,38,10
+2020,covid,24,65 anos ou +,49,25
+2020,covid,24,< 2 anos,2,0
+2020,covid,25,15 a 49 anos,20,3
+2020,covid,25,5 a 14 anos,2,0
+2020,covid,25,50 a 64 anos,27,9
+2020,covid,25,65 anos ou +,35,20
+2020,covid,25,< 2 anos,1,0
+2020,covid,26,15 a 49 anos,14,0
+2020,covid,26,50 a 64 anos,19,6
+2020,covid,26,65 anos ou +,24,12
+2020,covid,27,15 a 49 anos,17,2
+2020,covid,27,50 a 64 anos,27,7
+2020,covid,27,65 anos ou +,32,19
+2020,covid,27,< 2 anos,1,0
+2020,covid,28,15 a 49 anos,20,4
+2020,covid,28,5 a 14 anos,1,0
+2020,covid,28,50 a 64 anos,18,5
+2020,covid,28,65 anos ou +,44,22
+2020,covid,28,< 2 anos,1,0
+2020,covid,29,15 a 49 anos,22,2
+2020,covid,29,2 a 4 anos,2,0
+2020,covid,29,5 a 14 anos,2,0
+2020,covid,29,50 a 64 anos,22,7
+2020,covid,29,65 anos ou +,34,16
+2020,covid,29,< 2 anos,4,1
+2020,covid,30,15 a 49 anos,20,3
+2020,covid,30,2 a 4 anos,3,0
+2020,covid,30,5 a 14 anos,2,0
+2020,covid,30,50 a 64 anos,18,5
+2020,covid,30,65 anos ou +,23,9
+2020,covid,30,< 2 anos,7,1
+2020,covid,31,15 a 49 anos,10,2
+2020,covid,31,2 a 4 anos,2,0
+2020,covid,31,5 a 14 anos,1,0
+2020,covid,31,50 a 64 anos,19,8
+2020,covid,31,65 anos ou +,32,14
+2020,covid,32,15 a 49 anos,13,2
+2020,covid,32,50 a 64 anos,9,4
+2020,covid,32,65 anos ou +,21,12
+2020,covid,32,< 2 anos,2,0
+2020,covid,33,15 a 49 anos,16,0
+2020,covid,33,50 a 64 anos,11,1
+2020,covid,33,65 anos ou +,10,6
+2020,covid,34,15 a 49 anos,12,1
+2020,covid,34,2 a 4 anos,2,0
+2020,covid,34,5 a 14 anos,1,0
+2020,covid,34,50 a 64 anos,4,0
+2020,covid,34,65 anos ou +,10,8
+2020,covid,34,< 2 anos,1,0
+2020,covid,35,15 a 49 anos,12,1
+2020,covid,35,5 a 14 anos,2,0
+2020,covid,35,50 a 64 anos,4,2
+2020,covid,35,65 anos ou +,11,9
+2020,covid,36,15 a 49 anos,10,4
+2020,covid,36,2 a 4 anos,2,0
+2020,covid,36,50 a 64 anos,14,5
+2020,covid,36,65 anos ou +,16,11
+2020,covid,36,< 2 anos,1,0
+2020,covid,37,15 a 49 anos,6,1
+2020,covid,37,2 a 4 anos,1,0
+2020,covid,37,50 a 64 anos,10,3
+2020,covid,37,65 anos ou +,18,8
+2020,covid,38,15 a 49 anos,7,0
+2020,covid,38,50 a 64 anos,7,2
+2020,covid,38,65 anos ou +,9,6
+2020,covid,38,< 2 anos,2,0
+2020,covid,39,15 a 49 anos,9,2
+2020,covid,39,50 a 64 anos,8,4
+2020,covid,39,65 anos ou +,9,6
+2020,covid,40,15 a 49 anos,7,0
+2020,covid,40,2 a 4 anos,1,0
+2020,covid,40,5 a 14 anos,1,0
+2020,covid,40,50 a 64 anos,12,5
+2020,covid,40,65 anos ou +,10,7
+2020,covid,41,15 a 49 anos,5,2
+2020,covid,41,50 a 64 anos,12,6
+2020,covid,41,65 anos ou +,13,7
+2020,covid,42,15 a 49 anos,17,4
+2020,covid,42,5 a 14 anos,1,0
+2020,covid,42,50 a 64 anos,12,3
+2020,covid,42,65 anos ou +,21,13
+2020,covid,43,15 a 49 anos,16,2
+2020,covid,43,2 a 4 anos,1,0
+2020,covid,43,50 a 64 anos,18,5
+2020,covid,43,65 anos ou +,32,20
+2020,covid,44,15 a 49 anos,22,1
+2020,covid,44,50 a 64 anos,25,6
+2020,covid,44,65 anos ou +,31,14
+2020,covid,45,15 a 49 anos,24,3
+2020,covid,45,50 a 64 anos,23,8
+2020,covid,45,65 anos ou +,51,30
+2020,covid,46,15 a 49 anos,23,0
+2020,covid,46,2 a 4 anos,2,0
+2020,covid,46,50 a 64 anos,36,13
+2020,covid,46,65 anos ou +,39,23
+2020,covid,46,< 2 anos,1,0
+2020,covid,47,15 a 49 anos,31,4
+2020,covid,47,50 a 64 anos,44,11
+2020,covid,47,65 anos ou +,43,30
+2020,covid,47,< 2 anos,1,0
+2020,covid,48,15 a 49 anos,21,3
+2020,covid,48,5 a 14 anos,1,0
+2020,covid,48,50 a 64 anos,27,6
+2020,covid,48,65 anos ou +,40,24
+2020,covid,48,< 2 anos,1,0
+2020,covid,49,15 a 49 anos,29,7
+2020,covid,49,50 a 64 anos,34,10
+2020,covid,49,65 anos ou +,48,26
+2020,covid,50,15 a 49 anos,37,8
+2020,covid,50,50 a 64 anos,41,13
+2020,covid,50,65 anos ou +,70,33
+2020,covid,51,15 a 49 anos,33,3
+2020,covid,51,50 a 64 anos,19,6
+2020,covid,51,65 anos ou +,53,29
+2020,covid,51,< 2 anos,2,0
+2020,covid,52,15 a 49 anos,26,7
+2020,covid,52,2 a 4 anos,2,0
+2020,covid,52,50 a 64 anos,29,9
+2020,covid,52,65 anos ou +,62,31
+2020,covid,52,< 2 anos,1,0
+2020,covid,53,15 a 49 anos,24,3
+2020,covid,53,50 a 64 anos,31,7
+2020,covid,53,65 anos ou +,55,25
+2020,vsr,20,65 anos ou +,1,1
+2020,vsr,29,< 2 anos,1,0
+2020,vsr,32,< 2 anos,1,0
+2020,vsr,43,< 2 anos,1,0
+2020,vsr,47,< 2 anos,1,0
+2020,vsr,50,50 a 64 anos,1,0
+2020,vsr,51,65 anos ou +,1,1
+2021,influenza_A_total,18,50 a 64 anos,1,1
+2021,influenza_A_total,46,15 a 49 anos,1,0
+2021,influenza_A_total,47,65 anos ou +,1,0
+2021,influenza_A_total,48,15 a 49 anos,2,0
+2021,influenza_A_total,48,50 a 64 anos,2,0
+2021,influenza_A_total,49,15 a 49 anos,2,1
+2021,influenza_A_total,49,50 a 64 anos,4,1
+2021,influenza_A_total,49,65 anos ou +,4,3
+2021,influenza_A_total,50,15 a 49 anos,9,1
+2021,influenza_A_total,50,2 a 4 anos,2,0
+2021,influenza_A_total,50,50 a 64 anos,5,0
+2021,influenza_A_total,50,65 anos ou +,16,7
+2021,influenza_A_total,51,15 a 49 anos,7,2
+2021,influenza_A_total,51,2 a 4 anos,1,0
+2021,influenza_A_total,51,5 a 14 anos,3,1
+2021,influenza_A_total,51,50 a 64 anos,19,7
+2021,influenza_A_total,51,65 anos ou +,46,18
+2021,influenza_A_total,51,< 2 anos,4,0
+2021,influenza_A_total,52,15 a 49 anos,9,3
+2021,influenza_A_total,52,2 a 4 anos,1,1
+2021,influenza_A_total,52,5 a 14 anos,3,1
+2021,influenza_A_total,52,50 a 64 anos,11,4
+2021,influenza_A_total,52,65 anos ou +,45,23
+2021,influenza_A_total,52,< 2 anos,7,1
+2021,influenza_geral,18,50 a 64 anos,1,1
+2021,influenza_geral,46,15 a 49 anos,1,0
+2021,influenza_geral,47,65 anos ou +,1,0
+2021,influenza_geral,48,15 a 49 anos,2,0
+2021,influenza_geral,48,50 a 64 anos,2,0
+2021,influenza_geral,49,15 a 49 anos,2,1
+2021,influenza_geral,49,50 a 64 anos,4,1
+2021,influenza_geral,49,65 anos ou +,4,3
+2021,influenza_geral,50,15 a 49 anos,9,1
+2021,influenza_geral,50,2 a 4 anos,2,0
+2021,influenza_geral,50,50 a 64 anos,5,0
+2021,influenza_geral,50,65 anos ou +,16,8
+2021,influenza_geral,51,15 a 49 anos,7,2
+2021,influenza_geral,51,2 a 4 anos,1,0
+2021,influenza_geral,51,5 a 14 anos,3,1
+2021,influenza_geral,51,50 a 64 anos,19,7
+2021,influenza_geral,51,65 anos ou +,46,18
+2021,influenza_geral,51,< 2 anos,4,0
+2021,influenza_geral,52,15 a 49 anos,9,3
+2021,influenza_geral,52,2 a 4 anos,1,1
+2021,influenza_geral,52,5 a 14 anos,3,1
+2021,influenza_geral,52,50 a 64 anos,11,4
+2021,influenza_geral,52,65 anos ou +,45,23
+2021,influenza_geral,52,< 2 anos,7,1
+2021,influenza_h1n1,18,50 a 64 anos,1,1
+2021,influenza_h1n1,51,5 a 14 anos,1,0
+2021,influenza_h1n1,51,50 a 64 anos,2,2
+2021,influenza_h1n1,52,50 a 64 anos,1,1
+2021,influenza_h1n1,52,65 anos ou +,1,1
+2021,influenza_h3n2,46,15 a 49 anos,1,0
+2021,influenza_h3n2,47,65 anos ou +,1,0
+2021,influenza_h3n2,48,15 a 49 anos,2,0
+2021,influenza_h3n2,48,50 a 64 anos,2,0
+2021,influenza_h3n2,49,15 a 49 anos,2,1
+2021,influenza_h3n2,49,50 a 64 anos,4,1
+2021,influenza_h3n2,49,65 anos ou +,4,3
+2021,influenza_h3n2,50,15 a 49 anos,8,1
+2021,influenza_h3n2,50,2 a 4 anos,2,0
+2021,influenza_h3n2,50,50 a 64 anos,5,0
+2021,influenza_h3n2,50,65 anos ou +,16,8
+2021,influenza_h3n2,51,15 a 49 anos,7,2
+2021,influenza_h3n2,51,2 a 4 anos,1,0
+2021,influenza_h3n2,51,5 a 14 anos,2,1
+2021,influenza_h3n2,51,50 a 64 anos,15,5
+2021,influenza_h3n2,51,65 anos ou +,41,16
+2021,influenza_h3n2,51,< 2 anos,4,0
+2021,influenza_h3n2,52,15 a 49 anos,9,3
+2021,influenza_h3n2,52,2 a 4 anos,1,1
+2021,influenza_h3n2,52,5 a 14 anos,2,0
+2021,influenza_h3n2,52,50 a 64 anos,10,3
+2021,influenza_h3n2,52,65 anos ou +,41,21
+2021,influenza_h3n2,52,< 2 anos,7,1
+2021,srag_total,1,15 a 49 anos,53,14
+2021,srag_total,1,2 a 4 anos,5,0
+2021,srag_total,1,5 a 14 anos,9,0
+2021,srag_total,1,50 a 64 anos,61,24
+2021,srag_total,1,65 anos ou +,91,44
+2021,srag_total,1,< 2 anos,15,0
+2021,srag_total,2,15 a 49 anos,46,4
+2021,srag_total,2,2 a 4 anos,10,0
+2021,srag_total,2,5 a 14 anos,6,0
+2021,srag_total,2,50 a 64 anos,57,16
+2021,srag_total,2,65 anos ou +,95,46
+2021,srag_total,2,< 2 anos,17,0
+2021,srag_total,3,15 a 49 anos,48,12
+2021,srag_total,3,2 a 4 anos,9,0
+2021,srag_total,3,5 a 14 anos,4,0
+2021,srag_total,3,50 a 64 anos,50,14
+2021,srag_total,3,65 anos ou +,98,40
+2021,srag_total,3,< 2 anos,15,0
+2021,srag_total,4,15 a 49 anos,39,5
+2021,srag_total,4,2 a 4 anos,2,0
+2021,srag_total,4,5 a 14 anos,9,0
+2021,srag_total,4,50 a 64 anos,48,13
+2021,srag_total,4,65 anos ou +,78,43
+2021,srag_total,4,< 2 anos,16,0
+2021,srag_total,5,15 a 49 anos,52,8
+2021,srag_total,5,2 a 4 anos,8,0
+2021,srag_total,5,5 a 14 anos,4,0
+2021,srag_total,5,50 a 64 anos,53,19
+2021,srag_total,5,65 anos ou +,86,47
+2021,srag_total,5,< 2 anos,19,0
+2021,srag_total,6,15 a 49 anos,33,3
+2021,srag_total,6,2 a 4 anos,11,0
+2021,srag_total,6,5 a 14 anos,8,0
+2021,srag_total,6,50 a 64 anos,66,19
+2021,srag_total,6,65 anos ou +,78,31
+2021,srag_total,6,< 2 anos,26,0
+2021,srag_total,7,15 a 49 anos,53,13
+2021,srag_total,7,2 a 4 anos,8,0
+2021,srag_total,7,5 a 14 anos,7,0
+2021,srag_total,7,50 a 64 anos,81,23
+2021,srag_total,7,65 anos ou +,105,45
+2021,srag_total,7,< 2 anos,35,1
+2021,srag_total,8,15 a 49 anos,64,13
+2021,srag_total,8,2 a 4 anos,15,0
+2021,srag_total,8,5 a 14 anos,2,0
+2021,srag_total,8,50 a 64 anos,78,24
+2021,srag_total,8,65 anos ou +,113,56
+2021,srag_total,8,< 2 anos,28,0
+2021,srag_total,9,15 a 49 anos,104,20
+2021,srag_total,9,2 a 4 anos,21,0
+2021,srag_total,9,5 a 14 anos,4,0
+2021,srag_total,9,50 a 64 anos,120,37
+2021,srag_total,9,65 anos ou +,139,76
+2021,srag_total,9,< 2 anos,36,0
+2021,srag_total,9,Sem informação,1,0
+2021,srag_total,10,15 a 49 anos,145,34
+2021,srag_total,10,2 a 4 anos,15,0
+2021,srag_total,10,5 a 14 anos,5,0
+2021,srag_total,10,50 a 64 anos,122,39
+2021,srag_total,10,65 anos ou +,185,93
+2021,srag_total,10,< 2 anos,47,2
+2021,srag_total,10,Sem informação,1,0
+2021,srag_total,11,15 a 49 anos,138,35
+2021,srag_total,11,2 a 4 anos,19,0
+2021,srag_total,11,5 a 14 anos,3,0
+2021,srag_total,11,50 a 64 anos,157,51
+2021,srag_total,11,65 anos ou +,195,95
+2021,srag_total,11,< 2 anos,51,2
+2021,srag_total,11,Sem informação,1,0
+2021,srag_total,12,15 a 49 anos,141,32
+2021,srag_total,12,2 a 4 anos,11,0
+2021,srag_total,12,5 a 14 anos,2,0
+2021,srag_total,12,50 a 64 anos,137,48
+2021,srag_total,12,65 anos ou +,160,80
+2021,srag_total,12,< 2 anos,36,0
+2021,srag_total,12,Sem informação,1,1
+2021,srag_total,13,15 a 49 anos,137,24
+2021,srag_total,13,2 a 4 anos,7,0
+2021,srag_total,13,5 a 14 anos,3,0
+2021,srag_total,13,50 a 64 anos,135,45
+2021,srag_total,13,65 anos ou +,148,77
+2021,srag_total,13,< 2 anos,39,1
+2021,srag_total,14,15 a 49 anos,110,31
+2021,srag_total,14,2 a 4 anos,10,0
+2021,srag_total,14,5 a 14 anos,3,0
+2021,srag_total,14,50 a 64 anos,171,66
+2021,srag_total,14,65 anos ou +,150,52
+2021,srag_total,14,< 2 anos,49,0
+2021,srag_total,14,Sem informação,2,0
+2021,srag_total,15,15 a 49 anos,114,27
+2021,srag_total,15,2 a 4 anos,9,0
+2021,srag_total,15,5 a 14 anos,9,2
+2021,srag_total,15,50 a 64 anos,123,31
+2021,srag_total,15,65 anos ou +,165,78
+2021,srag_total,15,< 2 anos,36,1
+2021,srag_total,15,Sem informação,1,0
+2021,srag_total,16,15 a 49 anos,118,22
+2021,srag_total,16,2 a 4 anos,9,0
+2021,srag_total,16,5 a 14 anos,1,0
+2021,srag_total,16,50 a 64 anos,160,48
+2021,srag_total,16,65 anos ou +,120,53
+2021,srag_total,16,< 2 anos,39,3
+2021,srag_total,17,15 a 49 anos,148,21
+2021,srag_total,17,2 a 4 anos,2,0
+2021,srag_total,17,5 a 14 anos,3,0
+2021,srag_total,17,50 a 64 anos,152,49
+2021,srag_total,17,65 anos ou +,125,68
+2021,srag_total,17,< 2 anos,28,0
+2021,srag_total,17,Sem informação,1,0
+2021,srag_total,18,15 a 49 anos,151,23
+2021,srag_total,18,2 a 4 anos,5,0
+2021,srag_total,18,5 a 14 anos,9,0
+2021,srag_total,18,50 a 64 anos,180,61
+2021,srag_total,18,65 anos ou +,106,56
+2021,srag_total,18,< 2 anos,31,3
+2021,srag_total,18,Sem informação,2,1
+2021,srag_total,19,15 a 49 anos,159,35
+2021,srag_total,19,2 a 4 anos,9,0
+2021,srag_total,19,5 a 14 anos,3,0
+2021,srag_total,19,50 a 64 anos,178,60
+2021,srag_total,19,65 anos ou +,119,59
+2021,srag_total,19,< 2 anos,36,2
+2021,srag_total,19,Sem informação,1,0
+2021,srag_total,20,15 a 49 anos,176,32
+2021,srag_total,20,2 a 4 anos,5,0
+2021,srag_total,20,5 a 14 anos,10,0
+2021,srag_total,20,50 a 64 anos,182,57
+2021,srag_total,20,65 anos ou +,118,54
+2021,srag_total,20,< 2 anos,42,1
+2021,srag_total,20,Sem informação,2,0
+2021,srag_total,21,15 a 49 anos,133,22
+2021,srag_total,21,2 a 4 anos,4,0
+2021,srag_total,21,5 a 14 anos,3,0
+2021,srag_total,21,50 a 64 anos,141,41
+2021,srag_total,21,65 anos ou +,91,38
+2021,srag_total,21,< 2 anos,22,0
+2021,srag_total,22,15 a 49 anos,121,22
+2021,srag_total,22,2 a 4 anos,3,0
+2021,srag_total,22,5 a 14 anos,6,0
+2021,srag_total,22,50 a 64 anos,126,33
+2021,srag_total,22,65 anos ou +,90,30
+2021,srag_total,22,< 2 anos,21,1
+2021,srag_total,22,Sem informação,1,0
+2021,srag_total,23,15 a 49 anos,106,18
+2021,srag_total,23,2 a 4 anos,4,0
+2021,srag_total,23,5 a 14 anos,2,0
+2021,srag_total,23,50 a 64 anos,117,32
+2021,srag_total,23,65 anos ou +,99,26
+2021,srag_total,23,< 2 anos,14,0
+2021,srag_total,23,Sem informação,1,0
+2021,srag_total,24,15 a 49 anos,63,6
+2021,srag_total,24,2 a 4 anos,7,0
+2021,srag_total,24,5 a 14 anos,9,1
+2021,srag_total,24,50 a 64 anos,73,19
+2021,srag_total,24,65 anos ou +,87,32
+2021,srag_total,24,< 2 anos,12,0
+2021,srag_total,24,Sem informação,2,1
+2021,srag_total,25,15 a 49 anos,55,7
+2021,srag_total,25,2 a 4 anos,11,0
+2021,srag_total,25,5 a 14 anos,14,0
+2021,srag_total,25,50 a 64 anos,64,13
+2021,srag_total,25,65 anos ou +,66,27
+2021,srag_total,25,< 2 anos,11,0
+2021,srag_total,25,Sem informação,1,0
+2021,srag_total,26,15 a 49 anos,65,8
+2021,srag_total,26,2 a 4 anos,10,0
+2021,srag_total,26,5 a 14 anos,7,0
+2021,srag_total,26,50 a 64 anos,65,15
+2021,srag_total,26,65 anos ou +,72,25
+2021,srag_total,26,< 2 anos,10,1
+2021,srag_total,27,15 a 49 anos,42,5
+2021,srag_total,27,2 a 4 anos,9,0
+2021,srag_total,27,5 a 14 anos,11,0
+2021,srag_total,27,50 a 64 anos,48,12
+2021,srag_total,27,65 anos ou +,93,39
+2021,srag_total,27,< 2 anos,14,0
+2021,srag_total,28,15 a 49 anos,45,5
+2021,srag_total,28,2 a 4 anos,7,0
+2021,srag_total,28,5 a 14 anos,12,0
+2021,srag_total,28,50 a 64 anos,35,7
+2021,srag_total,28,65 anos ou +,68,16
+2021,srag_total,28,< 2 anos,3,0
+2021,srag_total,29,15 a 49 anos,33,1
+2021,srag_total,29,2 a 4 anos,5,0
+2021,srag_total,29,5 a 14 anos,8,0
+2021,srag_total,29,50 a 64 anos,38,11
+2021,srag_total,29,65 anos ou +,57,22
+2021,srag_total,29,< 2 anos,8,0
+2021,srag_total,30,15 a 49 anos,22,2
+2021,srag_total,30,2 a 4 anos,3,0
+2021,srag_total,30,5 a 14 anos,10,0
+2021,srag_total,30,50 a 64 anos,18,5
+2021,srag_total,30,65 anos ou +,45,13
+2021,srag_total,30,< 2 anos,21,0
+2021,srag_total,31,15 a 49 anos,33,7
+2021,srag_total,31,2 a 4 anos,8,0
+2021,srag_total,31,5 a 14 anos,9,0
+2021,srag_total,31,50 a 64 anos,20,5
+2021,srag_total,31,65 anos ou +,48,14
+2021,srag_total,31,< 2 anos,7,0
+2021,srag_total,32,15 a 49 anos,22,2
+2021,srag_total,32,2 a 4 anos,2,0
+2021,srag_total,32,5 a 14 anos,4,0
+2021,srag_total,32,50 a 64 anos,19,4
+2021,srag_total,32,65 anos ou +,53,13
+2021,srag_total,32,< 2 anos,11,0
+2021,srag_total,33,15 a 49 anos,23,2
+2021,srag_total,33,2 a 4 anos,13,0
+2021,srag_total,33,5 a 14 anos,8,0
+2021,srag_total,33,50 a 64 anos,28,4
+2021,srag_total,33,65 anos ou +,45,11
+2021,srag_total,33,< 2 anos,10,0
+2021,srag_total,34,15 a 49 anos,16,0
+2021,srag_total,34,2 a 4 anos,3,0
+2021,srag_total,34,5 a 14 anos,3,0
+2021,srag_total,34,50 a 64 anos,21,5
+2021,srag_total,34,65 anos ou +,43,8
+2021,srag_total,34,< 2 anos,8,0
+2021,srag_total,35,15 a 49 anos,20,3
+2021,srag_total,35,2 a 4 anos,2,0
+2021,srag_total,35,5 a 14 anos,3,0
+2021,srag_total,35,50 a 64 anos,23,6
+2021,srag_total,35,65 anos ou +,48,12
+2021,srag_total,35,< 2 anos,10,2
+2021,srag_total,36,15 a 49 anos,20,2
+2021,srag_total,36,2 a 4 anos,2,0
+2021,srag_total,36,5 a 14 anos,4,0
+2021,srag_total,36,50 a 64 anos,21,4
+2021,srag_total,36,65 anos ou +,44,14
+2021,srag_total,36,< 2 anos,10,0
+2021,srag_total,37,15 a 49 anos,27,4
+2021,srag_total,37,2 a 4 anos,8,0
+2021,srag_total,37,5 a 14 anos,7,0
+2021,srag_total,37,50 a 64 anos,26,2
+2021,srag_total,37,65 anos ou +,54,13
+2021,srag_total,37,< 2 anos,7,0
+2021,srag_total,38,15 a 49 anos,24,0
+2021,srag_total,38,2 a 4 anos,12,0
+2021,srag_total,38,5 a 14 anos,6,0
+2021,srag_total,38,50 a 64 anos,24,3
+2021,srag_total,38,65 anos ou +,58,8
+2021,srag_total,38,< 2 anos,7,0
+2021,srag_total,39,15 a 49 anos,20,5
+2021,srag_total,39,2 a 4 anos,3,0
+2021,srag_total,39,5 a 14 anos,2,0
+2021,srag_total,39,50 a 64 anos,20,3
+2021,srag_total,39,65 anos ou +,39,15
+2021,srag_total,39,< 2 anos,7,0
+2021,srag_total,39,Sem informação,1,0
+2021,srag_total,40,15 a 49 anos,15,1
+2021,srag_total,40,2 a 4 anos,6,0
+2021,srag_total,40,5 a 14 anos,3,0
+2021,srag_total,40,50 a 64 anos,11,2
+2021,srag_total,40,65 anos ou +,50,20
+2021,srag_total,40,< 2 anos,4,0
+2021,srag_total,41,15 a 49 anos,17,1
+2021,srag_total,41,2 a 4 anos,5,0
+2021,srag_total,41,5 a 14 anos,3,0
+2021,srag_total,41,50 a 64 anos,17,4
+2021,srag_total,41,65 anos ou +,42,14
+2021,srag_total,41,< 2 anos,10,0
+2021,srag_total,41,Sem informação,1,0
+2021,srag_total,42,15 a 49 anos,17,5
+2021,srag_total,42,2 a 4 anos,6,0
+2021,srag_total,42,5 a 14 anos,5,0
+2021,srag_total,42,50 a 64 anos,27,7
+2021,srag_total,42,65 anos ou +,37,19
+2021,srag_total,42,< 2 anos,8,0
+2021,srag_total,43,15 a 49 anos,13,0
+2021,srag_total,43,2 a 4 anos,5,0
+2021,srag_total,43,5 a 14 anos,3,0
+2021,srag_total,43,50 a 64 anos,13,1
+2021,srag_total,43,65 anos ou +,37,11
+2021,srag_total,43,< 2 anos,5,0
+2021,srag_total,44,15 a 49 anos,6,0
+2021,srag_total,44,2 a 4 anos,9,0
+2021,srag_total,44,5 a 14 anos,4,0
+2021,srag_total,44,50 a 64 anos,21,5
+2021,srag_total,44,65 anos ou +,36,13
+2021,srag_total,44,< 2 anos,6,0
+2021,srag_total,45,15 a 49 anos,14,3
+2021,srag_total,45,2 a 4 anos,6,0
+2021,srag_total,45,5 a 14 anos,3,0
+2021,srag_total,45,50 a 64 anos,18,3
+2021,srag_total,45,65 anos ou +,37,12
+2021,srag_total,45,< 2 anos,11,0
+2021,srag_total,46,15 a 49 anos,17,1
+2021,srag_total,46,2 a 4 anos,4,0
+2021,srag_total,46,5 a 14 anos,5,0
+2021,srag_total,46,50 a 64 anos,17,7
+2021,srag_total,46,65 anos ou +,46,13
+2021,srag_total,46,< 2 anos,11,0
+2021,srag_total,47,15 a 49 anos,7,0
+2021,srag_total,47,2 a 4 anos,3,0
+2021,srag_total,47,5 a 14 anos,2,0
+2021,srag_total,47,50 a 64 anos,18,1
+2021,srag_total,47,65 anos ou +,38,16
+2021,srag_total,47,< 2 anos,6,0
+2021,srag_total,47,Sem informação,1,0
+2021,srag_total,48,15 a 49 anos,22,2
+2021,srag_total,48,2 a 4 anos,5,0
+2021,srag_total,48,5 a 14 anos,2,0
+2021,srag_total,48,50 a 64 anos,15,3
+2021,srag_total,48,65 anos ou +,32,7
+2021,srag_total,48,< 2 anos,5,1
+2021,srag_total,49,15 a 49 anos,19,3
+2021,srag_total,49,2 a 4 anos,5,0
+2021,srag_total,49,5 a 14 anos,4,0
+2021,srag_total,49,50 a 64 anos,20,2
+2021,srag_total,49,65 anos ou +,46,14
+2021,srag_total,49,< 2 anos,12,0
+2021,srag_total,50,15 a 49 anos,21,3
+2021,srag_total,50,2 a 4 anos,2,0
+2021,srag_total,50,5 a 14 anos,1,0
+2021,srag_total,50,50 a 64 anos,23,4
+2021,srag_total,50,65 anos ou +,51,16
+2021,srag_total,50,< 2 anos,10,1
+2021,srag_total,51,15 a 49 anos,32,6
+2021,srag_total,51,2 a 4 anos,8,0
+2021,srag_total,51,5 a 14 anos,9,1
+2021,srag_total,51,50 a 64 anos,50,12
+2021,srag_total,51,65 anos ou +,148,43
+2021,srag_total,51,< 2 anos,15,0
+2021,srag_total,52,15 a 49 anos,46,6
+2021,srag_total,52,2 a 4 anos,5,1
+2021,srag_total,52,5 a 14 anos,11,2
+2021,srag_total,52,50 a 64 anos,61,14
+2021,srag_total,52,65 anos ou +,204,70
+2021,srag_total,52,< 2 anos,15,4
+2021,covid,1,15 a 49 anos,27,8
+2021,covid,1,5 a 14 anos,3,0
+2021,covid,1,50 a 64 anos,30,14
+2021,covid,1,65 anos ou +,47,30
+2021,covid,1,< 2 anos,1,0
+2021,covid,2,15 a 49 anos,24,2
+2021,covid,2,50 a 64 anos,28,9
+2021,covid,2,65 anos ou +,48,35
+2021,covid,3,15 a 49 anos,16,6
+2021,covid,3,50 a 64 anos,30,9
+2021,covid,3,65 anos ou +,46,25
+2021,covid,4,15 a 49 anos,14,1
+2021,covid,4,50 a 64 anos,28,8
+2021,covid,4,65 anos ou +,33,24
+2021,covid,5,15 a 49 anos,27,3
+2021,covid,5,50 a 64 anos,30,15
+2021,covid,5,65 anos ou +,42,31
+2021,covid,6,15 a 49 anos,19,3
+2021,covid,6,50 a 64 anos,38,12
+2021,covid,6,65 anos ou +,36,18
+2021,covid,6,< 2 anos,2,0
+2021,covid,7,15 a 49 anos,30,11
+2021,covid,7,5 a 14 anos,1,0
+2021,covid,7,50 a 64 anos,45,16
+2021,covid,7,65 anos ou +,59,33
+2021,covid,7,< 2 anos,4,0
+2021,covid,8,15 a 49 anos,34,8
+2021,covid,8,2 a 4 anos,1,0
+2021,covid,8,5 a 14 anos,1,0
+2021,covid,8,50 a 64 anos,49,19
+2021,covid,8,65 anos ou +,77,48
+2021,covid,9,15 a 49 anos,72,15
+2021,covid,9,2 a 4 anos,1,0
+2021,covid,9,50 a 64 anos,78,31
+2021,covid,9,65 anos ou +,91,61
+2021,covid,9,< 2 anos,2,0
+2021,covid,10,15 a 49 anos,101,25
+2021,covid,10,50 a 64 anos,90,34
+2021,covid,10,65 anos ou +,120,75
+2021,covid,10,< 2 anos,1,0
+2021,covid,11,15 a 49 anos,93,26
+2021,covid,11,50 a 64 anos,115,40
+2021,covid,11,65 anos ou +,127,74
+2021,covid,11,< 2 anos,5,0
+2021,covid,12,15 a 49 anos,92,27
+2021,covid,12,2 a 4 anos,2,0
+2021,covid,12,50 a 64 anos,106,40
+2021,covid,12,65 anos ou +,104,54
+2021,covid,12,< 2 anos,3,0
+2021,covid,12,Sem informação,1,1
+2021,covid,13,15 a 49 anos,90,18
+2021,covid,13,2 a 4 anos,2,0
+2021,covid,13,5 a 14 anos,1,0
+2021,covid,13,50 a 64 anos,99,38
+2021,covid,13,65 anos ou +,102,67
+2021,covid,13,< 2 anos,4,1
+2021,covid,14,15 a 49 anos,70,21
+2021,covid,14,2 a 4 anos,1,0
+2021,covid,14,50 a 64 anos,136,59
+2021,covid,14,65 anos ou +,98,40
+2021,covid,14,< 2 anos,3,0
+2021,covid,15,15 a 49 anos,80,18
+2021,covid,15,5 a 14 anos,2,2
+2021,covid,15,50 a 64 anos,90,25
+2021,covid,15,65 anos ou +,98,58
+2021,covid,15,< 2 anos,9,1
+2021,covid,15,Sem informação,1,0
+2021,covid,16,15 a 49 anos,87,19
+2021,covid,16,2 a 4 anos,2,0
+2021,covid,16,50 a 64 anos,117,40
+2021,covid,16,65 anos ou +,69,42
+2021,covid,16,< 2 anos,5,3
+2021,covid,17,15 a 49 anos,99,18
+2021,covid,17,50 a 64 anos,118,43
+2021,covid,17,65 anos ou +,72,42
+2021,covid,17,< 2 anos,4,0
+2021,covid,18,15 a 49 anos,97,19
+2021,covid,18,2 a 4 anos,1,0
+2021,covid,18,5 a 14 anos,1,0
+2021,covid,18,50 a 64 anos,136,50
+2021,covid,18,65 anos ou +,68,44
+2021,covid,18,< 2 anos,4,0
+2021,covid,18,Sem informação,2,1
+2021,covid,19,15 a 49 anos,130,33
+2021,covid,19,50 a 64 anos,121,52
+2021,covid,19,65 anos ou +,61,36
+2021,covid,19,< 2 anos,9,1
+2021,covid,20,15 a 49 anos,120,25
+2021,covid,20,50 a 64 anos,127,42
+2021,covid,20,65 anos ou +,69,37
+2021,covid,20,< 2 anos,7,1
+2021,covid,20,Sem informação,1,0
+2021,covid,21,15 a 49 anos,90,13
+2021,covid,21,50 a 64 anos,100,27
+2021,covid,21,65 anos ou +,43,28
+2021,covid,21,< 2 anos,1,0
+2021,covid,22,15 a 49 anos,80,17
+2021,covid,22,50 a 64 anos,92,26
+2021,covid,22,65 anos ou +,43,22
+2021,covid,22,< 2 anos,4,1
+2021,covid,22,Sem informação,1,0
+2021,covid,23,15 a 49 anos,67,14
+2021,covid,23,2 a 4 anos,1,0
+2021,covid,23,50 a 64 anos,77,23
+2021,covid,23,65 anos ou +,41,15
+2021,covid,23,< 2 anos,2,0
+2021,covid,24,15 a 49 anos,41,3
+2021,covid,24,2 a 4 anos,1,0
+2021,covid,24,5 a 14 anos,2,1
+2021,covid,24,50 a 64 anos,43,13
+2021,covid,24,65 anos ou +,40,21
+2021,covid,25,15 a 49 anos,37,4
+2021,covid,25,5 a 14 anos,1,0
+2021,covid,25,50 a 64 anos,36,11
+2021,covid,25,65 anos ou +,26,10
+2021,covid,25,Sem informação,1,0
+2021,covid,26,15 a 49 anos,35,6
+2021,covid,26,50 a 64 anos,36,12
+2021,covid,26,65 anos ou +,28,15
+2021,covid,27,15 a 49 anos,27,4
+2021,covid,27,50 a 64 anos,25,8
+2021,covid,27,65 anos ou +,32,19
+2021,covid,27,< 2 anos,3,0
+2021,covid,28,15 a 49 anos,23,5
+2021,covid,28,50 a 64 anos,15,5
+2021,covid,28,65 anos ou +,19,9
+2021,covid,29,15 a 49 anos,14,1
+2021,covid,29,50 a 64 anos,14,8
+2021,covid,29,65 anos ou +,23,15
+2021,covid,29,< 2 anos,1,0
+2021,covid,30,15 a 49 anos,10,2
+2021,covid,30,5 a 14 anos,1,0
+2021,covid,30,50 a 64 anos,4,2
+2021,covid,30,65 anos ou +,15,8
+2021,covid,30,< 2 anos,5,0
+2021,covid,31,15 a 49 anos,11,5
+2021,covid,31,50 a 64 anos,6,1
+2021,covid,31,65 anos ou +,15,10
+2021,covid,31,< 2 anos,1,0
+2021,covid,32,15 a 49 anos,11,1
+2021,covid,32,2 a 4 anos,1,0
+2021,covid,32,50 a 64 anos,1,1
+2021,covid,32,65 anos ou +,12,3
+2021,covid,32,< 2 anos,1,0
+2021,covid,33,15 a 49 anos,8,1
+2021,covid,33,50 a 64 anos,6,3
+2021,covid,33,65 anos ou +,11,4
+2021,covid,34,15 a 49 anos,5,0
+2021,covid,34,5 a 14 anos,1,0
+2021,covid,34,50 a 64 anos,8,4
+2021,covid,34,65 anos ou +,15,4
+2021,covid,35,15 a 49 anos,10,2
+2021,covid,35,50 a 64 anos,11,5
+2021,covid,35,65 anos ou +,10,4
+2021,covid,35,< 2 anos,1,0
+2021,covid,36,15 a 49 anos,7,2
+2021,covid,36,5 a 14 anos,1,0
+2021,covid,36,50 a 64 anos,6,2
+2021,covid,36,65 anos ou +,14,7
+2021,covid,37,15 a 49 anos,6,2
+2021,covid,37,50 a 64 anos,10,2
+2021,covid,37,65 anos ou +,13,6
+2021,covid,38,15 a 49 anos,8,0
+2021,covid,38,50 a 64 anos,7,2
+2021,covid,38,65 anos ou +,16,5
+2021,covid,39,15 a 49 anos,8,4
+2021,covid,39,50 a 64 anos,5,2
+2021,covid,39,65 anos ou +,15,11
+2021,covid,40,15 a 49 anos,3,1
+2021,covid,40,50 a 64 anos,2,0
+2021,covid,40,65 anos ou +,14,9
+2021,covid,41,15 a 49 anos,2,0
+2021,covid,41,50 a 64 anos,5,1
+2021,covid,41,65 anos ou +,13,8
+2021,covid,42,15 a 49 anos,4,2
+2021,covid,42,50 a 64 anos,10,4
+2021,covid,42,65 anos ou +,11,11
+2021,covid,43,15 a 49 anos,2,0
+2021,covid,43,50 a 64 anos,5,0
+2021,covid,43,65 anos ou +,7,4
+2021,covid,44,15 a 49 anos,1,0
+2021,covid,44,50 a 64 anos,6,3
+2021,covid,44,65 anos ou +,8,3
+2021,covid,45,15 a 49 anos,2,1
+2021,covid,45,2 a 4 anos,2,0
+2021,covid,45,50 a 64 anos,2,0
+2021,covid,45,65 anos ou +,8,4
+2021,covid,46,15 a 49 anos,1,0
+2021,covid,46,50 a 64 anos,6,5
+2021,covid,46,65 anos ou +,4,3
+2021,covid,47,15 a 49 anos,1,0
+2021,covid,47,50 a 64 anos,4,0
+2021,covid,47,65 anos ou +,10,8
+2021,covid,47,< 2 anos,1,0
+2021,covid,48,15 a 49 anos,8,0
+2021,covid,48,50 a 64 anos,2,2
+2021,covid,48,65 anos ou +,1,0
+2021,covid,48,< 2 anos,1,1
+2021,covid,49,15 a 49 anos,4,1
+2021,covid,49,5 a 14 anos,1,0
+2021,covid,49,50 a 64 anos,6,1
+2021,covid,49,65 anos ou +,6,3
+2021,covid,50,15 a 49 anos,3,1
+2021,covid,50,65 anos ou +,3,3
+2021,covid,51,15 a 49 anos,2,0
+2021,covid,51,2 a 4 anos,1,0
+2021,covid,51,5 a 14 anos,1,0
+2021,covid,51,50 a 64 anos,3,1
+2021,covid,51,65 anos ou +,10,5
+2021,covid,51,< 2 anos,1,0
+2021,covid,52,15 a 49 anos,3,0
+2021,covid,52,5 a 14 anos,3,0
+2021,covid,52,50 a 64 anos,4,0
+2021,covid,52,65 anos ou +,21,10
+2021,covid,52,< 2 anos,1,0
+2021,vsr,1,5 a 14 anos,1,0
+2021,vsr,1,< 2 anos,1,0
+2021,vsr,2,65 anos ou +,2,1
+2021,vsr,2,< 2 anos,2,0
+2021,vsr,3,< 2 anos,3,0
+2021,vsr,4,< 2 anos,1,0
+2021,vsr,5,65 anos ou +,1,0
+2021,vsr,5,< 2 anos,1,0
+2021,vsr,6,< 2 anos,4,0
+2021,vsr,7,15 a 49 anos,1,0
+2021,vsr,7,< 2 anos,3,0
+2021,vsr,8,2 a 4 anos,1,0
+2021,vsr,8,< 2 anos,2,0
+2021,vsr,9,< 2 anos,2,0
+2021,vsr,10,2 a 4 anos,1,0
+2021,vsr,10,< 2 anos,4,1
+2021,vsr,11,< 2 anos,5,0
+2021,vsr,12,< 2 anos,5,0
+2021,vsr,13,50 a 64 anos,1,1
+2021,vsr,13,65 anos ou +,1,1
+2021,vsr,13,< 2 anos,4,0
+2021,vsr,15,< 2 anos,2,0
+2021,vsr,16,< 2 anos,1,0
+2021,vsr,17,< 2 anos,2,0
+2021,vsr,18,< 2 anos,1,0
+2021,vsr,20,15 a 49 anos,1,0
+2021,vsr,23,< 2 anos,1,0
+2021,vsr,24,< 2 anos,1,0
+2021,vsr,25,< 2 anos,1,0
+2021,vsr,27,< 2 anos,1,0
+2021,vsr,30,15 a 49 anos,1,0
+2021,vsr,38,5 a 14 anos,1,0
+2021,vsr,40,< 2 anos,1,0
+2021,vsr,49,5 a 14 anos,1,0
+2022,influenza_A_total,1,15 a 49 anos,6,0
+2022,influenza_A_total,1,2 a 4 anos,2,0
+2022,influenza_A_total,1,50 a 64 anos,11,2
+2022,influenza_A_total,1,65 anos ou +,30,12
+2022,influenza_A_total,1,< 2 anos,6,1
+2022,influenza_A_total,2,15 a 49 anos,3,0
+2022,influenza_A_total,2,2 a 4 anos,2,0
+2022,influenza_A_total,2,65 anos ou +,6,4
+2022,influenza_A_total,2,< 2 anos,1,0
+2022,influenza_A_total,5,50 a 64 anos,1,0
+2022,influenza_A_total,21,2 a 4 anos,1,0
+2022,influenza_A_total,42,65 anos ou +,1,0
+2022,influenza_A_total,42,< 2 anos,1,0
+2022,influenza_A_total,46,5 a 14 anos,1,0
+2022,influenza_A_total,51,65 anos ou +,1,0
+2022,influenza_geral,1,15 a 49 anos,6,1
+2022,influenza_geral,1,2 a 4 anos,2,0
+2022,influenza_geral,1,50 a 64 anos,11,2
+2022,influenza_geral,1,65 anos ou +,30,13
+2022,influenza_geral,1,< 2 anos,6,1
+2022,influenza_geral,2,15 a 49 anos,3,0
+2022,influenza_geral,2,2 a 4 anos,2,0
+2022,influenza_geral,2,65 anos ou +,6,5
+2022,influenza_geral,2,< 2 anos,1,0
+2022,influenza_geral,5,50 a 64 anos,1,0
+2022,influenza_geral,21,2 a 4 anos,1,0
+2022,influenza_geral,42,65 anos ou +,1,0
+2022,influenza_geral,42,< 2 anos,1,0
+2022,influenza_geral,46,5 a 14 anos,1,0
+2022,influenza_geral,51,65 anos ou +,1,0
+2022,influenza_h1n1,1,2 a 4 anos,1,0
+2022,influenza_h3n2,1,15 a 49 anos,6,1
+2022,influenza_h3n2,1,2 a 4 anos,1,0
+2022,influenza_h3n2,1,50 a 64 anos,10,2
+2022,influenza_h3n2,1,65 anos ou +,27,11
+2022,influenza_h3n2,1,< 2 anos,6,1
+2022,influenza_h3n2,2,15 a 49 anos,3,0
+2022,influenza_h3n2,2,2 a 4 anos,2,0
+2022,influenza_h3n2,2,65 anos ou +,5,4
+2022,influenza_h3n2,2,< 2 anos,1,0
+2022,influenza_h3n2,5,50 a 64 anos,1,0
+2022,influenza_h3n2,21,2 a 4 anos,1,0
+2022,influenza_h3n2,42,< 2 anos,1,0
+2022,influenza_h3n2,46,5 a 14 anos,1,0
+2022,srag_total,1,15 a 49 anos,25,4
+2022,srag_total,1,2 a 4 anos,9,0
+2022,srag_total,1,5 a 14 anos,4,0
+2022,srag_total,1,50 a 64 anos,45,10
+2022,srag_total,1,65 anos ou +,150,46
+2022,srag_total,1,< 2 anos,8,1
+2022,srag_total,2,15 a 49 anos,34,4
+2022,srag_total,2,2 a 4 anos,5,0
+2022,srag_total,2,50 a 64 anos,33,8
+2022,srag_total,2,65 anos ou +,102,27
+2022,srag_total,2,< 2 anos,7,0
+2022,srag_total,2,Sem informação,1,0
+2022,srag_total,3,15 a 49 anos,21,4
+2022,srag_total,3,2 a 4 anos,1,0
+2022,srag_total,3,5 a 14 anos,2,1
+2022,srag_total,3,50 a 64 anos,28,11
+2022,srag_total,3,65 anos ou +,100,46
+2022,srag_total,3,< 2 anos,5,0
+2022,srag_total,3,Sem informação,1,1
+2022,srag_total,4,15 a 49 anos,31,10
+2022,srag_total,4,5 a 14 anos,1,0
+2022,srag_total,4,50 a 64 anos,33,10
+2022,srag_total,4,65 anos ou +,115,51
+2022,srag_total,4,< 2 anos,3,0
+2022,srag_total,4,Sem informação,1,1
+2022,srag_total,5,15 a 49 anos,19,2
+2022,srag_total,5,5 a 14 anos,1,0
+2022,srag_total,5,50 a 64 anos,29,13
+2022,srag_total,5,65 anos ou +,96,44
+2022,srag_total,5,< 2 anos,4,0
+2022,srag_total,6,15 a 49 anos,13,3
+2022,srag_total,6,5 a 14 anos,1,0
+2022,srag_total,6,50 a 64 anos,28,7
+2022,srag_total,6,65 anos ou +,74,31
+2022,srag_total,6,< 2 anos,2,0
+2022,srag_total,7,15 a 49 anos,10,1
+2022,srag_total,7,2 a 4 anos,3,0
+2022,srag_total,7,5 a 14 anos,2,0
+2022,srag_total,7,50 a 64 anos,11,1
+2022,srag_total,7,65 anos ou +,35,12
+2022,srag_total,7,< 2 anos,4,0
+2022,srag_total,8,15 a 49 anos,6,2
+2022,srag_total,8,2 a 4 anos,4,0
+2022,srag_total,8,5 a 14 anos,5,0
+2022,srag_total,8,50 a 64 anos,9,0
+2022,srag_total,8,65 anos ou +,22,9
+2022,srag_total,8,< 2 anos,4,0
+2022,srag_total,9,15 a 49 anos,13,2
+2022,srag_total,9,2 a 4 anos,6,0
+2022,srag_total,9,5 a 14 anos,7,0
+2022,srag_total,9,50 a 64 anos,6,0
+2022,srag_total,9,65 anos ou +,28,6
+2022,srag_total,9,< 2 anos,4,0
+2022,srag_total,10,15 a 49 anos,6,2
+2022,srag_total,10,2 a 4 anos,5,0
+2022,srag_total,10,5 a 14 anos,5,0
+2022,srag_total,10,50 a 64 anos,8,2
+2022,srag_total,10,65 anos ou +,23,8
+2022,srag_total,10,< 2 anos,10,0
+2022,srag_total,11,15 a 49 anos,6,1
+2022,srag_total,11,2 a 4 anos,10,0
+2022,srag_total,11,5 a 14 anos,4,0
+2022,srag_total,11,50 a 64 anos,9,1
+2022,srag_total,11,65 anos ou +,28,9
+2022,srag_total,11,< 2 anos,11,0
+2022,srag_total,12,15 a 49 anos,5,2
+2022,srag_total,12,2 a 4 anos,5,0
+2022,srag_total,12,5 a 14 anos,8,0
+2022,srag_total,12,50 a 64 anos,14,3
+2022,srag_total,12,65 anos ou +,23,4
+2022,srag_total,12,< 2 anos,10,0
+2022,srag_total,13,15 a 49 anos,7,0
+2022,srag_total,13,2 a 4 anos,3,0
+2022,srag_total,13,5 a 14 anos,7,0
+2022,srag_total,13,50 a 64 anos,8,1
+2022,srag_total,13,65 anos ou +,23,2
+2022,srag_total,13,< 2 anos,10,0
+2022,srag_total,14,15 a 49 anos,7,0
+2022,srag_total,14,2 a 4 anos,3,0
+2022,srag_total,14,5 a 14 anos,6,0
+2022,srag_total,14,50 a 64 anos,6,0
+2022,srag_total,14,65 anos ou +,12,3
+2022,srag_total,14,< 2 anos,4,0
+2022,srag_total,15,15 a 49 anos,4,0
+2022,srag_total,15,2 a 4 anos,8,0
+2022,srag_total,15,5 a 14 anos,3,0
+2022,srag_total,15,50 a 64 anos,11,1
+2022,srag_total,15,65 anos ou +,14,3
+2022,srag_total,15,< 2 anos,19,0
+2022,srag_total,16,15 a 49 anos,8,1
+2022,srag_total,16,2 a 4 anos,4,0
+2022,srag_total,16,5 a 14 anos,6,0
+2022,srag_total,16,50 a 64 anos,6,0
+2022,srag_total,16,65 anos ou +,15,0
+2022,srag_total,16,< 2 anos,15,0
+2022,srag_total,16,Sem informação,1,0
+2022,srag_total,17,15 a 49 anos,8,0
+2022,srag_total,17,2 a 4 anos,9,0
+2022,srag_total,17,5 a 14 anos,3,0
+2022,srag_total,17,50 a 64 anos,5,1
+2022,srag_total,17,65 anos ou +,18,4
+2022,srag_total,17,< 2 anos,16,0
+2022,srag_total,18,15 a 49 anos,4,0
+2022,srag_total,18,2 a 4 anos,9,0
+2022,srag_total,18,5 a 14 anos,7,1
+2022,srag_total,18,50 a 64 anos,11,1
+2022,srag_total,18,65 anos ou +,17,6
+2022,srag_total,18,< 2 anos,33,1
+2022,srag_total,19,15 a 49 anos,10,2
+2022,srag_total,19,2 a 4 anos,8,0
+2022,srag_total,19,5 a 14 anos,4,0
+2022,srag_total,19,50 a 64 anos,11,3
+2022,srag_total,19,65 anos ou +,17,3
+2022,srag_total,19,< 2 anos,40,3
+2022,srag_total,20,15 a 49 anos,6,0
+2022,srag_total,20,2 a 4 anos,16,0
+2022,srag_total,20,5 a 14 anos,3,0
+2022,srag_total,20,50 a 64 anos,14,0
+2022,srag_total,20,65 anos ou +,15,3
+2022,srag_total,20,< 2 anos,45,0
+2022,srag_total,21,15 a 49 anos,8,0
+2022,srag_total,21,2 a 4 anos,13,0
+2022,srag_total,21,5 a 14 anos,5,0
+2022,srag_total,21,50 a 64 anos,8,3
+2022,srag_total,21,65 anos ou +,13,3
+2022,srag_total,21,< 2 anos,61,0
+2022,srag_total,22,15 a 49 anos,6,3
+2022,srag_total,22,2 a 4 anos,10,0
+2022,srag_total,22,5 a 14 anos,12,0
+2022,srag_total,22,50 a 64 anos,11,3
+2022,srag_total,22,65 anos ou +,18,0
+2022,srag_total,22,< 2 anos,44,1
+2022,srag_total,22,Sem informação,1,0
+2022,srag_total,23,15 a 49 anos,15,4
+2022,srag_total,23,2 a 4 anos,9,0
+2022,srag_total,23,5 a 14 anos,3,0
+2022,srag_total,23,50 a 64 anos,17,3
+2022,srag_total,23,65 anos ou +,37,4
+2022,srag_total,23,< 2 anos,47,0
+2022,srag_total,24,15 a 49 anos,11,2
+2022,srag_total,24,2 a 4 anos,10,0
+2022,srag_total,24,5 a 14 anos,8,0
+2022,srag_total,24,50 a 64 anos,10,3
+2022,srag_total,24,65 anos ou +,50,9
+2022,srag_total,24,< 2 anos,44,0
+2022,srag_total,25,15 a 49 anos,16,2
+2022,srag_total,25,2 a 4 anos,9,0
+2022,srag_total,25,5 a 14 anos,3,0
+2022,srag_total,25,50 a 64 anos,16,3
+2022,srag_total,25,65 anos ou +,50,12
+2022,srag_total,25,< 2 anos,38,0
+2022,srag_total,26,15 a 49 anos,10,1
+2022,srag_total,26,2 a 4 anos,4,0
+2022,srag_total,26,5 a 14 anos,2,0
+2022,srag_total,26,50 a 64 anos,8,0
+2022,srag_total,26,65 anos ou +,35,11
+2022,srag_total,26,< 2 anos,27,0
+2022,srag_total,27,15 a 49 anos,9,2
+2022,srag_total,27,2 a 4 anos,8,0
+2022,srag_total,27,5 a 14 anos,5,0
+2022,srag_total,27,50 a 64 anos,17,4
+2022,srag_total,27,65 anos ou +,36,5
+2022,srag_total,27,< 2 anos,27,0
+2022,srag_total,28,15 a 49 anos,11,0
+2022,srag_total,28,2 a 4 anos,7,0
+2022,srag_total,28,5 a 14 anos,2,0
+2022,srag_total,28,50 a 64 anos,15,0
+2022,srag_total,28,65 anos ou +,58,9
+2022,srag_total,28,< 2 anos,18,0
+2022,srag_total,29,15 a 49 anos,6,2
+2022,srag_total,29,2 a 4 anos,1,0
+2022,srag_total,29,5 a 14 anos,3,0
+2022,srag_total,29,50 a 64 anos,5,0
+2022,srag_total,29,65 anos ou +,12,3
+2022,srag_total,29,< 2 anos,13,0
+2022,srag_total,30,15 a 49 anos,5,0
+2022,srag_total,30,2 a 4 anos,4,0
+2022,srag_total,30,5 a 14 anos,4,0
+2022,srag_total,30,50 a 64 anos,6,0
+2022,srag_total,30,65 anos ou +,16,3
+2022,srag_total,30,< 2 anos,5,0
+2022,srag_total,31,15 a 49 anos,7,1
+2022,srag_total,31,2 a 4 anos,7,0
+2022,srag_total,31,5 a 14 anos,10,0
+2022,srag_total,31,50 a 64 anos,8,1
+2022,srag_total,31,65 anos ou +,25,2
+2022,srag_total,31,< 2 anos,17,2
+2022,srag_total,32,15 a 49 anos,5,2
+2022,srag_total,32,2 a 4 anos,11,0
+2022,srag_total,32,5 a 14 anos,9,0
+2022,srag_total,32,50 a 64 anos,8,2
+2022,srag_total,32,65 anos ou +,18,2
+2022,srag_total,32,< 2 anos,9,0
+2022,srag_total,33,15 a 49 anos,11,0
+2022,srag_total,33,2 a 4 anos,5,0
+2022,srag_total,33,5 a 14 anos,8,0
+2022,srag_total,33,50 a 64 anos,4,0
+2022,srag_total,33,65 anos ou +,19,2
+2022,srag_total,33,< 2 anos,20,0
+2022,srag_total,34,15 a 49 anos,5,1
+2022,srag_total,34,2 a 4 anos,6,0
+2022,srag_total,34,5 a 14 anos,2,0
+2022,srag_total,34,50 a 64 anos,2,0
+2022,srag_total,34,65 anos ou +,22,2
+2022,srag_total,34,< 2 anos,13,0
+2022,srag_total,35,15 a 49 anos,5,0
+2022,srag_total,35,2 a 4 anos,6,0
+2022,srag_total,35,5 a 14 anos,4,0
+2022,srag_total,35,50 a 64 anos,5,0
+2022,srag_total,35,65 anos ou +,13,1
+2022,srag_total,35,< 2 anos,14,1
+2022,srag_total,36,15 a 49 anos,4,2
+2022,srag_total,36,2 a 4 anos,2,0
+2022,srag_total,36,5 a 14 anos,2,0
+2022,srag_total,36,50 a 64 anos,11,0
+2022,srag_total,36,65 anos ou +,17,1
+2022,srag_total,36,< 2 anos,14,0
+2022,srag_total,36,Sem informação,1,0
+2022,srag_total,37,15 a 49 anos,4,0
+2022,srag_total,37,2 a 4 anos,2,0
+2022,srag_total,37,5 a 14 anos,5,0
+2022,srag_total,37,50 a 64 anos,15,1
+2022,srag_total,37,65 anos ou +,25,2
+2022,srag_total,37,< 2 anos,16,0
+2022,srag_total,38,15 a 49 anos,3,0
+2022,srag_total,38,2 a 4 anos,14,0
+2022,srag_total,38,5 a 14 anos,3,0
+2022,srag_total,38,50 a 64 anos,12,1
+2022,srag_total,38,65 anos ou +,23,2
+2022,srag_total,38,< 2 anos,15,0
+2022,srag_total,39,15 a 49 anos,6,0
+2022,srag_total,39,2 a 4 anos,5,0
+2022,srag_total,39,5 a 14 anos,5,0
+2022,srag_total,39,50 a 64 anos,7,0
+2022,srag_total,39,65 anos ou +,27,2
+2022,srag_total,39,< 2 anos,13,0
+2022,srag_total,40,15 a 49 anos,7,1
+2022,srag_total,40,2 a 4 anos,7,0
+2022,srag_total,40,5 a 14 anos,3,0
+2022,srag_total,40,50 a 64 anos,8,0
+2022,srag_total,40,65 anos ou +,18,2
+2022,srag_total,40,< 2 anos,15,0
+2022,srag_total,41,15 a 49 anos,5,0
+2022,srag_total,41,2 a 4 anos,7,0
+2022,srag_total,41,5 a 14 anos,6,0
+2022,srag_total,41,50 a 64 anos,4,0
+2022,srag_total,41,65 anos ou +,22,1
+2022,srag_total,41,< 2 anos,15,2
+2022,srag_total,42,15 a 49 anos,3,0
+2022,srag_total,42,2 a 4 anos,18,0
+2022,srag_total,42,5 a 14 anos,2,0
+2022,srag_total,42,50 a 64 anos,8,0
+2022,srag_total,42,65 anos ou +,29,1
+2022,srag_total,42,< 2 anos,18,0
+2022,srag_total,43,15 a 49 anos,9,0
+2022,srag_total,43,2 a 4 anos,9,0
+2022,srag_total,43,5 a 14 anos,11,0
+2022,srag_total,43,50 a 64 anos,11,0
+2022,srag_total,43,65 anos ou +,27,4
+2022,srag_total,43,< 2 anos,13,0
+2022,srag_total,44,15 a 49 anos,5,0
+2022,srag_total,44,2 a 4 anos,10,0
+2022,srag_total,44,5 a 14 anos,5,0
+2022,srag_total,44,50 a 64 anos,9,0
+2022,srag_total,44,65 anos ou +,35,5
+2022,srag_total,44,< 2 anos,14,0
+2022,srag_total,45,15 a 49 anos,9,1
+2022,srag_total,45,2 a 4 anos,7,0
+2022,srag_total,45,5 a 14 anos,7,2
+2022,srag_total,45,50 a 64 anos,16,5
+2022,srag_total,45,65 anos ou +,37,10
+2022,srag_total,45,< 2 anos,15,1
+2022,srag_total,45,Sem informação,2,2
+2022,srag_total,46,15 a 49 anos,6,0
+2022,srag_total,46,2 a 4 anos,8,0
+2022,srag_total,46,5 a 14 anos,8,0
+2022,srag_total,46,50 a 64 anos,14,3
+2022,srag_total,46,65 anos ou +,64,13
+2022,srag_total,46,< 2 anos,31,1
+2022,srag_total,46,Sem informação,1,0
+2022,srag_total,47,15 a 49 anos,10,1
+2022,srag_total,47,2 a 4 anos,10,0
+2022,srag_total,47,5 a 14 anos,2,0
+2022,srag_total,47,50 a 64 anos,16,0
+2022,srag_total,47,65 anos ou +,38,9
+2022,srag_total,47,< 2 anos,15,0
+2022,srag_total,48,15 a 49 anos,7,1
+2022,srag_total,48,2 a 4 anos,7,0
+2022,srag_total,48,5 a 14 anos,8,0
+2022,srag_total,48,50 a 64 anos,6,0
+2022,srag_total,48,65 anos ou +,22,4
+2022,srag_total,48,< 2 anos,16,0
+2022,srag_total,49,15 a 49 anos,1,0
+2022,srag_total,49,2 a 4 anos,12,0
+2022,srag_total,49,5 a 14 anos,4,0
+2022,srag_total,49,50 a 64 anos,12,0
+2022,srag_total,49,65 anos ou +,27,3
+2022,srag_total,49,< 2 anos,11,0
+2022,srag_total,49,Sem informação,1,0
+2022,srag_total,50,15 a 49 anos,5,0
+2022,srag_total,50,2 a 4 anos,7,0
+2022,srag_total,50,5 a 14 anos,9,0
+2022,srag_total,50,50 a 64 anos,6,0
+2022,srag_total,50,65 anos ou +,29,2
+2022,srag_total,50,< 2 anos,19,1
+2022,srag_total,51,15 a 49 anos,6,0
+2022,srag_total,51,2 a 4 anos,5,0
+2022,srag_total,51,5 a 14 anos,12,0
+2022,srag_total,51,50 a 64 anos,5,1
+2022,srag_total,51,65 anos ou +,22,3
+2022,srag_total,51,< 2 anos,15,0
+2022,srag_total,52,15 a 49 anos,6,0
+2022,srag_total,52,2 a 4 anos,3,0
+2022,srag_total,52,5 a 14 anos,5,0
+2022,srag_total,52,50 a 64 anos,6,0
+2022,srag_total,52,65 anos ou +,16,0
+2022,srag_total,52,< 2 anos,12,0
+2022,covid,1,15 a 49 anos,1,1
+2022,covid,1,50 a 64 anos,3,0
+2022,covid,1,65 anos ou +,23,11
+2022,covid,1,< 2 anos,1,0
+2022,covid,2,15 a 49 anos,6,2
+2022,covid,2,2 a 4 anos,1,0
+2022,covid,2,50 a 64 anos,11,2
+2022,covid,2,65 anos ou +,22,8
+2022,covid,2,< 2 anos,1,0
+2022,covid,3,15 a 49 anos,14,2
+2022,covid,3,5 a 14 anos,1,1
+2022,covid,3,50 a 64 anos,19,10
+2022,covid,3,65 anos ou +,63,36
+2022,covid,3,< 2 anos,2,0
+2022,covid,3,Sem informação,1,1
+2022,covid,4,15 a 49 anos,19,8
+2022,covid,4,5 a 14 anos,1,0
+2022,covid,4,50 a 64 anos,20,9
+2022,covid,4,65 anos ou +,91,49
+2022,covid,4,< 2 anos,1,0
+2022,covid,4,Sem informação,1,1
+2022,covid,5,15 a 49 anos,8,2
+2022,covid,5,50 a 64 anos,16,12
+2022,covid,5,65 anos ou +,57,35
+2022,covid,5,< 2 anos,4,0
+2022,covid,6,15 a 49 anos,4,2
+2022,covid,6,50 a 64 anos,12,7
+2022,covid,6,65 anos ou +,32,19
+2022,covid,7,15 a 49 anos,3,1
+2022,covid,7,50 a 64 anos,2,0
+2022,covid,7,65 anos ou +,9,6
+2022,covid,8,15 a 49 anos,3,2
+2022,covid,8,50 a 64 anos,1,0
+2022,covid,8,65 anos ou +,4,4
+2022,covid,9,15 a 49 anos,2,1
+2022,covid,9,65 anos ou +,3,1
+2022,covid,10,65 anos ou +,2,1
+2022,covid,11,65 anos ou +,2,2
+2022,covid,12,50 a 64 anos,1,0
+2022,covid,12,65 anos ou +,1,1
+2022,covid,13,65 anos ou +,2,1
+2022,covid,14,65 anos ou +,1,1
+2022,covid,15,5 a 14 anos,1,0
+2022,covid,15,65 anos ou +,1,0
+2022,covid,15,< 2 anos,2,0
+2022,covid,16,5 a 14 anos,1,0
+2022,covid,17,15 a 49 anos,1,0
+2022,covid,18,2 a 4 anos,1,0
+2022,covid,18,65 anos ou +,5,3
+2022,covid,18,< 2 anos,2,0
+2022,covid,19,15 a 49 anos,1,0
+2022,covid,19,50 a 64 anos,2,2
+2022,covid,19,65 anos ou +,2,1
+2022,covid,19,< 2 anos,1,0
+2022,covid,20,15 a 49 anos,1,0
+2022,covid,20,2 a 4 anos,1,0
+2022,covid,20,50 a 64 anos,1,0
+2022,covid,20,65 anos ou +,1,1
+2022,covid,21,15 a 49 anos,1,0
+2022,covid,21,65 anos ou +,2,1
+2022,covid,21,< 2 anos,2,0
+2022,covid,22,15 a 49 anos,1,0
+2022,covid,22,2 a 4 anos,1,0
+2022,covid,22,50 a 64 anos,3,2
+2022,covid,22,65 anos ou +,2,0
+2022,covid,22,< 2 anos,3,0
+2022,covid,23,15 a 49 anos,3,1
+2022,covid,23,2 a 4 anos,1,0
+2022,covid,23,50 a 64 anos,1,1
+2022,covid,23,65 anos ou +,10,0
+2022,covid,23,< 2 anos,2,0
+2022,covid,24,15 a 49 anos,2,1
+2022,covid,24,50 a 64 anos,2,2
+2022,covid,24,65 anos ou +,26,6
+2022,covid,24,< 2 anos,4,0
+2022,covid,25,15 a 49 anos,4,1
+2022,covid,25,5 a 14 anos,2,0
+2022,covid,25,50 a 64 anos,9,2
+2022,covid,25,65 anos ou +,27,11
+2022,covid,25,< 2 anos,5,0
+2022,covid,26,15 a 49 anos,5,1
+2022,covid,26,2 a 4 anos,1,0
+2022,covid,26,50 a 64 anos,3,0
+2022,covid,26,65 anos ou +,18,9
+2022,covid,26,< 2 anos,5,0
+2022,covid,27,15 a 49 anos,3,2
+2022,covid,27,2 a 4 anos,1,0
+2022,covid,27,50 a 64 anos,8,4
+2022,covid,27,65 anos ou +,12,1
+2022,covid,27,< 2 anos,1,0
+2022,covid,28,50 a 64 anos,2,0
+2022,covid,28,65 anos ou +,15,8
+2022,covid,28,< 2 anos,5,0
+2022,covid,29,15 a 49 anos,2,0
+2022,covid,29,65 anos ou +,3,2
+2022,covid,29,< 2 anos,1,0
+2022,covid,30,15 a 49 anos,1,0
+2022,covid,30,50 a 64 anos,1,0
+2022,covid,30,65 anos ou +,5,2
+2022,covid,31,5 a 14 anos,1,0
+2022,covid,31,50 a 64 anos,1,1
+2022,covid,31,65 anos ou +,5,0
+2022,covid,31,< 2 anos,2,0
+2022,covid,32,50 a 64 anos,1,1
+2022,covid,32,65 anos ou +,3,0
+2022,covid,33,65 anos ou +,2,2
+2022,covid,34,15 a 49 anos,1,0
+2022,covid,35,65 anos ou +,1,1
+2022,covid,36,15 a 49 anos,2,2
+2022,covid,37,65 anos ou +,1,0
+2022,covid,38,65 anos ou +,1,1
+2022,covid,39,65 anos ou +,1,0
+2022,covid,40,65 anos ou +,3,1
+2022,covid,41,50 a 64 anos,1,0
+2022,covid,41,65 anos ou +,1,1
+2022,covid,41,< 2 anos,1,0
+2022,covid,42,50 a 64 anos,3,0
+2022,covid,42,65 anos ou +,3,0
+2022,covid,43,15 a 49 anos,3,0
+2022,covid,43,65 anos ou +,7,3
+2022,covid,44,15 a 49 anos,2,0
+2022,covid,44,2 a 4 anos,1,0
+2022,covid,44,65 anos ou +,14,2
+2022,covid,44,< 2 anos,2,0
+2022,covid,45,15 a 49 anos,5,1
+2022,covid,45,2 a 4 anos,1,0
+2022,covid,45,5 a 14 anos,2,2
+2022,covid,45,50 a 64 anos,13,5
+2022,covid,45,65 anos ou +,23,8
+2022,covid,45,< 2 anos,5,1
+2022,covid,45,Sem informação,2,2
+2022,covid,46,15 a 49 anos,4,0
+2022,covid,46,2 a 4 anos,1,0
+2022,covid,46,5 a 14 anos,3,0
+2022,covid,46,50 a 64 anos,8,3
+2022,covid,46,65 anos ou +,35,10
+2022,covid,46,< 2 anos,7,0
+2022,covid,47,15 a 49 anos,3,1
+2022,covid,47,50 a 64 anos,6,0
+2022,covid,47,65 anos ou +,14,8
+2022,covid,47,< 2 anos,4,0
+2022,covid,48,15 a 49 anos,2,0
+2022,covid,48,5 a 14 anos,1,0
+2022,covid,48,65 anos ou +,11,4
+2022,covid,48,< 2 anos,3,0
+2022,covid,49,65 anos ou +,9,3
+2022,covid,50,65 anos ou +,5,1
+2022,covid,51,50 a 64 anos,1,1
+2022,covid,51,65 anos ou +,1,1
+2022,covid,51,< 2 anos,1,0
+2022,covid,52,50 a 64 anos,1,0
+2022,covid,52,65 anos ou +,1,0
+2022,vsr,6,< 2 anos,1,0
+2022,vsr,7,5 a 14 anos,1,0
+2022,vsr,10,< 2 anos,1,0
+2022,vsr,11,< 2 anos,3,0
+2022,vsr,13,2 a 4 anos,1,0
+2022,vsr,13,< 2 anos,2,0
+2022,vsr,15,2 a 4 anos,1,0
+2022,vsr,15,5 a 14 anos,1,0
+2022,vsr,15,< 2 anos,3,0
+2022,vsr,16,5 a 14 anos,1,0
+2022,vsr,16,< 2 anos,4,0
+2022,vsr,17,2 a 4 anos,1,0
+2022,vsr,17,< 2 anos,5,0
+2022,vsr,18,2 a 4 anos,2,0
+2022,vsr,18,5 a 14 anos,1,0
+2022,vsr,18,65 anos ou +,1,0
+2022,vsr,18,< 2 anos,9,0
+2022,vsr,19,2 a 4 anos,1,0
+2022,vsr,19,< 2 anos,11,1
+2022,vsr,20,2 a 4 anos,2,0
+2022,vsr,20,< 2 anos,10,0
+2022,vsr,21,2 a 4 anos,2,0
+2022,vsr,21,< 2 anos,12,0
+2022,vsr,22,< 2 anos,9,0
+2022,vsr,23,< 2 anos,11,0
+2022,vsr,24,2 a 4 anos,2,0
+2022,vsr,24,< 2 anos,5,0
+2022,vsr,25,2 a 4 anos,2,0
+2022,vsr,25,65 anos ou +,1,0
+2022,vsr,25,< 2 anos,5,0
+2022,vsr,26,5 a 14 anos,1,0
+2022,vsr,26,< 2 anos,3,0
+2022,vsr,29,< 2 anos,1,0
+2022,vsr,30,2 a 4 anos,1,0
+2022,vsr,30,< 2 anos,1,0
+2022,vsr,44,< 2 anos,1,0
+2022,vsr,50,5 a 14 anos,1,0
+2022,vsr,50,< 2 anos,1,0
+2022,vsr,51,2 a 4 anos,1,0
+2022,vsr,51,5 a 14 anos,1,0
+2022,vsr,51,< 2 anos,1,0
+2023,influenza_A_total,1,5 a 14 anos,1,0
+2023,influenza_A_total,3,15 a 49 anos,1,0
+2023,influenza_A_total,5,< 2 anos,1,0
+2023,influenza_A_total,6,5 a 14 anos,1,0
+2023,influenza_A_total,7,15 a 49 anos,1,0
+2023,influenza_A_total,8,50 a 64 anos,1,0
+2023,influenza_A_total,10,5 a 14 anos,1,0
+2023,influenza_A_total,10,65 anos ou +,1,0
+2023,influenza_A_total,11,50 a 64 anos,1,0
+2023,influenza_A_total,12,2 a 4 anos,1,0
+2023,influenza_A_total,14,50 a 64 anos,1,0
+2023,influenza_A_total,17,< 2 anos,1,0
+2023,influenza_A_total,19,< 2 anos,1,0
+2023,influenza_A_total,21,65 anos ou +,1,0
+2023,influenza_A_total,22,65 anos ou +,1,0
+2023,influenza_A_total,23,65 anos ou +,1,0
+2023,influenza_A_total,26,65 anos ou +,1,1
+2023,influenza_A_total,27,< 2 anos,1,0
+2023,influenza_A_total,28,65 anos ou +,1,1
+2023,influenza_A_total,29,< 2 anos,1,0
+2023,influenza_A_total,30,< 2 anos,1,0
+2023,influenza_A_total,31,< 2 anos,1,0
+2023,influenza_A_total,32,65 anos ou +,1,0
+2023,influenza_B_total,10,5 a 14 anos,1,0
+2023,influenza_B_total,10,< 2 anos,1,0
+2023,influenza_B_total,11,15 a 49 anos,1,0
+2023,influenza_B_total,11,< 2 anos,2,0
+2023,influenza_B_total,12,65 anos ou +,4,1
+2023,influenza_B_total,12,< 2 anos,1,0
+2023,influenza_B_total,13,5 a 14 anos,3,0
+2023,influenza_B_total,13,50 a 64 anos,2,0
+2023,influenza_B_total,13,< 2 anos,1,1
+2023,influenza_B_total,15,5 a 14 anos,1,0
+2023,influenza_B_total,15,65 anos ou +,2,0
+2023,influenza_B_total,15,< 2 anos,5,2
+2023,influenza_B_total,18,2 a 4 anos,1,0
+2023,influenza_B_total,19,65 anos ou +,1,0
+2023,influenza_B_total,24,< 2 anos,1,0
+2023,influenza_geral,1,5 a 14 anos,1,0
+2023,influenza_geral,3,15 a 49 anos,1,0
+2023,influenza_geral,5,< 2 anos,1,0
+2023,influenza_geral,6,5 a 14 anos,1,0
+2023,influenza_geral,7,15 a 49 anos,1,0
+2023,influenza_geral,8,50 a 64 anos,1,0
+2023,influenza_geral,10,5 a 14 anos,2,0
+2023,influenza_geral,10,65 anos ou +,1,0
+2023,influenza_geral,10,< 2 anos,1,0
+2023,influenza_geral,11,15 a 49 anos,1,0
+2023,influenza_geral,11,50 a 64 anos,1,0
+2023,influenza_geral,11,< 2 anos,2,0
+2023,influenza_geral,12,2 a 4 anos,1,0
+2023,influenza_geral,12,65 anos ou +,4,1
+2023,influenza_geral,12,< 2 anos,1,0
+2023,influenza_geral,13,5 a 14 anos,3,0
+2023,influenza_geral,13,50 a 64 anos,2,0
+2023,influenza_geral,13,< 2 anos,1,1
+2023,influenza_geral,14,50 a 64 anos,1,0
+2023,influenza_geral,15,5 a 14 anos,1,0
+2023,influenza_geral,15,65 anos ou +,2,0
+2023,influenza_geral,15,< 2 anos,5,2
+2023,influenza_geral,17,< 2 anos,1,0
+2023,influenza_geral,18,2 a 4 anos,1,0
+2023,influenza_geral,19,65 anos ou +,1,0
+2023,influenza_geral,19,< 2 anos,1,0
+2023,influenza_geral,21,65 anos ou +,1,0
+2023,influenza_geral,22,65 anos ou +,1,1
+2023,influenza_geral,23,65 anos ou +,1,0
+2023,influenza_geral,24,< 2 anos,1,0
+2023,influenza_geral,26,65 anos ou +,1,1
+2023,influenza_geral,27,< 2 anos,1,0
+2023,influenza_geral,28,65 anos ou +,1,1
+2023,influenza_geral,29,< 2 anos,1,0
+2023,influenza_geral,30,< 2 anos,1,0
+2023,influenza_geral,31,< 2 anos,1,0
+2023,influenza_geral,32,65 anos ou +,1,1
+2023,influenza_h1n1,1,5 a 14 anos,1,0
+2023,influenza_h1n1,3,15 a 49 anos,1,0
+2023,influenza_h1n1,5,< 2 anos,1,0
+2023,influenza_h1n1,6,5 a 14 anos,1,0
+2023,influenza_h1n1,7,15 a 49 anos,1,0
+2023,influenza_h1n1,10,5 a 14 anos,1,0
+2023,influenza_h1n1,10,65 anos ou +,1,0
+2023,influenza_h1n1,11,50 a 64 anos,1,0
+2023,influenza_h1n1,14,50 a 64 anos,1,0
+2023,influenza_h1n1,19,< 2 anos,1,0
+2023,influenza_h1n1,21,65 anos ou +,1,0
+2023,influenza_h1n1,22,65 anos ou +,1,1
+2023,influenza_h1n1,23,65 anos ou +,1,0
+2023,influenza_h1n1,26,65 anos ou +,1,1
+2023,influenza_h1n1,27,< 2 anos,1,0
+2023,influenza_h1n1,28,65 anos ou +,1,1
+2023,influenza_h1n1,29,< 2 anos,1,0
+2023,influenza_h1n1,30,< 2 anos,1,0
+2023,influenza_h1n1,31,< 2 anos,1,0
+2023,influenza_h1n1,32,65 anos ou +,1,1
+2023,srag_total,1,15 a 49 anos,5,1
+2023,srag_total,1,2 a 4 anos,10,0
+2023,srag_total,1,5 a 14 anos,5,0
+2023,srag_total,1,50 a 64 anos,16,1
+2023,srag_total,1,65 anos ou +,20,4
+2023,srag_total,1,< 2 anos,12,0
+2023,srag_total,2,15 a 49 anos,1,0
+2023,srag_total,2,2 a 4 anos,3,0
+2023,srag_total,2,5 a 14 anos,5,0
+2023,srag_total,2,50 a 64 anos,5,0
+2023,srag_total,2,65 anos ou +,13,3
+2023,srag_total,2,< 2 anos,8,0
+2023,srag_total,3,15 a 49 anos,5,0
+2023,srag_total,3,2 a 4 anos,3,0
+2023,srag_total,3,5 a 14 anos,3,0
+2023,srag_total,3,50 a 64 anos,5,1
+2023,srag_total,3,65 anos ou +,17,1
+2023,srag_total,3,< 2 anos,4,0
+2023,srag_total,4,15 a 49 anos,1,0
+2023,srag_total,4,2 a 4 anos,1,0
+2023,srag_total,4,50 a 64 anos,2,0
+2023,srag_total,4,65 anos ou +,9,1
+2023,srag_total,4,< 2 anos,3,1
+2023,srag_total,5,15 a 49 anos,3,0
+2023,srag_total,5,2 a 4 anos,3,0
+2023,srag_total,5,5 a 14 anos,3,0
+2023,srag_total,5,50 a 64 anos,4,0
+2023,srag_total,5,65 anos ou +,16,1
+2023,srag_total,5,< 2 anos,11,0
+2023,srag_total,6,15 a 49 anos,5,0
+2023,srag_total,6,2 a 4 anos,4,0
+2023,srag_total,6,5 a 14 anos,4,0
+2023,srag_total,6,50 a 64 anos,6,0
+2023,srag_total,6,65 anos ou +,15,2
+2023,srag_total,6,< 2 anos,9,0
+2023,srag_total,7,15 a 49 anos,5,1
+2023,srag_total,7,2 a 4 anos,5,1
+2023,srag_total,7,5 a 14 anos,8,0
+2023,srag_total,7,50 a 64 anos,3,0
+2023,srag_total,7,65 anos ou +,11,0
+2023,srag_total,7,< 2 anos,3,0
+2023,srag_total,8,15 a 49 anos,2,0
+2023,srag_total,8,2 a 4 anos,5,0
+2023,srag_total,8,5 a 14 anos,4,0
+2023,srag_total,8,50 a 64 anos,6,0
+2023,srag_total,8,65 anos ou +,26,0
+2023,srag_total,8,< 2 anos,3,0
+2023,srag_total,9,15 a 49 anos,8,0
+2023,srag_total,9,2 a 4 anos,3,0
+2023,srag_total,9,5 a 14 anos,4,0
+2023,srag_total,9,50 a 64 anos,6,0
+2023,srag_total,9,65 anos ou +,22,3
+2023,srag_total,9,< 2 anos,14,0
+2023,srag_total,10,15 a 49 anos,4,0
+2023,srag_total,10,2 a 4 anos,4,0
+2023,srag_total,10,5 a 14 anos,3,0
+2023,srag_total,10,50 a 64 anos,10,0
+2023,srag_total,10,65 anos ou +,21,2
+2023,srag_total,10,< 2 anos,8,0
+2023,srag_total,11,15 a 49 anos,6,0
+2023,srag_total,11,2 a 4 anos,4,0
+2023,srag_total,11,5 a 14 anos,4,0
+2023,srag_total,11,50 a 64 anos,3,1
+2023,srag_total,11,65 anos ou +,26,1
+2023,srag_total,11,< 2 anos,14,0
+2023,srag_total,12,15 a 49 anos,2,0
+2023,srag_total,12,2 a 4 anos,4,0
+2023,srag_total,12,5 a 14 anos,2,0
+2023,srag_total,12,50 a 64 anos,4,0
+2023,srag_total,12,65 anos ou +,23,4
+2023,srag_total,12,< 2 anos,17,0
+2023,srag_total,13,15 a 49 anos,1,0
+2023,srag_total,13,2 a 4 anos,4,0
+2023,srag_total,13,5 a 14 anos,10,0
+2023,srag_total,13,50 a 64 anos,7,1
+2023,srag_total,13,65 anos ou +,16,2
+2023,srag_total,13,< 2 anos,17,1
+2023,srag_total,14,15 a 49 anos,3,0
+2023,srag_total,14,2 a 4 anos,11,0
+2023,srag_total,14,5 a 14 anos,5,1
+2023,srag_total,14,50 a 64 anos,12,1
+2023,srag_total,14,65 anos ou +,20,3
+2023,srag_total,14,< 2 anos,19,1
+2023,srag_total,14,Sem informação,1,0
+2023,srag_total,15,15 a 49 anos,5,0
+2023,srag_total,15,2 a 4 anos,4,0
+2023,srag_total,15,5 a 14 anos,3,0
+2023,srag_total,15,50 a 64 anos,2,0
+2023,srag_total,15,65 anos ou +,21,5
+2023,srag_total,15,< 2 anos,35,5
+2023,srag_total,16,15 a 49 anos,12,1
+2023,srag_total,16,2 a 4 anos,5,0
+2023,srag_total,16,5 a 14 anos,4,0
+2023,srag_total,16,50 a 64 anos,1,0
+2023,srag_total,16,65 anos ou +,15,3
+2023,srag_total,16,< 2 anos,32,1
+2023,srag_total,17,15 a 49 anos,2,0
+2023,srag_total,17,2 a 4 anos,2,0
+2023,srag_total,17,5 a 14 anos,4,0
+2023,srag_total,17,50 a 64 anos,4,1
+2023,srag_total,17,65 anos ou +,12,3
+2023,srag_total,17,< 2 anos,18,2
+2023,srag_total,18,15 a 49 anos,7,0
+2023,srag_total,18,2 a 4 anos,8,0
+2023,srag_total,18,5 a 14 anos,2,0
+2023,srag_total,18,50 a 64 anos,5,3
+2023,srag_total,18,65 anos ou +,13,5
+2023,srag_total,18,< 2 anos,34,0
+2023,srag_total,19,15 a 49 anos,6,1
+2023,srag_total,19,2 a 4 anos,10,0
+2023,srag_total,19,5 a 14 anos,5,0
+2023,srag_total,19,50 a 64 anos,3,0
+2023,srag_total,19,65 anos ou +,12,0
+2023,srag_total,19,< 2 anos,39,2
+2023,srag_total,20,15 a 49 anos,3,1
+2023,srag_total,20,2 a 4 anos,6,0
+2023,srag_total,20,5 a 14 anos,1,0
+2023,srag_total,20,50 a 64 anos,7,0
+2023,srag_total,20,65 anos ou +,14,2
+2023,srag_total,20,< 2 anos,35,1
+2023,srag_total,21,15 a 49 anos,3,0
+2023,srag_total,21,2 a 4 anos,5,1
+2023,srag_total,21,5 a 14 anos,2,0
+2023,srag_total,21,50 a 64 anos,5,0
+2023,srag_total,21,65 anos ou +,12,4
+2023,srag_total,21,< 2 anos,30,2
+2023,srag_total,22,15 a 49 anos,3,0
+2023,srag_total,22,2 a 4 anos,4,0
+2023,srag_total,22,5 a 14 anos,1,0
+2023,srag_total,22,50 a 64 anos,4,0
+2023,srag_total,22,65 anos ou +,8,2
+2023,srag_total,22,< 2 anos,26,0
+2023,srag_total,23,15 a 49 anos,6,0
+2023,srag_total,23,2 a 4 anos,5,0
+2023,srag_total,23,5 a 14 anos,1,0
+2023,srag_total,23,50 a 64 anos,4,0
+2023,srag_total,23,65 anos ou +,14,0
+2023,srag_total,23,< 2 anos,23,0
+2023,srag_total,24,15 a 49 anos,7,1
+2023,srag_total,24,2 a 4 anos,3,0
+2023,srag_total,24,5 a 14 anos,1,0
+2023,srag_total,24,50 a 64 anos,1,0
+2023,srag_total,24,65 anos ou +,7,0
+2023,srag_total,24,< 2 anos,27,1
+2023,srag_total,25,15 a 49 anos,2,0
+2023,srag_total,25,2 a 4 anos,3,0
+2023,srag_total,25,5 a 14 anos,4,0
+2023,srag_total,25,50 a 64 anos,8,0
+2023,srag_total,25,65 anos ou +,8,1
+2023,srag_total,25,< 2 anos,31,0
+2023,srag_total,26,15 a 49 anos,3,1
+2023,srag_total,26,2 a 4 anos,5,0
+2023,srag_total,26,5 a 14 anos,3,0
+2023,srag_total,26,50 a 64 anos,5,0
+2023,srag_total,26,65 anos ou +,8,1
+2023,srag_total,26,< 2 anos,22,2
+2023,srag_total,27,15 a 49 anos,1,0
+2023,srag_total,27,2 a 4 anos,6,0
+2023,srag_total,27,5 a 14 anos,3,0
+2023,srag_total,27,50 a 64 anos,1,0
+2023,srag_total,27,65 anos ou +,8,1
+2023,srag_total,27,< 2 anos,20,0
+2023,srag_total,28,15 a 49 anos,1,0
+2023,srag_total,28,2 a 4 anos,3,0
+2023,srag_total,28,5 a 14 anos,1,0
+2023,srag_total,28,50 a 64 anos,5,2
+2023,srag_total,28,65 anos ou +,7,2
+2023,srag_total,28,< 2 anos,26,0
+2023,srag_total,29,15 a 49 anos,1,0
+2023,srag_total,29,2 a 4 anos,4,0
+2023,srag_total,29,5 a 14 anos,4,0
+2023,srag_total,29,50 a 64 anos,3,0
+2023,srag_total,29,65 anos ou +,6,0
+2023,srag_total,29,< 2 anos,24,1
+2023,srag_total,30,15 a 49 anos,3,1
+2023,srag_total,30,2 a 4 anos,2,0
+2023,srag_total,30,5 a 14 anos,2,0
+2023,srag_total,30,50 a 64 anos,2,0
+2023,srag_total,30,65 anos ou +,5,2
+2023,srag_total,30,< 2 anos,12,0
+2023,srag_total,31,15 a 49 anos,1,0
+2023,srag_total,31,2 a 4 anos,7,0
+2023,srag_total,31,5 a 14 anos,4,0
+2023,srag_total,31,50 a 64 anos,3,0
+2023,srag_total,31,65 anos ou +,6,3
+2023,srag_total,31,< 2 anos,10,1
+2023,srag_total,32,15 a 49 anos,2,0
+2023,srag_total,32,2 a 4 anos,7,0
+2023,srag_total,32,5 a 14 anos,4,0
+2023,srag_total,32,50 a 64 anos,2,0
+2023,srag_total,32,65 anos ou +,4,1
+2023,srag_total,32,< 2 anos,9,0
+2023,srag_total,33,15 a 49 anos,2,0
+2023,srag_total,33,2 a 4 anos,7,0
+2023,srag_total,33,5 a 14 anos,5,0
+2023,srag_total,33,50 a 64 anos,2,0
+2023,srag_total,33,65 anos ou +,3,1
+2023,srag_total,33,< 2 anos,7,0
+2023,srag_total,34,2 a 4 anos,5,0
+2023,srag_total,34,5 a 14 anos,6,0
+2023,srag_total,34,50 a 64 anos,1,0
+2023,srag_total,34,65 anos ou +,4,0
+2023,srag_total,34,< 2 anos,5,0
+2023,srag_total,35,2 a 4 anos,6,0
+2023,srag_total,35,5 a 14 anos,7,0
+2023,srag_total,35,50 a 64 anos,2,0
+2023,srag_total,35,65 anos ou +,1,0
+2023,srag_total,35,< 2 anos,14,0
+2023,srag_total,36,15 a 49 anos,1,0
+2023,srag_total,36,2 a 4 anos,6,0
+2023,srag_total,36,5 a 14 anos,4,0
+2023,srag_total,36,50 a 64 anos,2,0
+2023,srag_total,36,65 anos ou +,5,0
+2023,srag_total,36,< 2 anos,9,0
+2023,srag_total,37,2 a 4 anos,9,0
+2023,srag_total,37,50 a 64 anos,3,0
+2023,srag_total,37,65 anos ou +,4,1
+2023,srag_total,37,< 2 anos,11,0
+2023,srag_total,38,15 a 49 anos,2,0
+2023,srag_total,38,2 a 4 anos,6,0
+2023,srag_total,38,5 a 14 anos,1,0
+2023,srag_total,38,50 a 64 anos,1,0
+2023,srag_total,38,65 anos ou +,1,0
+2023,srag_total,38,< 2 anos,12,0
+2023,srag_total,39,2 a 4 anos,6,0
+2023,srag_total,39,5 a 14 anos,6,0
+2023,srag_total,39,65 anos ou +,1,0
+2023,srag_total,39,< 2 anos,8,0
+2023,srag_total,40,15 a 49 anos,1,0
+2023,srag_total,40,2 a 4 anos,4,0
+2023,srag_total,40,5 a 14 anos,2,0
+2023,srag_total,40,50 a 64 anos,3,0
+2023,srag_total,40,65 anos ou +,4,0
+2023,srag_total,40,< 2 anos,21,0
+2023,srag_total,41,2 a 4 anos,3,0
+2023,srag_total,41,5 a 14 anos,4,0
+2023,srag_total,41,50 a 64 anos,1,0
+2023,srag_total,41,65 anos ou +,2,1
+2023,srag_total,41,< 2 anos,8,0
+2023,srag_total,42,2 a 4 anos,4,0
+2023,srag_total,42,5 a 14 anos,4,0
+2023,srag_total,42,50 a 64 anos,2,0
+2023,srag_total,42,65 anos ou +,1,0
+2023,srag_total,42,< 2 anos,9,0
+2023,srag_total,43,15 a 49 anos,1,0
+2023,srag_total,43,2 a 4 anos,5,0
+2023,srag_total,43,5 a 14 anos,5,0
+2023,srag_total,43,50 a 64 anos,1,0
+2023,srag_total,43,65 anos ou +,4,1
+2023,srag_total,43,< 2 anos,9,0
+2023,srag_total,44,2 a 4 anos,2,0
+2023,srag_total,44,5 a 14 anos,5,0
+2023,srag_total,44,< 2 anos,9,0
+2023,srag_total,45,15 a 49 anos,2,0
+2023,srag_total,45,2 a 4 anos,6,0
+2023,srag_total,45,5 a 14 anos,4,0
+2023,srag_total,45,65 anos ou +,8,2
+2023,srag_total,45,< 2 anos,18,0
+2023,srag_total,46,2 a 4 anos,3,0
+2023,srag_total,46,5 a 14 anos,4,0
+2023,srag_total,46,50 a 64 anos,1,0
+2023,srag_total,46,65 anos ou +,1,1
+2023,srag_total,46,< 2 anos,6,0
+2023,srag_total,47,15 a 49 anos,2,0
+2023,srag_total,47,2 a 4 anos,8,0
+2023,srag_total,47,5 a 14 anos,4,0
+2023,srag_total,47,65 anos ou +,4,0
+2023,srag_total,47,< 2 anos,7,0
+2023,srag_total,48,2 a 4 anos,3,0
+2023,srag_total,48,5 a 14 anos,2,0
+2023,srag_total,48,50 a 64 anos,2,0
+2023,srag_total,48,65 anos ou +,2,1
+2023,srag_total,48,< 2 anos,10,0
+2023,srag_total,49,15 a 49 anos,1,1
+2023,srag_total,49,2 a 4 anos,3,0
+2023,srag_total,49,5 a 14 anos,2,0
+2023,srag_total,49,50 a 64 anos,2,0
+2023,srag_total,49,65 anos ou +,6,2
+2023,srag_total,49,< 2 anos,8,0
+2023,srag_total,50,15 a 49 anos,1,0
+2023,srag_total,50,2 a 4 anos,1,0
+2023,srag_total,50,65 anos ou +,15,3
+2023,srag_total,50,< 2 anos,9,1
+2023,srag_total,50,Sem informação,1,1
+2023,srag_total,51,15 a 49 anos,1,0
+2023,srag_total,51,5 a 14 anos,1,0
+2023,srag_total,51,50 a 64 anos,1,0
+2023,srag_total,51,65 anos ou +,3,1
+2023,srag_total,51,< 2 anos,5,0
+2023,srag_total,52,15 a 49 anos,1,0
+2023,srag_total,52,2 a 4 anos,2,0
+2023,srag_total,52,5 a 14 anos,3,0
+2023,srag_total,52,65 anos ou +,9,2
+2023,srag_total,52,< 2 anos,4,0
+2023,covid,1,2 a 4 anos,1,0
+2023,covid,1,65 anos ou +,2,2
+2023,covid,2,65 anos ou +,1,1
+2023,covid,2,< 2 anos,1,0
+2023,covid,3,65 anos ou +,2,1
+2023,covid,3,< 2 anos,1,0
+2023,covid,4,50 a 64 anos,1,0
+2023,covid,4,65 anos ou +,2,1
+2023,covid,5,65 anos ou +,5,1
+2023,covid,6,< 2 anos,1,0
+2023,covid,7,15 a 49 anos,2,1
+2023,covid,7,2 a 4 anos,1,1
+2023,covid,7,5 a 14 anos,1,0
+2023,covid,8,65 anos ou +,2,0
+2023,covid,9,15 a 49 anos,2,0
+2023,covid,9,65 anos ou +,3,2
+2023,covid,9,< 2 anos,1,0
+2023,covid,10,65 anos ou +,4,1
+2023,covid,10,< 2 anos,1,0
+2023,covid,11,2 a 4 anos,1,0
+2023,covid,11,50 a 64 anos,1,1
+2023,covid,11,65 anos ou +,3,1
+2023,covid,11,< 2 anos,3,0
+2023,covid,12,15 a 49 anos,1,0
+2023,covid,12,2 a 4 anos,1,0
+2023,covid,12,65 anos ou +,4,2
+2023,covid,13,50 a 64 anos,1,1
+2023,covid,13,65 anos ou +,3,1
+2023,covid,14,15 a 49 anos,1,0
+2023,covid,14,2 a 4 anos,2,0
+2023,covid,14,5 a 14 anos,1,0
+2023,covid,14,50 a 64 anos,2,0
+2023,covid,14,65 anos ou +,9,2
+2023,covid,14,< 2 anos,1,0
+2023,covid,15,15 a 49 anos,2,0
+2023,covid,15,65 anos ou +,9,4
+2023,covid,15,< 2 anos,2,0
+2023,covid,16,15 a 49 anos,5,0
+2023,covid,16,50 a 64 anos,1,0
+2023,covid,16,65 anos ou +,6,1
+2023,covid,16,< 2 anos,5,1
+2023,covid,17,5 a 14 anos,1,0
+2023,covid,17,50 a 64 anos,2,1
+2023,covid,17,65 anos ou +,8,3
+2023,covid,17,< 2 anos,4,1
+2023,covid,18,15 a 49 anos,5,0
+2023,covid,18,50 a 64 anos,1,1
+2023,covid,18,65 anos ou +,7,3
+2023,covid,18,< 2 anos,5,0
+2023,covid,19,15 a 49 anos,2,1
+2023,covid,19,5 a 14 anos,1,0
+2023,covid,19,65 anos ou +,4,0
+2023,covid,19,< 2 anos,3,0
+2023,covid,20,50 a 64 anos,1,0
+2023,covid,20,65 anos ou +,5,1
+2023,covid,20,< 2 anos,4,0
+2023,covid,21,50 a 64 anos,2,0
+2023,covid,21,65 anos ou +,1,1
+2023,covid,21,< 2 anos,2,1
+2023,covid,22,15 a 49 anos,1,0
+2023,covid,22,65 anos ou +,5,1
+2023,covid,22,< 2 anos,2,0
+2023,covid,23,15 a 49 anos,1,0
+2023,covid,23,50 a 64 anos,1,0
+2023,covid,23,65 anos ou +,1,0
+2023,covid,24,15 a 49 anos,1,0
+2023,covid,24,50 a 64 anos,1,0
+2023,covid,25,50 a 64 anos,1,0
+2023,covid,25,65 anos ou +,2,0
+2023,covid,26,15 a 49 anos,1,1
+2023,covid,26,65 anos ou +,1,0
+2023,covid,26,< 2 anos,1,1
+2023,covid,27,2 a 4 anos,1,0
+2023,covid,28,65 anos ou +,2,1
+2023,covid,28,< 2 anos,1,0
+2023,covid,29,15 a 49 anos,1,0
+2023,covid,29,< 2 anos,1,0
+2023,covid,31,65 anos ou +,2,2
+2023,covid,32,15 a 49 anos,1,0
+2023,covid,36,15 a 49 anos,1,0
+2023,covid,36,65 anos ou +,1,0
+2023,covid,38,< 2 anos,1,0
+2023,covid,39,65 anos ou +,1,0
+2023,covid,40,< 2 anos,2,0
+2023,covid,41,65 anos ou +,2,1
+2023,covid,42,2 a 4 anos,1,0
+2023,covid,42,50 a 64 anos,1,0
+2023,covid,43,65 anos ou +,1,1
+2023,covid,45,15 a 49 anos,1,0
+2023,covid,45,2 a 4 anos,1,0
+2023,covid,45,65 anos ou +,3,2
+2023,covid,45,< 2 anos,1,0
+2023,covid,46,50 a 64 anos,1,0
+2023,covid,46,< 2 anos,1,0
+2023,covid,47,65 anos ou +,2,0
+2023,covid,48,50 a 64 anos,1,0
+2023,covid,48,65 anos ou +,2,1
+2023,covid,48,< 2 anos,3,0
+2023,covid,49,15 a 49 anos,1,1
+2023,covid,49,50 a 64 anos,1,0
+2023,covid,49,65 anos ou +,5,2
+2023,covid,49,< 2 anos,1,0
+2023,covid,50,15 a 49 anos,1,0
+2023,covid,50,65 anos ou +,11,3
+2023,covid,50,< 2 anos,3,1
+2023,covid,50,Sem informação,1,1
+2023,covid,51,65 anos ou +,3,1
+2023,covid,51,< 2 anos,1,0
+2023,covid,52,15 a 49 anos,1,0
+2023,covid,52,65 anos ou +,5,2
+2023,covid,52,< 2 anos,2,0
+2023,vsr,1,< 2 anos,2,0
+2023,vsr,2,< 2 anos,1,0
+2023,vsr,4,< 2 anos,1,1
+2023,vsr,5,< 2 anos,1,0
+2023,vsr,8,2 a 4 anos,1,0
+2023,vsr,8,< 2 anos,1,0
+2023,vsr,9,< 2 anos,4,0
+2023,vsr,11,2 a 4 anos,1,0
+2023,vsr,11,< 2 anos,2,0
+2023,vsr,12,50 a 64 anos,1,0
+2023,vsr,12,< 2 anos,3,0
+2023,vsr,13,< 2 anos,7,1
+2023,vsr,14,2 a 4 anos,3,0
+2023,vsr,14,< 2 anos,7,0
+2023,vsr,15,65 anos ou +,1,1
+2023,vsr,15,< 2 anos,11,1
+2023,vsr,16,15 a 49 anos,2,0
+2023,vsr,16,2 a 4 anos,2,0
+2023,vsr,16,50 a 64 anos,1,0
+2023,vsr,16,< 2 anos,19,0
+2023,vsr,17,< 2 anos,9,0
+2023,vsr,18,2 a 4 anos,4,0
+2023,vsr,18,< 2 anos,20,0
+2023,vsr,19,2 a 4 anos,3,0
+2023,vsr,19,5 a 14 anos,1,0
+2023,vsr,19,< 2 anos,21,2
+2023,vsr,20,2 a 4 anos,5,0
+2023,vsr,20,< 2 anos,19,0
+2023,vsr,21,2 a 4 anos,1,0
+2023,vsr,21,65 anos ou +,1,0
+2023,vsr,21,< 2 anos,15,1
+2023,vsr,22,2 a 4 anos,1,0
+2023,vsr,22,< 2 anos,12,0
+2023,vsr,23,2 a 4 anos,2,0
+2023,vsr,23,5 a 14 anos,1,0
+2023,vsr,23,< 2 anos,14,0
+2023,vsr,24,15 a 49 anos,1,0
+2023,vsr,24,2 a 4 anos,1,0
+2023,vsr,24,5 a 14 anos,1,0
+2023,vsr,24,< 2 anos,12,1
+2023,vsr,25,2 a 4 anos,1,0
+2023,vsr,25,5 a 14 anos,1,0
+2023,vsr,25,65 anos ou +,1,1
+2023,vsr,25,< 2 anos,12,0
+2023,vsr,26,2 a 4 anos,2,0
+2023,vsr,26,50 a 64 anos,1,0
+2023,vsr,26,< 2 anos,10,0
+2023,vsr,27,< 2 anos,6,0
+2023,vsr,28,2 a 4 anos,1,0
+2023,vsr,28,< 2 anos,10,0
+2023,vsr,29,5 a 14 anos,1,0
+2023,vsr,29,< 2 anos,9,1
+2023,vsr,30,< 2 anos,7,0
+2023,vsr,31,< 2 anos,5,1
+2023,vsr,32,65 anos ou +,1,1
+2023,vsr,32,< 2 anos,2,0
+2023,vsr,33,2 a 4 anos,1,0
+2023,vsr,33,5 a 14 anos,1,0
+2023,vsr,34,< 2 anos,1,0
+2023,vsr,35,< 2 anos,1,0
+2023,vsr,39,< 2 anos,1,0
+2023,vsr,44,< 2 anos,1,0
+2023,vsr,48,< 2 anos,1,0
+2023,vsr,49,< 2 anos,1,0
+2023,vsr,50,< 2 anos,2,0
+2023,vsr,51,< 2 anos,1,0
+2024,influenza_A_total,4,65 anos ou +,1,0
+2024,influenza_A_total,7,2 a 4 anos,1,0
+2024,influenza_A_total,8,65 anos ou +,2,0
+2024,influenza_A_total,9,2 a 4 anos,1,0
+2024,influenza_A_total,9,65 anos ou +,3,0
+2024,influenza_A_total,10,50 a 64 anos,1,0
+2024,influenza_A_total,10,65 anos ou +,3,0
+2024,influenza_A_total,11,2 a 4 anos,1,0
+2024,influenza_A_total,11,5 a 14 anos,1,0
+2024,influenza_A_total,11,50 a 64 anos,3,0
+2024,influenza_A_total,11,65 anos ou +,1,0
+2024,influenza_A_total,12,15 a 49 anos,1,0
+2024,influenza_A_total,12,5 a 14 anos,1,0
+2024,influenza_A_total,12,65 anos ou +,4,0
+2024,influenza_A_total,12,< 2 anos,2,0
+2024,influenza_A_total,13,2 a 4 anos,1,0
+2024,influenza_A_total,13,< 2 anos,1,0
+2024,influenza_A_total,14,65 anos ou +,1,0
+2024,influenza_A_total,14,< 2 anos,2,0
+2024,influenza_A_total,15,65 anos ou +,1,0
+2024,influenza_A_total,16,< 2 anos,1,0
+2024,influenza_A_total,17,< 2 anos,1,0
+2024,influenza_A_total,18,15 a 49 anos,1,0
+2024,influenza_A_total,18,2 a 4 anos,1,0
+2024,influenza_A_total,18,< 2 anos,1,0
+2024,influenza_A_total,19,15 a 49 anos,1,0
+2024,influenza_A_total,19,50 a 64 anos,1,0
+2024,influenza_A_total,27,65 anos ou +,1,0
+2024,influenza_A_total,28,2 a 4 anos,1,0
+2024,influenza_A_total,30,65 anos ou +,1,0
+2024,influenza_A_total,31,5 a 14 anos,1,0
+2024,influenza_A_total,31,65 anos ou +,1,0
+2024,influenza_B_total,17,5 a 14 anos,1,0
+2024,influenza_B_total,34,15 a 49 anos,1,0
+2024,influenza_geral,4,65 anos ou +,1,0
+2024,influenza_geral,7,2 a 4 anos,1,0
+2024,influenza_geral,8,65 anos ou +,2,0
+2024,influenza_geral,9,2 a 4 anos,1,0
+2024,influenza_geral,9,65 anos ou +,3,0
+2024,influenza_geral,10,50 a 64 anos,1,0
+2024,influenza_geral,10,65 anos ou +,3,0
+2024,influenza_geral,11,2 a 4 anos,1,0
+2024,influenza_geral,11,5 a 14 anos,1,0
+2024,influenza_geral,11,50 a 64 anos,3,0
+2024,influenza_geral,11,65 anos ou +,1,0
+2024,influenza_geral,12,15 a 49 anos,1,0
+2024,influenza_geral,12,5 a 14 anos,1,0
+2024,influenza_geral,12,65 anos ou +,4,0
+2024,influenza_geral,12,< 2 anos,2,0
+2024,influenza_geral,13,2 a 4 anos,1,0
+2024,influenza_geral,13,< 2 anos,1,0
+2024,influenza_geral,14,65 anos ou +,1,0
+2024,influenza_geral,14,< 2 anos,2,1
+2024,influenza_geral,15,65 anos ou +,1,0
+2024,influenza_geral,16,< 2 anos,1,0
+2024,influenza_geral,17,5 a 14 anos,1,0
+2024,influenza_geral,17,< 2 anos,1,0
+2024,influenza_geral,18,15 a 49 anos,1,0
+2024,influenza_geral,18,2 a 4 anos,1,0
+2024,influenza_geral,18,< 2 anos,1,0
+2024,influenza_geral,19,15 a 49 anos,1,0
+2024,influenza_geral,19,50 a 64 anos,1,0
+2024,influenza_geral,27,65 anos ou +,1,0
+2024,influenza_geral,28,2 a 4 anos,1,0
+2024,influenza_geral,30,65 anos ou +,1,0
+2024,influenza_geral,31,5 a 14 anos,1,0
+2024,influenza_geral,31,65 anos ou +,1,0
+2024,influenza_geral,34,15 a 49 anos,1,0
+2024,influenza_h1n1,7,2 a 4 anos,1,0
+2024,influenza_h1n1,10,50 a 64 anos,1,0
+2024,influenza_h1n1,11,2 a 4 anos,1,0
+2024,influenza_h1n1,11,5 a 14 anos,1,0
+2024,influenza_h1n1,12,5 a 14 anos,1,0
+2024,influenza_h1n1,12,< 2 anos,1,0
+2024,influenza_h1n1,13,2 a 4 anos,1,0
+2024,influenza_h1n1,14,65 anos ou +,1,0
+2024,influenza_h1n1,14,< 2 anos,2,1
+2024,influenza_h1n1,16,< 2 anos,1,0
+2024,influenza_h1n1,18,< 2 anos,1,0
+2024,influenza_h1n1,19,15 a 49 anos,1,0
+2024,influenza_h3n2,10,65 anos ou +,1,0
+2024,influenza_h3n2,18,2 a 4 anos,1,0
+2024,influenza_h3n2,28,2 a 4 anos,1,0
+2024,srag_total,1,15 a 49 anos,1,0
+2024,srag_total,1,5 a 14 anos,4,0
+2024,srag_total,1,50 a 64 anos,3,1
+2024,srag_total,1,65 anos ou +,5,2
+2024,srag_total,1,< 2 anos,3,0
+2024,srag_total,2,15 a 49 anos,1,0
+2024,srag_total,2,2 a 4 anos,4,0
+2024,srag_total,2,65 anos ou +,5,1
+2024,srag_total,2,< 2 anos,4,0
+2024,srag_total,3,15 a 49 anos,1,0
+2024,srag_total,3,65 anos ou +,4,0
+2024,srag_total,3,< 2 anos,3,0
+2024,srag_total,4,15 a 49 anos,1,0
+2024,srag_total,4,2 a 4 anos,3,0
+2024,srag_total,4,5 a 14 anos,3,0
+2024,srag_total,4,50 a 64 anos,1,0
+2024,srag_total,4,65 anos ou +,2,0
+2024,srag_total,4,< 2 anos,4,0
+2024,srag_total,5,5 a 14 anos,1,0
+2024,srag_total,5,50 a 64 anos,2,0
+2024,srag_total,5,65 anos ou +,4,0
+2024,srag_total,5,< 2 anos,5,0
+2024,srag_total,6,15 a 49 anos,2,0
+2024,srag_total,6,2 a 4 anos,1,0
+2024,srag_total,6,5 a 14 anos,1,0
+2024,srag_total,6,65 anos ou +,6,0
+2024,srag_total,6,< 2 anos,3,0
+2024,srag_total,7,15 a 49 anos,2,0
+2024,srag_total,7,2 a 4 anos,2,0
+2024,srag_total,7,50 a 64 anos,1,0
+2024,srag_total,7,65 anos ou +,1,0
+2024,srag_total,7,< 2 anos,3,0
+2024,srag_total,8,15 a 49 anos,1,0
+2024,srag_total,8,2 a 4 anos,2,0
+2024,srag_total,8,5 a 14 anos,3,0
+2024,srag_total,8,65 anos ou +,3,0
+2024,srag_total,8,< 2 anos,5,0
+2024,srag_total,9,15 a 49 anos,2,0
+2024,srag_total,9,2 a 4 anos,5,0
+2024,srag_total,9,5 a 14 anos,5,0
+2024,srag_total,9,50 a 64 anos,2,0
+2024,srag_total,9,65 anos ou +,7,0
+2024,srag_total,9,< 2 anos,6,0
+2024,srag_total,10,15 a 49 anos,2,0
+2024,srag_total,10,2 a 4 anos,1,0
+2024,srag_total,10,5 a 14 anos,6,1
+2024,srag_total,10,50 a 64 anos,4,0
+2024,srag_total,10,65 anos ou +,3,0
+2024,srag_total,10,< 2 anos,12,0
+2024,srag_total,11,15 a 49 anos,4,0
+2024,srag_total,11,2 a 4 anos,6,0
+2024,srag_total,11,5 a 14 anos,5,0
+2024,srag_total,11,50 a 64 anos,4,0
+2024,srag_total,11,65 anos ou +,4,0
+2024,srag_total,11,< 2 anos,8,0
+2024,srag_total,12,15 a 49 anos,1,0
+2024,srag_total,12,2 a 4 anos,2,0
+2024,srag_total,12,5 a 14 anos,1,0
+2024,srag_total,12,50 a 64 anos,1,0
+2024,srag_total,12,65 anos ou +,8,0
+2024,srag_total,12,< 2 anos,19,0
+2024,srag_total,13,15 a 49 anos,1,0
+2024,srag_total,13,2 a 4 anos,5,0
+2024,srag_total,13,5 a 14 anos,2,0
+2024,srag_total,13,65 anos ou +,2,0
+2024,srag_total,13,< 2 anos,19,0
+2024,srag_total,14,15 a 49 anos,1,0
+2024,srag_total,14,2 a 4 anos,6,0
+2024,srag_total,14,5 a 14 anos,3,0
+2024,srag_total,14,50 a 64 anos,2,0
+2024,srag_total,14,65 anos ou +,2,0
+2024,srag_total,14,< 2 anos,28,3
+2024,srag_total,15,15 a 49 anos,1,0
+2024,srag_total,15,2 a 4 anos,6,0
+2024,srag_total,15,5 a 14 anos,1,0
+2024,srag_total,15,50 a 64 anos,1,0
+2024,srag_total,15,65 anos ou +,6,0
+2024,srag_total,15,< 2 anos,25,1
+2024,srag_total,16,15 a 49 anos,1,0
+2024,srag_total,16,2 a 4 anos,8,0
+2024,srag_total,16,5 a 14 anos,1,0
+2024,srag_total,16,50 a 64 anos,1,0
+2024,srag_total,16,65 anos ou +,7,0
+2024,srag_total,16,< 2 anos,39,1
+2024,srag_total,17,2 a 4 anos,6,0
+2024,srag_total,17,5 a 14 anos,4,0
+2024,srag_total,17,50 a 64 anos,2,0
+2024,srag_total,17,65 anos ou +,6,0
+2024,srag_total,17,< 2 anos,37,0
+2024,srag_total,18,15 a 49 anos,2,0
+2024,srag_total,18,2 a 4 anos,5,0
+2024,srag_total,18,5 a 14 anos,1,0
+2024,srag_total,18,65 anos ou +,3,1
+2024,srag_total,18,< 2 anos,46,0
+2024,srag_total,19,15 a 49 anos,2,0
+2024,srag_total,19,2 a 4 anos,7,0
+2024,srag_total,19,5 a 14 anos,4,0
+2024,srag_total,19,50 a 64 anos,3,0
+2024,srag_total,19,< 2 anos,36,1
+2024,srag_total,20,2 a 4 anos,6,0
+2024,srag_total,20,5 a 14 anos,1,0
+2024,srag_total,20,65 anos ou +,1,0
+2024,srag_total,20,< 2 anos,44,1
+2024,srag_total,21,15 a 49 anos,1,0
+2024,srag_total,21,2 a 4 anos,2,0
+2024,srag_total,21,5 a 14 anos,6,0
+2024,srag_total,21,50 a 64 anos,2,0
+2024,srag_total,21,65 anos ou +,3,0
+2024,srag_total,21,< 2 anos,31,0
+2024,srag_total,22,2 a 4 anos,3,0
+2024,srag_total,22,5 a 14 anos,3,0
+2024,srag_total,22,50 a 64 anos,1,0
+2024,srag_total,22,65 anos ou +,2,1
+2024,srag_total,22,< 2 anos,27,0
+2024,srag_total,23,15 a 49 anos,1,0
+2024,srag_total,23,2 a 4 anos,1,0
+2024,srag_total,23,5 a 14 anos,5,0
+2024,srag_total,23,65 anos ou +,3,0
+2024,srag_total,23,< 2 anos,17,0
+2024,srag_total,24,2 a 4 anos,4,0
+2024,srag_total,24,5 a 14 anos,5,0
+2024,srag_total,24,50 a 64 anos,1,0
+2024,srag_total,24,65 anos ou +,1,0
+2024,srag_total,24,< 2 anos,17,0
+2024,srag_total,25,15 a 49 anos,1,0
+2024,srag_total,25,2 a 4 anos,4,0
+2024,srag_total,25,50 a 64 anos,1,0
+2024,srag_total,25,65 anos ou +,4,0
+2024,srag_total,25,< 2 anos,8,0
+2024,srag_total,26,15 a 49 anos,1,0
+2024,srag_total,26,2 a 4 anos,1,0
+2024,srag_total,26,5 a 14 anos,2,0
+2024,srag_total,26,50 a 64 anos,1,0
+2024,srag_total,26,< 2 anos,21,0
+2024,srag_total,27,15 a 49 anos,1,0
+2024,srag_total,27,2 a 4 anos,4,0
+2024,srag_total,27,5 a 14 anos,3,0
+2024,srag_total,27,50 a 64 anos,2,0
+2024,srag_total,27,65 anos ou +,6,1
+2024,srag_total,27,< 2 anos,10,0
+2024,srag_total,28,2 a 4 anos,6,0
+2024,srag_total,28,5 a 14 anos,4,1
+2024,srag_total,28,50 a 64 anos,1,0
+2024,srag_total,28,65 anos ou +,1,0
+2024,srag_total,28,< 2 anos,9,0
+2024,srag_total,29,15 a 49 anos,2,0
+2024,srag_total,29,2 a 4 anos,3,0
+2024,srag_total,29,5 a 14 anos,4,0
+2024,srag_total,29,50 a 64 anos,1,0
+2024,srag_total,29,65 anos ou +,3,0
+2024,srag_total,29,< 2 anos,15,0
+2024,srag_total,30,15 a 49 anos,1,0
+2024,srag_total,30,2 a 4 anos,2,0
+2024,srag_total,30,5 a 14 anos,2,0
+2024,srag_total,30,65 anos ou +,4,0
+2024,srag_total,30,< 2 anos,7,1
+2024,srag_total,31,2 a 4 anos,2,0
+2024,srag_total,31,5 a 14 anos,6,0
+2024,srag_total,31,50 a 64 anos,1,0
+2024,srag_total,31,65 anos ou +,1,0
+2024,srag_total,31,< 2 anos,3,0
+2024,srag_total,32,15 a 49 anos,2,0
+2024,srag_total,32,2 a 4 anos,2,0
+2024,srag_total,32,5 a 14 anos,8,0
+2024,srag_total,32,50 a 64 anos,1,0
+2024,srag_total,32,< 2 anos,8,0
+2024,srag_total,33,15 a 49 anos,1,0
+2024,srag_total,33,2 a 4 anos,6,0
+2024,srag_total,33,5 a 14 anos,8,0
+2024,srag_total,33,50 a 64 anos,2,0
+2024,srag_total,33,< 2 anos,6,0
+2024,srag_total,34,15 a 49 anos,1,0
+2024,srag_total,34,2 a 4 anos,5,0
+2024,srag_total,34,5 a 14 anos,4,0
+2024,srag_total,34,65 anos ou +,1,0
+2024,srag_total,34,< 2 anos,14,0
+2024,srag_total,35,15 a 49 anos,1,0
+2024,srag_total,35,2 a 4 anos,5,0
+2024,srag_total,35,5 a 14 anos,4,0
+2024,srag_total,35,< 2 anos,17,0
+2024,srag_total,36,15 a 49 anos,2,0
+2024,srag_total,36,2 a 4 anos,6,0
+2024,srag_total,36,5 a 14 anos,7,0
+2024,srag_total,36,50 a 64 anos,2,0
+2024,srag_total,36,< 2 anos,10,0
+2024,srag_total,37,15 a 49 anos,1,0
+2024,srag_total,37,2 a 4 anos,7,0
+2024,srag_total,37,5 a 14 anos,3,0
+2024,srag_total,37,50 a 64 anos,2,0
+2024,srag_total,37,65 anos ou +,2,0
+2024,srag_total,37,< 2 anos,13,0
+2024,srag_total,38,15 a 49 anos,1,0
+2024,srag_total,38,2 a 4 anos,4,0
+2024,srag_total,38,5 a 14 anos,11,0
+2024,srag_total,38,50 a 64 anos,1,0
+2024,srag_total,38,65 anos ou +,2,0
+2024,srag_total,38,< 2 anos,14,0
+2024,srag_total,39,15 a 49 anos,1,0
+2024,srag_total,39,2 a 4 anos,3,0
+2024,srag_total,39,5 a 14 anos,3,0
+2024,srag_total,39,50 a 64 anos,2,0
+2024,srag_total,39,65 anos ou +,3,0
+2024,srag_total,39,< 2 anos,19,0
+2024,srag_total,40,2 a 4 anos,4,0
+2024,srag_total,40,5 a 14 anos,4,0
+2024,srag_total,40,< 2 anos,10,0
+2024,srag_total,41,15 a 49 anos,1,0
+2024,srag_total,41,2 a 4 anos,9,0
+2024,srag_total,41,5 a 14 anos,3,0
+2024,srag_total,41,< 2 anos,13,0
+2024,srag_total,42,15 a 49 anos,2,0
+2024,srag_total,42,2 a 4 anos,6,0
+2024,srag_total,42,5 a 14 anos,6,0
+2024,srag_total,42,50 a 64 anos,1,0
+2024,srag_total,42,65 anos ou +,1,0
+2024,srag_total,42,< 2 anos,9,0
+2024,srag_total,43,15 a 49 anos,1,0
+2024,srag_total,43,2 a 4 anos,7,0
+2024,srag_total,43,5 a 14 anos,3,0
+2024,srag_total,43,65 anos ou +,1,0
+2024,srag_total,43,< 2 anos,14,0
+2024,srag_total,44,15 a 49 anos,1,0
+2024,srag_total,44,2 a 4 anos,3,0
+2024,srag_total,44,5 a 14 anos,3,0
+2024,srag_total,44,65 anos ou +,1,0
+2024,srag_total,44,< 2 anos,12,0
+2024,srag_total,45,2 a 4 anos,6,0
+2024,srag_total,45,5 a 14 anos,7,0
+2024,srag_total,45,65 anos ou +,1,0
+2024,srag_total,45,< 2 anos,15,0
+2024,srag_total,46,2 a 4 anos,8,0
+2024,srag_total,46,5 a 14 anos,5,0
+2024,srag_total,46,50 a 64 anos,2,0
+2024,srag_total,46,65 anos ou +,3,0
+2024,srag_total,46,< 2 anos,14,0
+2024,srag_total,47,15 a 49 anos,2,0
+2024,srag_total,47,2 a 4 anos,8,0
+2024,srag_total,47,5 a 14 anos,3,0
+2024,srag_total,47,50 a 64 anos,1,0
+2024,srag_total,47,65 anos ou +,1,0
+2024,srag_total,47,< 2 anos,10,0
+2024,srag_total,48,2 a 4 anos,9,0
+2024,srag_total,48,5 a 14 anos,4,0
+2024,srag_total,48,50 a 64 anos,1,0
+2024,srag_total,48,65 anos ou +,1,0
+2024,srag_total,48,< 2 anos,7,0
+2024,srag_total,49,2 a 4 anos,4,0
+2024,srag_total,49,5 a 14 anos,2,0
+2024,srag_total,49,< 2 anos,10,0
+2024,srag_total,50,2 a 4 anos,3,0
+2024,srag_total,50,5 a 14 anos,2,0
+2024,srag_total,50,< 2 anos,5,0
+2024,srag_total,51,2 a 4 anos,2,0
+2024,srag_total,51,5 a 14 anos,5,0
+2024,srag_total,51,65 anos ou +,2,0
+2024,srag_total,51,< 2 anos,11,0
+2024,srag_total,51,Sem informação,1,0
+2024,srag_total,52,15 a 49 anos,3,0
+2024,srag_total,52,65 anos ou +,1,1
+2024,srag_total,52,< 2 anos,6,0
+2024,covid,1,50 a 64 anos,2,1
+2024,covid,1,65 anos ou +,3,2
+2024,covid,1,< 2 anos,1,0
+2024,covid,2,15 a 49 anos,1,0
+2024,covid,2,65 anos ou +,3,1
+2024,covid,2,< 2 anos,1,0
+2024,covid,3,65 anos ou +,1,0
+2024,covid,4,< 2 anos,1,0
+2024,covid,5,65 anos ou +,1,0
+2024,covid,6,15 a 49 anos,1,0
+2024,covid,6,65 anos ou +,1,0
+2024,covid,7,2 a 4 anos,1,0
+2024,covid,9,2 a 4 anos,1,0
+2024,covid,13,< 2 anos,1,0
+2024,covid,14,< 2 anos,1,0
+2024,covid,15,< 2 anos,1,0
+2024,covid,17,< 2 anos,1,0
+2024,covid,18,< 2 anos,3,0
+2024,covid,20,2 a 4 anos,1,0
+2024,covid,21,65 anos ou +,1,0
+2024,covid,21,< 2 anos,1,0
+2024,covid,22,2 a 4 anos,1,0
+2024,covid,23,65 anos ou +,2,0
+2024,covid,23,< 2 anos,2,0
+2024,covid,24,65 anos ou +,1,0
+2024,covid,25,65 anos ou +,1,0
+2024,covid,25,< 2 anos,1,0
+2024,covid,26,< 2 anos,1,0
+2024,covid,27,65 anos ou +,3,1
+2024,covid,27,< 2 anos,1,0
+2024,covid,28,< 2 anos,1,0
+2024,covid,30,65 anos ou +,1,0
+2024,covid,31,5 a 14 anos,1,0
+2024,covid,37,65 anos ou +,1,0
+2024,covid,46,50 a 64 anos,1,0
+2024,covid,47,65 anos ou +,1,0
+2024,covid,49,< 2 anos,1,0
+2024,covid,50,< 2 anos,1,0
+2024,covid,51,2 a 4 anos,1,0
+2024,covid,51,5 a 14 anos,1,0
+2024,covid,51,65 anos ou +,1,0
+2024,covid,52,15 a 49 anos,1,0
+2024,covid,52,65 anos ou +,1,1
+2024,covid,52,< 2 anos,1,0
+2024,vsr,1,< 2 anos,1,0
+2024,vsr,5,< 2 anos,1,0
+2024,vsr,8,< 2 anos,1,0
+2024,vsr,9,2 a 4 anos,1,0
+2024,vsr,9,5 a 14 anos,1,0
+2024,vsr,9,< 2 anos,2,0
+2024,vsr,10,< 2 anos,3,0
+2024,vsr,11,5 a 14 anos,1,0
+2024,vsr,11,< 2 anos,2,0
+2024,vsr,12,< 2 anos,7,0
+2024,vsr,13,2 a 4 anos,2,0
+2024,vsr,13,< 2 anos,12,0
+2024,vsr,14,2 a 4 anos,2,0
+2024,vsr,14,5 a 14 anos,3,0
+2024,vsr,14,< 2 anos,14,3
+2024,vsr,15,2 a 4 anos,5,0
+2024,vsr,15,< 2 anos,15,1
+2024,vsr,16,2 a 4 anos,6,0
+2024,vsr,16,< 2 anos,24,1
+2024,vsr,17,2 a 4 anos,3,0
+2024,vsr,17,65 anos ou +,1,0
+2024,vsr,17,< 2 anos,19,0
+2024,vsr,18,2 a 4 anos,3,0
+2024,vsr,18,5 a 14 anos,1,0
+2024,vsr,18,< 2 anos,33,0
+2024,vsr,19,2 a 4 anos,2,0
+2024,vsr,19,5 a 14 anos,2,0
+2024,vsr,19,< 2 anos,24,0
+2024,vsr,20,2 a 4 anos,4,0
+2024,vsr,20,< 2 anos,29,1
+2024,vsr,21,5 a 14 anos,2,0
+2024,vsr,21,65 anos ou +,1,0
+2024,vsr,21,< 2 anos,16,0
+2024,vsr,22,5 a 14 anos,1,0
+2024,vsr,22,< 2 anos,19,0
+2024,vsr,23,< 2 anos,6,0
+2024,vsr,24,< 2 anos,5,0
+2024,vsr,25,2 a 4 anos,1,0
+2024,vsr,25,< 2 anos,2,0
+2024,vsr,26,< 2 anos,3,0
+2024,vsr,27,< 2 anos,4,0
+2024,vsr,29,< 2 anos,1,0
+2024,vsr,30,65 anos ou +,1,0
+2024,vsr,30,< 2 anos,1,0
+2025,influenza_A_total,6,50 a 64 anos,1,0
+2025,influenza_A_total,7,< 2 anos,1,0
+2025,influenza_A_total,8,2 a 4 anos,1,0
+2025,influenza_A_total,8,65 anos ou +,1,0
+2025,influenza_A_total,9,2 a 4 anos,1,0
+2025,influenza_A_total,10,15 a 49 anos,1,0
+2025,influenza_A_total,10,5 a 14 anos,1,0
+2025,influenza_A_total,10,65 anos ou +,3,0
+2025,influenza_A_total,11,2 a 4 anos,1,0
+2025,influenza_A_total,11,< 2 anos,1,0
+2025,influenza_A_total,12,5 a 14 anos,1,0
+2025,influenza_A_total,12,50 a 64 anos,1,0
+2025,influenza_A_total,12,65 anos ou +,1,0
+2025,influenza_A_total,12,< 2 anos,1,0
+2025,influenza_A_total,13,2 a 4 anos,1,0
+2025,influenza_A_total,13,5 a 14 anos,2,0
+2025,influenza_A_total,13,65 anos ou +,2,0
+2025,influenza_A_total,13,< 2 anos,1,0
+2025,influenza_A_total,14,5 a 14 anos,2,0
+2025,influenza_A_total,14,65 anos ou +,2,0
+2025,influenza_A_total,14,< 2 anos,5,0
+2025,influenza_A_total,15,2 a 4 anos,1,0
+2025,influenza_A_total,15,65 anos ou +,3,0
+2025,influenza_A_total,15,< 2 anos,4,0
+2025,influenza_A_total,16,65 anos ou +,1,1
+2025,influenza_A_total,16,< 2 anos,5,0
+2025,influenza_A_total,17,15 a 49 anos,1,0
+2025,influenza_A_total,17,2 a 4 anos,1,0
+2025,influenza_A_total,17,5 a 14 anos,1,0
+2025,influenza_A_total,17,< 2 anos,4,0
+2025,influenza_A_total,18,5 a 14 anos,1,0
+2025,influenza_A_total,18,65 anos ou +,1,0
+2025,influenza_A_total,18,< 2 anos,1,0
+2025,influenza_A_total,19,2 a 4 anos,1,0
+2025,influenza_A_total,19,< 2 anos,1,0
+2025,influenza_A_total,20,65 anos ou +,2,0
+2025,influenza_A_total,20,< 2 anos,1,0
+2025,influenza_A_total,21,2 a 4 anos,2,0
+2025,influenza_A_total,21,5 a 14 anos,1,0
+2025,influenza_A_total,21,65 anos ou +,1,0
+2025,influenza_A_total,21,< 2 anos,1,0
+2025,influenza_A_total,22,2 a 4 anos,1,0
+2025,influenza_A_total,22,50 a 64 anos,1,0
+2025,influenza_A_total,22,65 anos ou +,1,0
+2025,influenza_A_total,22,< 2 anos,1,0
+2025,influenza_A_total,23,15 a 49 anos,1,0
+2025,influenza_A_total,23,65 anos ou +,1,0
+2025,influenza_A_total,23,< 2 anos,1,0
+2025,influenza_A_total,24,15 a 49 anos,1,0
+2025,influenza_A_total,24,50 a 64 anos,2,1
+2025,influenza_A_total,25,2 a 4 anos,1,0
+2025,influenza_A_total,25,< 2 anos,1,0
+2025,influenza_A_total,26,50 a 64 anos,1,0
+2025,influenza_A_total,26,65 anos ou +,1,0
+2025,influenza_A_total,27,50 a 64 anos,1,0
+2025,influenza_A_total,28,15 a 49 anos,2,0
+2025,influenza_A_total,28,65 anos ou +,1,0
+2025,influenza_A_total,29,65 anos ou +,1,1
+2025,influenza_A_total,29,< 2 anos,1,0
+2025,influenza_A_total,30,15 a 49 anos,1,0
+2025,influenza_A_total,30,50 a 64 anos,1,0
+2025,influenza_A_total,43,2 a 4 anos,1,0
+2025,influenza_A_total,45,15 a 49 anos,1,0
+2025,influenza_A_total,46,5 a 14 anos,1,0
+2025,influenza_A_total,47,5 a 14 anos,1,0
+2025,influenza_A_total,47,65 anos ou +,1,0
+2025,influenza_A_total,49,65 anos ou +,1,0
+2025,influenza_A_total,50,< 2 anos,1,0
+2025,influenza_A_total,51,15 a 49 anos,1,0
+2025,influenza_A_total,52,< 2 anos,1,0
+2025,influenza_B_total,23,< 2 anos,2,0
+2025,influenza_B_total,26,50 a 64 anos,1,0
+2025,influenza_B_total,30,65 anos ou +,1,0
+2025,influenza_B_total,31,15 a 49 anos,1,0
+2025,influenza_B_total,34,< 2 anos,1,0
+2025,influenza_B_total,35,< 2 anos,1,0
+2025,influenza_B_total,38,65 anos ou +,1,0
+2025,influenza_B_total,42,5 a 14 anos,1,0
+2025,influenza_B_total,43,2 a 4 anos,1,0
+2025,influenza_B_total,45,65 anos ou +,1,0
+2025,influenza_B_total,53,5 a 14 anos,1,0
+2025,influenza_geral,6,50 a 64 anos,1,0
+2025,influenza_geral,7,< 2 anos,1,0
+2025,influenza_geral,8,2 a 4 anos,1,0
+2025,influenza_geral,8,65 anos ou +,1,0
+2025,influenza_geral,9,2 a 4 anos,1,0
+2025,influenza_geral,10,15 a 49 anos,1,0
+2025,influenza_geral,10,5 a 14 anos,1,0
+2025,influenza_geral,10,65 anos ou +,3,0
+2025,influenza_geral,11,2 a 4 anos,1,0
+2025,influenza_geral,11,< 2 anos,1,0
+2025,influenza_geral,12,5 a 14 anos,1,0
+2025,influenza_geral,12,50 a 64 anos,1,0
+2025,influenza_geral,12,65 anos ou +,1,0
+2025,influenza_geral,12,< 2 anos,1,0
+2025,influenza_geral,13,2 a 4 anos,1,0
+2025,influenza_geral,13,5 a 14 anos,2,0
+2025,influenza_geral,13,65 anos ou +,2,0
+2025,influenza_geral,13,< 2 anos,1,0
+2025,influenza_geral,14,5 a 14 anos,2,0
+2025,influenza_geral,14,65 anos ou +,2,0
+2025,influenza_geral,14,< 2 anos,5,0
+2025,influenza_geral,15,2 a 4 anos,1,0
+2025,influenza_geral,15,65 anos ou +,3,0
+2025,influenza_geral,15,< 2 anos,4,0
+2025,influenza_geral,16,65 anos ou +,1,1
+2025,influenza_geral,16,< 2 anos,5,0
+2025,influenza_geral,17,15 a 49 anos,1,0
+2025,influenza_geral,17,2 a 4 anos,1,0
+2025,influenza_geral,17,5 a 14 anos,1,0
+2025,influenza_geral,17,< 2 anos,4,0
+2025,influenza_geral,18,5 a 14 anos,1,0
+2025,influenza_geral,18,65 anos ou +,1,0
+2025,influenza_geral,18,< 2 anos,1,0
+2025,influenza_geral,19,2 a 4 anos,1,0
+2025,influenza_geral,19,< 2 anos,1,0
+2025,influenza_geral,20,65 anos ou +,2,0
+2025,influenza_geral,20,< 2 anos,1,0
+2025,influenza_geral,21,2 a 4 anos,2,0
+2025,influenza_geral,21,5 a 14 anos,1,0
+2025,influenza_geral,21,65 anos ou +,1,0
+2025,influenza_geral,21,< 2 anos,1,0
+2025,influenza_geral,22,2 a 4 anos,1,0
+2025,influenza_geral,22,50 a 64 anos,1,0
+2025,influenza_geral,22,65 anos ou +,1,0
+2025,influenza_geral,22,< 2 anos,1,0
+2025,influenza_geral,23,15 a 49 anos,1,0
+2025,influenza_geral,23,65 anos ou +,1,0
+2025,influenza_geral,23,< 2 anos,3,0
+2025,influenza_geral,24,15 a 49 anos,1,0
+2025,influenza_geral,24,50 a 64 anos,2,1
+2025,influenza_geral,25,2 a 4 anos,1,0
+2025,influenza_geral,25,< 2 anos,1,0
+2025,influenza_geral,26,50 a 64 anos,2,0
+2025,influenza_geral,26,65 anos ou +,1,0
+2025,influenza_geral,27,50 a 64 anos,1,0
+2025,influenza_geral,28,15 a 49 anos,2,0
+2025,influenza_geral,28,65 anos ou +,1,0
+2025,influenza_geral,29,65 anos ou +,1,1
+2025,influenza_geral,29,< 2 anos,1,0
+2025,influenza_geral,30,15 a 49 anos,1,0
+2025,influenza_geral,30,50 a 64 anos,1,1
+2025,influenza_geral,30,65 anos ou +,1,0
+2025,influenza_geral,31,15 a 49 anos,1,0
+2025,influenza_geral,34,< 2 anos,1,0
+2025,influenza_geral,35,< 2 anos,1,0
+2025,influenza_geral,38,65 anos ou +,1,0
+2025,influenza_geral,42,5 a 14 anos,1,0
+2025,influenza_geral,43,2 a 4 anos,2,0
+2025,influenza_geral,45,15 a 49 anos,1,0
+2025,influenza_geral,45,65 anos ou +,1,0
+2025,influenza_geral,46,5 a 14 anos,1,0
+2025,influenza_geral,47,5 a 14 anos,1,0
+2025,influenza_geral,47,65 anos ou +,1,0
+2025,influenza_geral,49,65 anos ou +,1,0
+2025,influenza_geral,50,< 2 anos,1,0
+2025,influenza_geral,51,15 a 49 anos,1,0
+2025,influenza_geral,52,< 2 anos,1,0
+2025,influenza_geral,53,5 a 14 anos,1,0
+2025,influenza_h1n1,7,< 2 anos,1,0
+2025,influenza_h1n1,8,2 a 4 anos,1,0
+2025,influenza_h1n1,10,65 anos ou +,1,0
+2025,influenza_h1n1,13,5 a 14 anos,2,0
+2025,influenza_h1n1,13,< 2 anos,1,0
+2025,influenza_h1n1,14,5 a 14 anos,1,0
+2025,influenza_h1n1,14,< 2 anos,2,0
+2025,influenza_h1n1,15,2 a 4 anos,1,0
+2025,influenza_h1n1,16,65 anos ou +,1,1
+2025,influenza_h1n1,16,< 2 anos,2,0
+2025,influenza_h1n1,17,< 2 anos,1,0
+2025,influenza_h1n1,18,< 2 anos,1,0
+2025,influenza_h1n1,21,2 a 4 anos,1,0
+2025,influenza_h1n1,21,< 2 anos,1,0
+2025,influenza_h1n1,22,2 a 4 anos,1,0
+2025,influenza_h1n1,22,50 a 64 anos,1,0
+2025,influenza_h1n1,22,65 anos ou +,1,0
+2025,influenza_h1n1,22,< 2 anos,1,0
+2025,influenza_h1n1,24,50 a 64 anos,1,0
+2025,influenza_h1n1,25,< 2 anos,1,0
+2025,influenza_h1n1,26,50 a 64 anos,1,0
+2025,influenza_h1n1,26,65 anos ou +,1,0
+2025,influenza_h1n1,29,< 2 anos,1,0
+2025,influenza_h1n1,30,50 a 64 anos,1,1
+2025,influenza_h1n1,49,65 anos ou +,1,0
+2025,influenza_h3n2,9,2 a 4 anos,1,0
+2025,influenza_h3n2,11,2 a 4 anos,1,0
+2025,influenza_h3n2,11,< 2 anos,1,0
+2025,influenza_h3n2,12,5 a 14 anos,1,0
+2025,influenza_h3n2,12,< 2 anos,1,0
+2025,influenza_h3n2,13,2 a 4 anos,1,0
+2025,influenza_h3n2,14,5 a 14 anos,1,0
+2025,influenza_h3n2,14,< 2 anos,3,0
+2025,influenza_h3n2,15,< 2 anos,4,0
+2025,influenza_h3n2,17,5 a 14 anos,1,0
+2025,influenza_h3n2,17,< 2 anos,3,0
+2025,influenza_h3n2,19,2 a 4 anos,1,0
+2025,influenza_h3n2,20,< 2 anos,1,0
+2025,influenza_h3n2,21,5 a 14 anos,1,0
+2025,influenza_h3n2,23,< 2 anos,1,0
+2025,influenza_h3n2,25,2 a 4 anos,1,0
+2025,influenza_h3n2,43,2 a 4 anos,1,0
+2025,influenza_h3n2,45,15 a 49 anos,1,0
+2025,influenza_h3n2,46,5 a 14 anos,1,0
+2025,influenza_h3n2,47,5 a 14 anos,1,0
+2025,influenza_h3n2,50,< 2 anos,1,0
+2025,influenza_h3n2,52,< 2 anos,1,0
+2025,srag_total,1,2 a 4 anos,1,0
+2025,srag_total,1,65 anos ou +,7,1
+2025,srag_total,1,< 2 anos,11,0
+2025,srag_total,2,2 a 4 anos,2,0
+2025,srag_total,2,5 a 14 anos,1,0
+2025,srag_total,2,50 a 64 anos,2,0
+2025,srag_total,2,65 anos ou +,2,1
+2025,srag_total,2,< 2 anos,2,1
+2025,srag_total,3,2 a 4 anos,2,0
+2025,srag_total,3,65 anos ou +,6,3
+2025,srag_total,3,< 2 anos,4,0
+2025,srag_total,4,2 a 4 anos,2,0
+2025,srag_total,4,5 a 14 anos,1,0
+2025,srag_total,4,65 anos ou +,4,0
+2025,srag_total,4,< 2 anos,4,0
+2025,srag_total,5,50 a 64 anos,1,0
+2025,srag_total,5,< 2 anos,1,0
+2025,srag_total,6,15 a 49 anos,2,0
+2025,srag_total,6,5 a 14 anos,1,0
+2025,srag_total,6,50 a 64 anos,2,0
+2025,srag_total,6,65 anos ou +,3,2
+2025,srag_total,6,< 2 anos,4,0
+2025,srag_total,7,15 a 49 anos,1,0
+2025,srag_total,7,2 a 4 anos,3,0
+2025,srag_total,7,5 a 14 anos,3,0
+2025,srag_total,7,65 anos ou +,2,0
+2025,srag_total,7,< 2 anos,7,0
+2025,srag_total,8,2 a 4 anos,5,0
+2025,srag_total,8,5 a 14 anos,2,0
+2025,srag_total,8,50 a 64 anos,2,0
+2025,srag_total,8,65 anos ou +,1,0
+2025,srag_total,8,< 2 anos,12,0
+2025,srag_total,9,2 a 4 anos,7,0
+2025,srag_total,9,5 a 14 anos,2,0
+2025,srag_total,9,65 anos ou +,2,1
+2025,srag_total,9,< 2 anos,11,0
+2025,srag_total,10,15 a 49 anos,3,0
+2025,srag_total,10,2 a 4 anos,4,0
+2025,srag_total,10,5 a 14 anos,4,0
+2025,srag_total,10,50 a 64 anos,1,0
+2025,srag_total,10,65 anos ou +,7,0
+2025,srag_total,10,< 2 anos,11,0
+2025,srag_total,11,2 a 4 anos,6,0
+2025,srag_total,11,5 a 14 anos,5,0
+2025,srag_total,11,50 a 64 anos,2,1
+2025,srag_total,11,< 2 anos,7,0
+2025,srag_total,12,15 a 49 anos,2,1
+2025,srag_total,12,2 a 4 anos,6,1
+2025,srag_total,12,5 a 14 anos,5,0
+2025,srag_total,12,50 a 64 anos,1,0
+2025,srag_total,12,65 anos ou +,3,0
+2025,srag_total,12,< 2 anos,15,0
+2025,srag_total,13,15 a 49 anos,1,0
+2025,srag_total,13,2 a 4 anos,8,0
+2025,srag_total,13,5 a 14 anos,8,0
+2025,srag_total,13,50 a 64 anos,1,0
+2025,srag_total,13,65 anos ou +,3,0
+2025,srag_total,13,< 2 anos,15,0
+2025,srag_total,14,15 a 49 anos,1,0
+2025,srag_total,14,2 a 4 anos,3,0
+2025,srag_total,14,5 a 14 anos,8,0
+2025,srag_total,14,50 a 64 anos,3,0
+2025,srag_total,14,65 anos ou +,3,0
+2025,srag_total,14,< 2 anos,22,0
+2025,srag_total,15,15 a 49 anos,3,0
+2025,srag_total,15,2 a 4 anos,8,0
+2025,srag_total,15,5 a 14 anos,2,0
+2025,srag_total,15,50 a 64 anos,2,1
+2025,srag_total,15,65 anos ou +,8,0
+2025,srag_total,15,< 2 anos,18,0
+2025,srag_total,16,15 a 49 anos,3,0
+2025,srag_total,16,2 a 4 anos,8,0
+2025,srag_total,16,5 a 14 anos,5,0
+2025,srag_total,16,50 a 64 anos,1,0
+2025,srag_total,16,65 anos ou +,3,2
+2025,srag_total,16,< 2 anos,29,0
+2025,srag_total,17,15 a 49 anos,3,0
+2025,srag_total,17,2 a 4 anos,8,0
+2025,srag_total,17,5 a 14 anos,3,0
+2025,srag_total,17,50 a 64 anos,1,0
+2025,srag_total,17,65 anos ou +,1,1
+2025,srag_total,17,< 2 anos,16,0
+2025,srag_total,18,15 a 49 anos,2,0
+2025,srag_total,18,2 a 4 anos,13,1
+2025,srag_total,18,5 a 14 anos,7,0
+2025,srag_total,18,65 anos ou +,2,0
+2025,srag_total,18,< 2 anos,28,1
+2025,srag_total,19,15 a 49 anos,1,0
+2025,srag_total,19,2 a 4 anos,15,0
+2025,srag_total,19,5 a 14 anos,4,0
+2025,srag_total,19,< 2 anos,53,0
+2025,srag_total,20,2 a 4 anos,7,0
+2025,srag_total,20,5 a 14 anos,3,0
+2025,srag_total,20,50 a 64 anos,2,0
+2025,srag_total,20,65 anos ou +,3,0
+2025,srag_total,20,< 2 anos,39,1
+2025,srag_total,21,15 a 49 anos,1,0
+2025,srag_total,21,2 a 4 anos,9,0
+2025,srag_total,21,5 a 14 anos,2,0
+2025,srag_total,21,50 a 64 anos,2,0
+2025,srag_total,21,65 anos ou +,4,0
+2025,srag_total,21,< 2 anos,43,0
+2025,srag_total,22,2 a 4 anos,8,0
+2025,srag_total,22,5 a 14 anos,5,0
+2025,srag_total,22,50 a 64 anos,3,1
+2025,srag_total,22,65 anos ou +,1,0
+2025,srag_total,22,< 2 anos,51,4
+2025,srag_total,23,15 a 49 anos,1,0
+2025,srag_total,23,2 a 4 anos,6,0
+2025,srag_total,23,5 a 14 anos,3,0
+2025,srag_total,23,50 a 64 anos,1,0
+2025,srag_total,23,65 anos ou +,2,0
+2025,srag_total,23,< 2 anos,49,1
+2025,srag_total,24,15 a 49 anos,2,1
+2025,srag_total,24,2 a 4 anos,3,0
+2025,srag_total,24,5 a 14 anos,7,0
+2025,srag_total,24,50 a 64 anos,2,1
+2025,srag_total,24,< 2 anos,35,1
+2025,srag_total,25,15 a 49 anos,1,1
+2025,srag_total,25,2 a 4 anos,4,0
+2025,srag_total,25,5 a 14 anos,2,0
+2025,srag_total,25,< 2 anos,27,0
+2025,srag_total,26,2 a 4 anos,2,0
+2025,srag_total,26,5 a 14 anos,2,1
+2025,srag_total,26,50 a 64 anos,3,0
+2025,srag_total,26,65 anos ou +,3,1
+2025,srag_total,26,< 2 anos,22,0
+2025,srag_total,27,15 a 49 anos,1,0
+2025,srag_total,27,2 a 4 anos,2,0
+2025,srag_total,27,5 a 14 anos,4,0
+2025,srag_total,27,50 a 64 anos,2,0
+2025,srag_total,27,65 anos ou +,2,1
+2025,srag_total,27,< 2 anos,26,0
+2025,srag_total,28,15 a 49 anos,3,0
+2025,srag_total,28,2 a 4 anos,5,0
+2025,srag_total,28,5 a 14 anos,5,0
+2025,srag_total,28,50 a 64 anos,2,0
+2025,srag_total,28,65 anos ou +,2,0
+2025,srag_total,28,< 2 anos,18,0
+2025,srag_total,29,2 a 4 anos,3,0
+2025,srag_total,29,5 a 14 anos,2,0
+2025,srag_total,29,50 a 64 anos,1,0
+2025,srag_total,29,65 anos ou +,2,1
+2025,srag_total,29,< 2 anos,17,1
+2025,srag_total,30,15 a 49 anos,2,0
+2025,srag_total,30,2 a 4 anos,3,0
+2025,srag_total,30,5 a 14 anos,4,0
+2025,srag_total,30,50 a 64 anos,1,1
+2025,srag_total,30,65 anos ou +,2,0
+2025,srag_total,30,< 2 anos,16,0
+2025,srag_total,31,15 a 49 anos,3,1
+2025,srag_total,31,5 a 14 anos,2,0
+2025,srag_total,31,50 a 64 anos,2,0
+2025,srag_total,31,65 anos ou +,1,0
+2025,srag_total,31,< 2 anos,12,0
+2025,srag_total,32,2 a 4 anos,3,0
+2025,srag_total,32,5 a 14 anos,1,0
+2025,srag_total,32,65 anos ou +,2,0
+2025,srag_total,32,< 2 anos,13,0
+2025,srag_total,33,2 a 4 anos,3,0
+2025,srag_total,33,5 a 14 anos,6,0
+2025,srag_total,33,50 a 64 anos,1,0
+2025,srag_total,33,65 anos ou +,1,0
+2025,srag_total,33,< 2 anos,19,0
+2025,srag_total,34,15 a 49 anos,2,0
+2025,srag_total,34,2 a 4 anos,6,0
+2025,srag_total,34,5 a 14 anos,12,1
+2025,srag_total,34,< 2 anos,8,0
+2025,srag_total,35,15 a 49 anos,1,0
+2025,srag_total,35,2 a 4 anos,4,0
+2025,srag_total,35,5 a 14 anos,6,0
+2025,srag_total,35,< 2 anos,17,0
+2025,srag_total,36,15 a 49 anos,1,0
+2025,srag_total,36,2 a 4 anos,3,0
+2025,srag_total,36,5 a 14 anos,4,0
+2025,srag_total,36,< 2 anos,10,0
+2025,srag_total,37,15 a 49 anos,1,0
+2025,srag_total,37,2 a 4 anos,4,0
+2025,srag_total,37,5 a 14 anos,7,0
+2025,srag_total,37,50 a 64 anos,1,0
+2025,srag_total,37,65 anos ou +,5,0
+2025,srag_total,37,< 2 anos,9,0
+2025,srag_total,38,15 a 49 anos,1,0
+2025,srag_total,38,2 a 4 anos,3,0
+2025,srag_total,38,5 a 14 anos,2,0
+2025,srag_total,38,50 a 64 anos,1,0
+2025,srag_total,38,65 anos ou +,4,0
+2025,srag_total,38,< 2 anos,10,0
+2025,srag_total,39,2 a 4 anos,3,0
+2025,srag_total,39,5 a 14 anos,2,0
+2025,srag_total,39,50 a 64 anos,1,0
+2025,srag_total,39,65 anos ou +,1,1
+2025,srag_total,39,< 2 anos,9,0
+2025,srag_total,40,2 a 4 anos,3,0
+2025,srag_total,40,5 a 14 anos,3,0
+2025,srag_total,40,50 a 64 anos,1,0
+2025,srag_total,40,65 anos ou +,1,0
+2025,srag_total,40,< 2 anos,6,0
+2025,srag_total,40,Sem informação,1,1
+2025,srag_total,41,2 a 4 anos,2,0
+2025,srag_total,41,5 a 14 anos,2,0
+2025,srag_total,41,65 anos ou +,2,0
+2025,srag_total,41,< 2 anos,4,0
+2025,srag_total,42,2 a 4 anos,5,0
+2025,srag_total,42,5 a 14 anos,4,0
+2025,srag_total,42,< 2 anos,11,0
+2025,srag_total,43,2 a 4 anos,6,0
+2025,srag_total,43,5 a 14 anos,5,0
+2025,srag_total,43,50 a 64 anos,1,0
+2025,srag_total,43,< 2 anos,8,0
+2025,srag_total,44,2 a 4 anos,1,0
+2025,srag_total,44,5 a 14 anos,1,0
+2025,srag_total,44,65 anos ou +,1,0
+2025,srag_total,44,< 2 anos,12,0
+2025,srag_total,45,15 a 49 anos,1,0
+2025,srag_total,45,2 a 4 anos,2,0
+2025,srag_total,45,5 a 14 anos,3,0
+2025,srag_total,45,65 anos ou +,3,0
+2025,srag_total,45,< 2 anos,7,0
+2025,srag_total,46,15 a 49 anos,2,0
+2025,srag_total,46,2 a 4 anos,2,0
+2025,srag_total,46,5 a 14 anos,3,0
+2025,srag_total,46,< 2 anos,5,0
+2025,srag_total,47,15 a 49 anos,1,0
+2025,srag_total,47,2 a 4 anos,4,0
+2025,srag_total,47,5 a 14 anos,3,0
+2025,srag_total,47,65 anos ou +,2,1
+2025,srag_total,47,< 2 anos,16,1
+2025,srag_total,48,2 a 4 anos,5,0
+2025,srag_total,48,5 a 14 anos,1,0
+2025,srag_total,48,< 2 anos,7,0
+2025,srag_total,49,2 a 4 anos,2,0
+2025,srag_total,49,5 a 14 anos,2,0
+2025,srag_total,49,65 anos ou +,2,0
+2025,srag_total,49,< 2 anos,5,0
+2025,srag_total,50,5 a 14 anos,3,0
+2025,srag_total,50,50 a 64 anos,1,1
+2025,srag_total,50,65 anos ou +,1,0
+2025,srag_total,50,< 2 anos,9,0
+2025,srag_total,51,15 a 49 anos,1,0
+2025,srag_total,51,2 a 4 anos,3,0
+2025,srag_total,51,< 2 anos,6,0
+2025,srag_total,52,65 anos ou +,1,0
+2025,srag_total,52,< 2 anos,3,0
+2025,srag_total,53,2 a 4 anos,3,0
+2025,srag_total,53,5 a 14 anos,2,0
+2025,srag_total,53,< 2 anos,8,0
+2025,covid,1,65 anos ou +,6,1
+2025,covid,1,< 2 anos,4,0
+2025,covid,2,2 a 4 anos,1,0
+2025,covid,2,50 a 64 anos,1,0
+2025,covid,2,65 anos ou +,2,1
+2025,covid,2,< 2 anos,1,1
+2025,covid,3,65 anos ou +,5,3
+2025,covid,6,65 anos ou +,1,1
+2025,covid,11,50 a 64 anos,1,0
+2025,covid,15,65 anos ou +,1,0
+2025,covid,16,65 anos ou +,1,1
+2025,covid,18,65 anos ou +,1,0
+2025,covid,19,< 2 anos,1,0
+2025,covid,24,< 2 anos,1,0
+2025,covid,25,15 a 49 anos,1,1
+2025,covid,26,50 a 64 anos,1,0
+2025,covid,26,65 anos ou +,1,1
+2025,covid,27,65 anos ou +,1,0
+2025,covid,27,< 2 anos,1,0
+2025,covid,28,< 2 anos,2,0
+2025,covid,29,50 a 64 anos,1,0
+2025,covid,29,65 anos ou +,1,0
+2025,covid,31,50 a 64 anos,1,0
+2025,covid,36,< 2 anos,2,0
+2025,covid,37,65 anos ou +,1,0
+2025,covid,43,< 2 anos,1,0
+2025,covid,50,50 a 64 anos,1,1
+2025,vsr,9,2 a 4 anos,1,0
+2025,vsr,10,< 2 anos,1,0
+2025,vsr,11,2 a 4 anos,1,0
+2025,vsr,12,< 2 anos,1,0
+2025,vsr,13,< 2 anos,1,0
+2025,vsr,14,< 2 anos,8,0
+2025,vsr,15,2 a 4 anos,1,0
+2025,vsr,15,< 2 anos,8,0
+2025,vsr,16,2 a 4 anos,3,0
+2025,vsr,16,< 2 anos,11,0
+2025,vsr,17,2 a 4 anos,3,0
+2025,vsr,17,< 2 anos,6,0
+2025,vsr,18,2 a 4 anos,3,0
+2025,vsr,18,< 2 anos,11,0
+2025,vsr,19,2 a 4 anos,5,0
+2025,vsr,19,< 2 anos,28,0
+2025,vsr,20,< 2 anos,11,0
+2025,vsr,21,2 a 4 anos,1,0
+2025,vsr,21,5 a 14 anos,1,0
+2025,vsr,21,< 2 anos,21,0
+2025,vsr,22,2 a 4 anos,3,0
+2025,vsr,22,< 2 anos,30,2
+2025,vsr,23,2 a 4 anos,1,0
+2025,vsr,23,50 a 64 anos,1,0
+2025,vsr,23,< 2 anos,28,1
+2025,vsr,24,2 a 4 anos,1,0
+2025,vsr,24,5 a 14 anos,2,0
+2025,vsr,24,< 2 anos,22,1
+2025,vsr,25,< 2 anos,18,0
+2025,vsr,26,2 a 4 anos,2,0
+2025,vsr,26,5 a 14 anos,2,1
+2025,vsr,26,< 2 anos,13,0
+2025,vsr,27,< 2 anos,13,0
+2025,vsr,28,2 a 4 anos,1,0
+2025,vsr,28,50 a 64 anos,1,0
+2025,vsr,28,65 anos ou +,1,0
+2025,vsr,28,< 2 anos,10,0
+2025,vsr,29,2 a 4 anos,1,0
+2025,vsr,29,< 2 anos,7,0
+2025,vsr,30,< 2 anos,3,0
+2025,vsr,31,15 a 49 anos,1,0
+2025,vsr,31,< 2 anos,4,0
+2025,vsr,32,65 anos ou +,1,0
+2025,vsr,32,< 2 anos,3,0
+2025,vsr,33,< 2 anos,3,0
+2025,vsr,34,< 2 anos,2,0
+2025,vsr,35,5 a 14 anos,1,0
+2025,vsr,35,< 2 anos,5,0
+2025,vsr,36,< 2 anos,1,0
+2025,vsr,37,< 2 anos,2,0
+2025,vsr,38,< 2 anos,1,0
+2025,vsr,44,< 2 anos,2,0
+2025,vsr,45,< 2 anos,1,0
+2025,vsr,46,< 2 anos,1,0
+2025,vsr,47,< 2 anos,1,0
+2025,vsr,48,< 2 anos,2,0
+2025,vsr,49,< 2 anos,1,0
+2025,vsr,50,< 2 anos,2,0
+2025,vsr,51,< 2 anos,1,0
+2025,vsr,53,2 a 4 anos,1,0
+2025,vsr,53,< 2 anos,2,0
+2026,influenza_A_total,1,< 2 anos,1,0
+2026,influenza_A_total,5,15 a 49 anos,2,0
+2026,influenza_A_total,5,2 a 4 anos,1,0
+2026,influenza_A_total,5,5 a 14 anos,1,0
+2026,influenza_A_total,5,< 2 anos,1,0
+2026,influenza_A_total,6,15 a 49 anos,1,1
+2026,influenza_A_total,6,2 a 4 anos,2,0
+2026,influenza_A_total,6,5 a 14 anos,1,0
+2026,influenza_A_total,6,65 anos ou +,2,0
+2026,influenza_A_total,6,< 2 anos,6,0
+2026,influenza_A_total,7,15 a 49 anos,4,0
+2026,influenza_A_total,7,2 a 4 anos,2,0
+2026,influenza_A_total,7,5 a 14 anos,3,0
+2026,influenza_A_total,7,50 a 64 anos,2,0
+2026,influenza_A_total,7,65 anos ou +,9,0
+2026,influenza_A_total,7,< 2 anos,3,0
+2026,influenza_A_total,8,15 a 49 anos,1,0
+2026,influenza_A_total,8,2 a 4 anos,4,0
+2026,influenza_A_total,8,5 a 14 anos,5,0
+2026,influenza_A_total,8,50 a 64 anos,1,0
+2026,influenza_A_total,8,65 anos ou +,9,0
+2026,influenza_A_total,8,< 2 anos,5,0
+2026,influenza_A_total,9,2 a 4 anos,2,0
+2026,influenza_A_total,9,5 a 14 anos,2,0
+2026,influenza_A_total,9,50 a 64 anos,1,0
+2026,influenza_A_total,9,65 anos ou +,5,0
+2026,influenza_A_total,9,< 2 anos,6,0
+2026,influenza_A_total,10,2 a 4 anos,2,1
+2026,influenza_A_total,10,50 a 64 anos,1,0
+2026,influenza_A_total,10,65 anos ou +,4,0
+2026,influenza_A_total,10,< 2 anos,1,0
+2026,influenza_A_total,11,15 a 49 anos,1,0
+2026,influenza_A_total,11,2 a 4 anos,1,0
+2026,influenza_A_total,11,5 a 14 anos,1,0
+2026,influenza_A_total,11,65 anos ou +,5,0
+2026,influenza_A_total,11,< 2 anos,3,0
+2026,influenza_A_total,12,65 anos ou +,3,0
+2026,influenza_A_total,12,< 2 anos,1,0
+2026,influenza_A_total,13,< 2 anos,1,0
+2026,influenza_A_total,15,65 anos ou +,1,0
+2026,influenza_A_total,15,< 2 anos,1,0
+2026,influenza_A_total,26,50 a 64 anos,1,0
+2026,influenza_B_total,20,5 a 14 anos,1,0
+2026,influenza_B_total,23,15 a 49 anos,1,0
+2026,influenza_B_total,41,< 2 anos,1,0
+2026,influenza_B_total,45,5 a 14 anos,1,0
+2026,influenza_B_total,47,< 2 anos,1,0
+2026,influenza_geral,1,< 2 anos,1,0
+2026,influenza_geral,5,15 a 49 anos,2,0
+2026,influenza_geral,5,2 a 4 anos,1,0
+2026,influenza_geral,5,5 a 14 anos,1,0
+2026,influenza_geral,5,< 2 anos,1,0
+2026,influenza_geral,6,15 a 49 anos,1,1
+2026,influenza_geral,6,2 a 4 anos,2,0
+2026,influenza_geral,6,5 a 14 anos,1,0
+2026,influenza_geral,6,65 anos ou +,2,0
+2026,influenza_geral,6,< 2 anos,6,0
+2026,influenza_geral,7,15 a 49 anos,4,0
+2026,influenza_geral,7,2 a 4 anos,2,0
+2026,influenza_geral,7,5 a 14 anos,3,0
+2026,influenza_geral,7,50 a 64 anos,2,0
+2026,influenza_geral,7,65 anos ou +,9,0
+2026,influenza_geral,7,< 2 anos,3,0
+2026,influenza_geral,8,15 a 49 anos,1,0
+2026,influenza_geral,8,2 a 4 anos,4,0
+2026,influenza_geral,8,5 a 14 anos,5,0
+2026,influenza_geral,8,50 a 64 anos,1,0
+2026,influenza_geral,8,65 anos ou +,9,0
+2026,influenza_geral,8,< 2 anos,5,0
+2026,influenza_geral,9,2 a 4 anos,2,0
+2026,influenza_geral,9,5 a 14 anos,2,0
+2026,influenza_geral,9,50 a 64 anos,1,0
+2026,influenza_geral,9,65 anos ou +,5,0
+2026,influenza_geral,9,< 2 anos,6,0
+2026,influenza_geral,10,2 a 4 anos,2,1
+2026,influenza_geral,10,50 a 64 anos,1,0
+2026,influenza_geral,10,65 anos ou +,4,0
+2026,influenza_geral,10,< 2 anos,1,0
+2026,influenza_geral,11,15 a 49 anos,1,0
+2026,influenza_geral,11,2 a 4 anos,1,0
+2026,influenza_geral,11,5 a 14 anos,1,0
+2026,influenza_geral,11,65 anos ou +,5,0
+2026,influenza_geral,11,< 2 anos,3,0
+2026,influenza_geral,12,65 anos ou +,3,0
+2026,influenza_geral,12,< 2 anos,1,0
+2026,influenza_geral,13,< 2 anos,1,0
+2026,influenza_geral,15,65 anos ou +,1,0
+2026,influenza_geral,15,< 2 anos,1,0
+2026,influenza_geral,20,5 a 14 anos,1,0
+2026,influenza_geral,23,15 a 49 anos,1,0
+2026,influenza_geral,26,50 a 64 anos,1,0
+2026,influenza_geral,41,< 2 anos,1,0
+2026,influenza_geral,45,5 a 14 anos,1,0
+2026,influenza_geral,47,< 2 anos,1,0
+2026,influenza_h1n1,6,< 2 anos,2,0
+2026,influenza_h1n1,7,15 a 49 anos,1,0
+2026,influenza_h1n1,7,5 a 14 anos,1,0
+2026,influenza_h1n1,8,2 a 4 anos,1,0
+2026,influenza_h3n2,1,< 2 anos,1,0
+2026,influenza_h3n2,5,15 a 49 anos,1,0
+2026,influenza_h3n2,5,5 a 14 anos,1,0
+2026,influenza_h3n2,5,< 2 anos,1,0
+2026,influenza_h3n2,6,2 a 4 anos,2,0
+2026,influenza_h3n2,6,65 anos ou +,2,0
+2026,influenza_h3n2,6,< 2 anos,3,0
+2026,influenza_h3n2,7,15 a 49 anos,2,0
+2026,influenza_h3n2,7,2 a 4 anos,2,0
+2026,influenza_h3n2,7,5 a 14 anos,2,0
+2026,influenza_h3n2,7,65 anos ou +,1,0
+2026,influenza_h3n2,7,< 2 anos,3,0
+2026,influenza_h3n2,8,2 a 4 anos,3,0
+2026,influenza_h3n2,8,5 a 14 anos,2,0
+2026,influenza_h3n2,8,65 anos ou +,1,0
+2026,influenza_h3n2,8,< 2 anos,4,0
+2026,influenza_h3n2,9,2 a 4 anos,2,0
+2026,influenza_h3n2,9,5 a 14 anos,2,0
+2026,influenza_h3n2,9,50 a 64 anos,1,0
+2026,influenza_h3n2,9,65 anos ou +,1,0
+2026,influenza_h3n2,9,< 2 anos,6,0
+2026,influenza_h3n2,10,2 a 4 anos,2,1
+2026,influenza_h3n2,10,50 a 64 anos,1,0
+2026,influenza_h3n2,10,< 2 anos,1,0
+2026,influenza_h3n2,11,2 a 4 anos,1,0
+2026,influenza_h3n2,11,< 2 anos,1,0
+2026,influenza_h3n2,12,< 2 anos,1,0
+2026,influenza_h3n2,13,< 2 anos,1,0
+2026,influenza_h3n2,15,< 2 anos,1,0
+2026,srag_total,1,65 anos ou +,1,0
+2026,srag_total,1,< 2 anos,6,0
+2026,srag_total,2,2 a 4 anos,1,0
+2026,srag_total,2,5 a 14 anos,2,0
+2026,srag_total,2,65 anos ou +,2,0
+2026,srag_total,2,< 2 anos,3,0
+2026,srag_total,3,15 a 49 anos,1,0
+2026,srag_total,3,2 a 4 anos,2,0
+2026,srag_total,3,< 2 anos,4,0
+2026,srag_total,4,15 a 49 anos,1,0
+2026,srag_total,4,2 a 4 anos,1,0
+2026,srag_total,4,< 2 anos,8,0
+2026,srag_total,5,15 a 49 anos,3,0
+2026,srag_total,5,2 a 4 anos,1,0
+2026,srag_total,5,5 a 14 anos,2,0
+2026,srag_total,5,50 a 64 anos,2,0
+2026,srag_total,5,< 2 anos,6,0
+2026,srag_total,6,15 a 49 anos,4,1
+2026,srag_total,6,2 a 4 anos,2,0
+2026,srag_total,6,5 a 14 anos,3,0
+2026,srag_total,6,65 anos ou +,5,0
+2026,srag_total,6,< 2 anos,13,0
+2026,srag_total,7,15 a 49 anos,4,0
+2026,srag_total,7,2 a 4 anos,3,0
+2026,srag_total,7,5 a 14 anos,5,0
+2026,srag_total,7,50 a 64 anos,2,0
+2026,srag_total,7,65 anos ou +,12,0
+2026,srag_total,7,< 2 anos,20,0
+2026,srag_total,8,15 a 49 anos,2,0
+2026,srag_total,8,2 a 4 anos,11,0
+2026,srag_total,8,5 a 14 anos,6,0
+2026,srag_total,8,50 a 64 anos,1,0
+2026,srag_total,8,65 anos ou +,11,0
+2026,srag_total,8,< 2 anos,17,0
+2026,srag_total,9,2 a 4 anos,6,0
+2026,srag_total,9,5 a 14 anos,8,0
+2026,srag_total,9,50 a 64 anos,1,0
+2026,srag_total,9,65 anos ou +,13,2
+2026,srag_total,9,< 2 anos,40,0
+2026,srag_total,10,15 a 49 anos,1,0
+2026,srag_total,10,2 a 4 anos,10,1
+2026,srag_total,10,5 a 14 anos,2,0
+2026,srag_total,10,50 a 64 anos,1,0
+2026,srag_total,10,65 anos ou +,9,1
+2026,srag_total,10,< 2 anos,24,0
+2026,srag_total,11,15 a 49 anos,1,0
+2026,srag_total,11,2 a 4 anos,11,0
+2026,srag_total,11,5 a 14 anos,2,0
+2026,srag_total,11,50 a 64 anos,3,0
+2026,srag_total,11,65 anos ou +,6,0
+2026,srag_total,11,< 2 anos,29,0
+2026,srag_total,12,15 a 49 anos,3,0
+2026,srag_total,12,2 a 4 anos,6,0
+2026,srag_total,12,5 a 14 anos,1,0
+2026,srag_total,12,65 anos ou +,5,0
+2026,srag_total,12,< 2 anos,48,0
+2026,srag_total,13,2 a 4 anos,9,0
+2026,srag_total,13,5 a 14 anos,2,0
+2026,srag_total,13,50 a 64 anos,1,0
+2026,srag_total,13,65 anos ou +,2,1
+2026,srag_total,13,< 2 anos,49,0
+2026,srag_total,14,15 a 49 anos,3,0
+2026,srag_total,14,2 a 4 anos,6,0
+2026,srag_total,14,5 a 14 anos,2,0
+2026,srag_total,14,50 a 64 anos,1,1
+2026,srag_total,14,65 anos ou +,1,0
+2026,srag_total,14,< 2 anos,53,0
+2026,srag_total,15,15 a 49 anos,4,1
+2026,srag_total,15,2 a 4 anos,11,0
+2026,srag_total,15,5 a 14 anos,2,0
+2026,srag_total,15,50 a 64 anos,1,0
+2026,srag_total,15,65 anos ou +,3,0
+2026,srag_total,15,< 2 anos,49,0
+2026,srag_total,16,15 a 49 anos,1,0
+2026,srag_total,16,2 a 4 anos,2,0
+2026,srag_total,16,5 a 14 anos,2,0
+2026,srag_total,16,50 a 64 anos,3,0
+2026,srag_total,16,65 anos ou +,1,0
+2026,srag_total,16,< 2 anos,54,0
+2026,srag_total,17,15 a 49 anos,1,0
+2026,srag_total,17,2 a 4 anos,2,0
+2026,srag_total,17,5 a 14 anos,3,0
+2026,srag_total,17,65 anos ou +,2,0
+2026,srag_total,17,< 2 anos,54,1
+2026,srag_total,18,2 a 4 anos,6,0
+2026,srag_total,18,5 a 14 anos,2,0
+2026,srag_total,18,65 anos ou +,3,1
+2026,srag_total,18,< 2 anos,34,0
+2026,srag_total,19,2 a 4 anos,7,1
+2026,srag_total,19,5 a 14 anos,3,0
+2026,srag_total,19,65 anos ou +,1,0
+2026,srag_total,19,< 2 anos,29,0
+2026,srag_total,20,15 a 49 anos,1,0
+2026,srag_total,20,2 a 4 anos,7,0
+2026,srag_total,20,5 a 14 anos,5,0
+2026,srag_total,20,< 2 anos,32,0
+2026,srag_total,21,15 a 49 anos,1,0
+2026,srag_total,21,2 a 4 anos,1,0
+2026,srag_total,21,5 a 14 anos,3,0
+2026,srag_total,21,< 2 anos,25,1
+2026,srag_total,22,2 a 4 anos,3,0
+2026,srag_total,22,5 a 14 anos,3,0
+2026,srag_total,22,65 anos ou +,2,0
+2026,srag_total,22,< 2 anos,17,0
+2026,srag_total,23,15 a 49 anos,1,0
+2026,srag_total,23,2 a 4 anos,3,1
+2026,srag_total,23,5 a 14 anos,2,0
+2026,srag_total,23,65 anos ou +,1,0
+2026,srag_total,23,< 2 anos,15,0
+2026,srag_total,24,15 a 49 anos,1,0
+2026,srag_total,24,2 a 4 anos,4,0
+2026,srag_total,24,5 a 14 anos,2,0
+2026,srag_total,24,65 anos ou +,2,0
+2026,srag_total,24,< 2 anos,18,0
+2026,srag_total,25,2 a 4 anos,3,0
+2026,srag_total,25,5 a 14 anos,3,0
+2026,srag_total,25,50 a 64 anos,2,0
+2026,srag_total,25,65 anos ou +,2,0
+2026,srag_total,25,< 2 anos,15,0
+2026,srag_total,26,2 a 4 anos,3,0
+2026,srag_total,26,50 a 64 anos,1,0
+2026,srag_total,26,65 anos ou +,2,0
+2026,srag_total,26,< 2 anos,11,0
+2026,srag_total,27,2 a 4 anos,2,0
+2026,srag_total,27,< 2 anos,9,0
+2026,srag_total,28,15 a 49 anos,1,1
+2026,srag_total,28,2 a 4 anos,1,0
+2026,srag_total,28,5 a 14 anos,1,0
+2026,srag_total,28,65 anos ou +,2,0
+2026,srag_total,28,< 2 anos,14,0
+2026,srag_total,29,15 a 49 anos,1,0
+2026,srag_total,29,65 anos ou +,1,0
+2026,srag_total,29,< 2 anos,10,0
+2026,srag_total,30,2 a 4 anos,1,0
+2026,srag_total,30,65 anos ou +,2,0
+2026,srag_total,30,< 2 anos,10,0
+2026,srag_total,31,2 a 4 anos,3,0
+2026,srag_total,31,5 a 14 anos,2,0
+2026,srag_total,31,50 a 64 anos,1,0
+2026,srag_total,31,65 anos ou +,1,0
+2026,srag_total,31,< 2 anos,6,0
+2026,srag_total,32,2 a 4 anos,6,0
+2026,srag_total,32,50 a 64 anos,2,0
+2026,srag_total,32,65 anos ou +,3,0
+2026,srag_total,32,< 2 anos,7,0
+2026,srag_total,33,5 a 14 anos,4,0
+2026,srag_total,33,65 anos ou +,1,0
+2026,srag_total,33,< 2 anos,11,0
+2026,srag_total,34,15 a 49 anos,1,0
+2026,srag_total,34,2 a 4 anos,4,1
+2026,srag_total,34,50 a 64 anos,1,0
+2026,srag_total,34,65 anos ou +,2,0
+2026,srag_total,34,< 2 anos,13,0
+2026,srag_total,35,2 a 4 anos,2,0
+2026,srag_total,35,65 anos ou +,3,1
+2026,srag_total,35,< 2 anos,9,0
+2026,srag_total,36,15 a 49 anos,1,0
+2026,srag_total,36,2 a 4 anos,3,0
+2026,srag_total,36,5 a 14 anos,2,0
+2026,srag_total,36,50 a 64 anos,1,0
+2026,srag_total,36,< 2 anos,14,0
+2026,srag_total,37,5 a 14 anos,4,0
+2026,srag_total,37,50 a 64 anos,1,1
+2026,srag_total,37,< 2 anos,9,0
+2026,srag_total,38,15 a 49 anos,1,0
+2026,srag_total,38,2 a 4 anos,3,0
+2026,srag_total,38,5 a 14 anos,1,0
+2026,srag_total,38,< 2 anos,21,0
+2026,srag_total,39,2 a 4 anos,2,0
+2026,srag_total,39,5 a 14 anos,5,0
+2026,srag_total,39,65 anos ou +,2,0
+2026,srag_total,39,< 2 anos,10,0
+2026,srag_total,40,2 a 4 anos,4,0
+2026,srag_total,40,65 anos ou +,2,1
+2026,srag_total,40,< 2 anos,12,0
+2026,srag_total,41,2 a 4 anos,5,0
+2026,srag_total,41,5 a 14 anos,1,0
+2026,srag_total,41,< 2 anos,15,0
+2026,srag_total,42,2 a 4 anos,1,0
+2026,srag_total,42,5 a 14 anos,6,0
+2026,srag_total,42,65 anos ou +,1,0
+2026,srag_total,42,< 2 anos,8,0
+2026,srag_total,43,15 a 49 anos,1,0
+2026,srag_total,43,2 a 4 anos,2,0
+2026,srag_total,43,5 a 14 anos,3,0
+2026,srag_total,43,< 2 anos,7,0
+2026,srag_total,44,2 a 4 anos,3,0
+2026,srag_total,44,5 a 14 anos,2,0
+2026,srag_total,44,< 2 anos,9,0
+2026,srag_total,45,2 a 4 anos,2,0
+2026,srag_total,45,5 a 14 anos,2,0
+2026,srag_total,45,65 anos ou +,1,0
+2026,srag_total,45,< 2 anos,12,0
+2026,srag_total,46,2 a 4 anos,2,0
+2026,srag_total,46,5 a 14 anos,2,0
+2026,srag_total,46,65 anos ou +,1,0
+2026,srag_total,46,< 2 anos,8,0
+2026,srag_total,47,2 a 4 anos,1,0
+2026,srag_total,47,5 a 14 anos,1,0
+2026,srag_total,47,< 2 anos,9,0
+2026,srag_total,48,2 a 4 anos,3,0
+2026,srag_total,48,5 a 14 anos,2,0
+2026,srag_total,48,50 a 64 anos,1,0
+2026,srag_total,48,< 2 anos,2,0
+2026,covid,3,< 2 anos,1,0
+2026,covid,5,< 2 anos,1,0
+2026,covid,6,65 anos ou +,1,0
+2026,covid,7,< 2 anos,1,0
+2026,covid,8,5 a 14 anos,1,0
+2026,covid,9,65 anos ou +,1,0
+2026,covid,10,2 a 4 anos,1,0
+2026,covid,10,65 anos ou +,1,1
+2026,covid,10,< 2 anos,1,0
+2026,covid,11,< 2 anos,2,0
+2026,covid,12,65 anos ou +,1,0
+2026,covid,12,< 2 anos,1,0
+2026,covid,16,50 a 64 anos,1,0
+2026,covid,16,< 2 anos,1,0
+2026,covid,17,< 2 anos,3,0
+2026,covid,30,< 2 anos,1,0
+2026,covid,33,< 2 anos,1,0
+2026,covid,44,< 2 anos,1,0
+2026,covid,45,5 a 14 anos,1,0
+2026,vsr,1,< 2 anos,1,0
+2026,vsr,2,< 2 anos,2,0
+2026,vsr,4,< 2 anos,5,0
+2026,vsr,5,< 2 anos,2,0
+2026,vsr,6,2 a 4 anos,1,0
+2026,vsr,6,< 2 anos,4,0
+2026,vsr,7,2 a 4 anos,1,0
+2026,vsr,7,< 2 anos,12,0
+2026,vsr,8,2 a 4 anos,1,0
+2026,vsr,8,< 2 anos,4,0
+2026,vsr,9,2 a 4 anos,1,0
+2026,vsr,9,< 2 anos,18,0
+2026,vsr,10,2 a 4 anos,7,0
+2026,vsr,10,5 a 14 anos,1,0
+2026,vsr,10,< 2 anos,16,0
+2026,vsr,11,2 a 4 anos,7,0
+2026,vsr,11,< 2 anos,15,0
+2026,vsr,12,2 a 4 anos,4,0
+2026,vsr,12,< 2 anos,35,0
+2026,vsr,13,2 a 4 anos,5,0
+2026,vsr,13,5 a 14 anos,1,0
+2026,vsr,13,< 2 anos,34,0
+2026,vsr,14,2 a 4 anos,3,0
+2026,vsr,14,5 a 14 anos,1,0
+2026,vsr,14,50 a 64 anos,1,1
+2026,vsr,14,< 2 anos,35,0
+2026,vsr,15,2 a 4 anos,6,0
+2026,vsr,15,5 a 14 anos,1,0
+2026,vsr,15,65 anos ou +,1,0
+2026,vsr,15,< 2 anos,31,0
+2026,vsr,16,50 a 64 anos,1,0
+2026,vsr,16,< 2 anos,36,0
+2026,vsr,17,2 a 4 anos,2,0
+2026,vsr,17,< 2 anos,32,0
+2026,vsr,18,2 a 4 anos,3,0
+2026,vsr,18,< 2 anos,23,0
+2026,vsr,19,2 a 4 anos,2,0
+2026,vsr,19,< 2 anos,16,0
+2026,vsr,20,2 a 4 anos,3,0
+2026,vsr,20,5 a 14 anos,1,0
+2026,vsr,20,< 2 anos,16,0
+2026,vsr,21,5 a 14 anos,1,0
+2026,vsr,21,< 2 anos,10,0
+2026,vsr,22,2 a 4 anos,1,0
+2026,vsr,22,65 anos ou +,1,0
+2026,vsr,22,< 2 anos,7,0
+2026,vsr,23,5 a 14 anos,1,0
+2026,vsr,23,< 2 anos,4,0
+2026,vsr,24,2 a 4 anos,2,0
+2026,vsr,24,65 anos ou +,1,0
+2026,vsr,24,< 2 anos,6,0
+2026,vsr,25,< 2 anos,3,0
+2026,vsr,27,< 2 anos,1,0
+2026,vsr,28,< 2 anos,1,0

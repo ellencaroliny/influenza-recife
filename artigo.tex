@@ -1,0 +1,253 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fontspec,amsmath,graphicx,booktabs,enumitem,caption,float,xcolor,listings,array}
+\setmainfont{Liberation Sans}
+\setmonofont{DejaVu Sans Mono}[Scale=0.78]
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabela}
+\captionsetup{font={small,it},labelfont=bf}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlist{itemsep=2pt,topsep=2pt}
+\emergencystretch=3em \hyphenpenalty=10000 \raggedbottom
+\lstset{language=Python,basicstyle=\ttfamily,keywordstyle=\color[HTML]{007020}\bfseries,commentstyle=\color[HTML]{4F7F8F},
+ stringstyle=\color[HTML]{A0405F},columns=fullflexible,keepspaces=true,showstringspaces=false,backgroundcolor=\color[HTML]{F6F6F6},
+ frame=none,xleftmargin=4pt,aboveskip=8pt,belowskip=8pt}
+\newcommand{\Rz}{\mathcal{R}_0}
+\newcommand{\fig}[3]{\begin{figure}[H]\centering\includegraphics[width=#1\textwidth]{figuras/#2}\caption{#3}\end{figure}}
+\hypersetup{pdftitle={Modelagem Epidemiológica SIR para a Influenza A na Cidade do Recife}}
+\begin{document}
+{\LARGE\bfseries\raggedright Modelagem Epidemiológica SIR para a Influenza A na Cidade do Recife\par}
+\vspace{2pt}{\large Vacinação por faixa etária e casos graves (SRAG)\par}\vspace{6pt}
+
+\section*{1. Escolha da Doença e da Localidade}
+Para este estudo, selecionei a \textbf{Influenza A (gripe sazonal)} aplicada à cidade do \textbf{Recife (Pernambuco)}. A população é a do Censo 2022 do IBGE: $N = 1.488.920$ habitantes [1].
+
+A Influenza A é uma infecção respiratória transmitida diretamente entre pessoas por gotículas, o que se adapta bem ao modelo SIR. Além disso, o Recife é uma cidade adensada, com aumentos sazonais de vírus respiratórios.
+
+O trabalho responde a três perguntas: como um surto evolui no tempo, quanto a vacinação evita em cada faixa etária e em que período se concentram os casos graves.
+
+\section*{2. Dados Reais do Recife}
+Os casos graves vêm do \textbf{SIVEP-Gripe}, o sistema oficial do Ministério da Saúde para SRAG (síndrome respiratória aguda grave). Ele registra os casos hospitalizados e os óbitos. Usei os dados agregados que o Ministério publica por município de residência, faixa etária e semana epidemiológica de início dos sintomas [2], de 2019 até a semana 48 de 2026. O mesmo repositório traz dados do e-SUS Notifica, mas eles são só de covid-19 e não foram usados.
+
+\begin{table}[H]\centering\small
+\caption{SRAG em moradores do Recife, segundo o SIVEP-Gripe [2]. 2026 vai até a semana 48.}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+ & 2019 & 2020 & 2021 & 2022 & 2023 & 2024 & 2025 & 2026\\\midrule
+SRAG por influenza A & 35 & 64 & 205 & 73 & 23 & 44 & 96 & 109\\
+Óbitos por influenza A & 2 & 5 & 75 & 19 & 2 & 0 & 3 & 2\\
+SRAG, todas as causas & 919 & 10.645 & 12.847 & 4.462 & 2.031 & 1.381 & 1.421 & 1.345\\\bottomrule
+\end{tabular}
+
+\vspace{3pt}{\footnotesize Só entram casos com influenza A confirmada. Em 2026, 411 casos de SRAG (31\%) ficaram sem vírus identificado.}
+\end{table}
+
+\fig{1}{fig1_serie_sivep}{Casos semanais de SRAG por influenza A em moradores do Recife, de 2019 a 2026. Fonte: SIVEP-Gripe [2].}
+A gripe grave chega em surtos curtos. Os dois maiores foram o do subtipo H3N2, entre o fim de 2021 e o início de 2022, e o do início de 2026, com pico na semana 8 (fevereiro).
+
+\fig{.75}{fig2_idade_sivep}{SRAG por influenza A por 100 mil habitantes de cada idade, somando 2019 a 2026. Fontes: SIVEP-Gripe [2] e IBGE [1].}
+As maiores taxas estão nas \textbf{crianças de 0 a 4 anos} (198,9 por 100 mil) e nos \textbf{idosos de 65 anos ou mais} (140,6). Os adultos de 15 a 49 anos têm a menor taxa (12,1).
+
+\textbf{Vacinação.} Em agosto de 2026, a cobertura contra a influenza no Recife era de \textbf{44,14\%} nas crianças (6 meses a menores de 6 anos) e \textbf{43,79\%} nos idosos (60 anos ou mais). A meta é 90\% [3].
+
+\section*{3. Estrutura do Modelo e Premissas}
+\subsection*{3.1 Modelo SIR}
+A população é dividida em suscetíveis $S(t)$, infectados que transmitem $I(t)$ e removidos $R(t)$:
+\begin{equation*}
+\frac{dS}{dt} = -\frac{\beta S I}{N}, \qquad \frac{dI}{dt} = \frac{\beta S I}{N} - \gamma I, \qquad \frac{dR}{dt} = \gamma I
+\end{equation*}
+em que $\beta$ é a taxa de transmissão e $\gamma = 1/D_{inf}$ é a taxa de recuperação, sendo $D_{inf}$ o tempo médio transmitindo. O número básico de reprodução é $\Rz = \beta/\gamma$. Ele não deve ser confundido com $R(0)$, o número inicial de removidos.
+
+\subsection*{3.2 Extensão com idade, vacinação e casos graves}
+A população foi separada nas cinco faixas $i$ usadas pelo Ministério da Saúde (0–4, 5–14, 15–49, 50–64 e 65+) e ganhou o grupo $H$, dos hospitalizados com SRAG:
+\begin{align*}
+\frac{dS_i}{dt} &= -\beta S_i \frac{\sum_j I_j}{N} & \frac{dI_i}{dt} &= \beta S_i \frac{\sum_j I_j}{N} - \gamma I_i\\[4pt]
+\frac{dH_i}{dt} &= p_i\,\gamma I_i - \delta H_i & \frac{dR_i}{dt} &= (1-p_i)\,\gamma I_i + \delta H_i
+\end{align*}
+Aqui, $p_i$ é a chance de uma infecção virar um caso de SRAG notificado na idade $i$, e $1/\delta$ é o tempo médio de internação. A vacina entra no início: com cobertura $c_i$ e efetividade $e$, uma parte $c_i\,e\,N_i$ já começa protegida, em $R_i$.
+
+\subsection*{3.3 Simplificações}
+\begin{enumerate}
+\item \textbf{População fechada:} sem nascimentos, mortes por outras causas ou migração.
+\item \textbf{Mistura homogênea:} todos têm a mesma chance de contato, inclusive entre idades.
+\item \textbf{Sem latência:} quem se infecta já transmite.
+\item \textbf{Imunidade durante o surto:} quem se recupera não se reinfecta.
+\item \textbf{Taxas constantes:} $\beta$ e $\gamma$ não mudam com o tempo.
+\item \textbf{Vacinação antes do surto:} as doses já fizeram efeito no dia 0. Sem dado de cobertura para 6 a 59 anos, adotei 0\% nessas idades.
+\end{enumerate}
+
+\section*{4. Parâmetros e Calibração}
+\begin{table}[H]\centering\small
+\caption{Parâmetros e origem de cada valor.}
+\begin{tabular}{@{}>{\raggedright}p{4.6cm}>{\raggedright}p{3.9cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}\toprule
+Parâmetro & Valor & Origem\\\midrule
+População ($N$) & 1.488.920 & IBGE, Censo 2022 [1]\\
+Infectados iniciais & 10 & Hipótese\\
+Tempo transmitindo & 4 dias ($\gamma = 0{,}25$) & Hipótese, próxima da eliminação viral média de 4,8 dias [4]\\
+$\Rz$ do cenário base & 1,6 ($\beta = 0{,}40$) & Conferido com o surto de 2026 (seção 4.1)\\
+Efetividade da vacina ($e$) & 45,4\% & Contra atendimento por influenza A, Hemisfério Sul, 2025 [6]\\
+SRAG por infecção ($p_i$), por 100 mil infecções & 65 (0–4); 8 (5–14); 4 (15–49); 11 (50–64); 46 (65+) & Calibrado com o SIVEP-Gripe (seção 4.2)\\
+Tempo de internação & 7 dias ($\delta = 1/7$) & Hipótese\\\bottomrule
+\end{tabular}
+\end{table}
+O tempo é contado em dias de simulação, do dia 0 ao dia 365, e não em datas do calendário.
+
+\subsection*{4.1 Estimativa da transmissão com os surtos reais}
+Ajustei o SIR, com $\gamma = 0{,}25$, aos casos semanais dos dois surtos, por máxima verossimilhança de Poisson. Como o SIVEP só registra casos graves, o ajuste usa a forma da curva e estima o \textbf{R efetivo}, que já desconta a imunidade da população.
+\fig{1}{fig3_calibracao}{SIR ajustado aos surtos de SRAG por influenza A no Recife. O intervalo de confiança vem do perfil de verossimilhança.}
+\begin{itemize}
+\item \textbf{2026:} R efetivo de \textbf{1,58} (IC 95\%: 1,48 a 1,68). O $\Rz = 1{,}6$ do cenário base fica dentro desse intervalo.
+\item \textbf{2021–22 (H3N2):} R efetivo de \textbf{1,88} (IC 95\%: 1,80 a 1,98). O valor maior combina com uma variante nova, contra a qual havia pouca imunidade.
+\end{itemize}
+
+\subsection*{4.2 Calibração dos casos graves}
+A forma de $p_i$ segue a taxa real de SRAG por habitante em cada idade (Figura 2). O nível foi ajustado para que o cenário com a cobertura vacinal de 2026 gere os mesmos \textbf{109 casos} registrados em 2026. Assim, $p_i$ mede casos de SRAG \textbf{notificados e confirmados} para influenza A, não todos os casos graves.
+
+\section*{5. Cenário Base}
+\subsection*{5.1 Código Python}
+\begin{lstlisting}
+import numpy as np
+from scipy.integrate import odeint
+
+N, I0 = 1488920, 10
+beta, gamma = 0.40, 0.25
+t = np.linspace(0, 365, 3651)
+
+def sir(y, t, N, beta, gamma):
+    S, I, R = y
+    return -beta*S*I/N, beta*S*I/N - gamma*I, gamma*I
+
+S, I, R = odeint(sir, (N - I0, I0, 0), t, args=(N, beta, gamma)).T
+k = I.argmax()
+print(f"Pico: dia {t[k]:.1f}, {I[k]:.0f} infectados")
+\end{lstlisting}
+
+\subsection*{5.2 Resultados do pico}
+O pico ocorre quando $dI/dt = 0$, ou seja, quando os suscetíveis caem até
+\begin{equation*} S(t_{pico}) = \frac{N}{\Rz} = \frac{1.488.920}{1{,}6} = 930.575 \text{ pessoas.}\end{equation*}
+A simulação dá um valor muito próximo:
+\begin{itemize}
+\item \textbf{Momento do pico:} dia 73,5.
+\item \textbf{Suscetíveis:} 929.206 (62,4\%).
+\item \textbf{Infectados ao mesmo tempo:} 120.977 (8,1\%).
+\item \textbf{Removidos:} 438.737 (29,5\%).
+\item \textbf{Total infectado ao final:} 955.867 (64,2\%).
+\end{itemize}
+\fig{.85}{fig4_base}{Cenário base, sem vacinação ($\beta = 0{,}40$; $\gamma = 0{,}25$).}
+
+\section*{6. Variação das Taxas $\beta$ e $\gamma$}
+\begin{table}[H]\centering\small
+\caption{Comparação dos cenários, sem vacinação.}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Cenário & $\beta$ & $\gamma$ & $\Rz$ & Dia do pico & Infectados no pico & Total em 365 dias\\\midrule
+Base & 0,40 & 0,25 & 1,6 & 73,5 & 120.977 (8,1\%) & 955.867 (64,2\%)\\
+1. Taxas iguais & 0,25 & 0,25 & 1,0 & 0 & 10 & 914 (0,1\%)\\
+2. Subcrítico & 0,15 & 0,25 & 0,6 & 0 & 10 & 25 (0,0\%)\\
+3. Alta transmissão & 0,60 & 0,25 & 2,4 & 34,9 & 325.404 (21,9\%) & 1.308.161 (87,9\%)\\
+4. Transmissão reduzida & 0,30 & 0,25 & 1,2 & 183,3 & 21.943 (1,5\%) & 466.987 (31,4\%)\\
+5. Recuperação rápida & 0,40 & 0,40 & 1,0 & 0 & 10 & 1.435 (0,1\%)\\
+6. Recuperação lenta & 0,40 & 0,125 & 3,2 & 46,5 & 482.433 (32,4\%) & 1.418.278 (95,3\%)\\\bottomrule
+\end{tabular}
+\end{table}
+\begin{itemize}
+\item \textbf{Limiar:} com $\Rz \le 1$, cada infectado gera no máximo um novo caso e o surto não cresce.
+\item \textbf{Mais contágio (cenário 3):} o pico vem no dia 35 e é quase três vezes maior que o do cenário base.
+\item \textbf{Curva achatada (cenário 4):} reduzir $\beta$ de 0,40 para 0,30 diminui o pico em 82\% e o adia em 110 dias.
+\item \textbf{Infecção mais longa (cenário 6):} dobrar o tempo de transmissão dobra o $\Rz$ e gera o maior pico.
+\end{itemize}
+
+\fig{.88}{fig5_cenarios}{Seis cenários com a mesma escala. Nos cenários 1, 2 e 5, a epidemia não decola.}
+
+\section*{7. Vacinação por Faixa Etária}
+\subsection*{7.1 Código Python}
+\begin{lstlisting}
+# Ni, P: população e chance de caso grave em cada idade
+# EV = 0.454 (efetividade), DELTA = 1/7 (alta hospitalar)
+def sihr(y, t, beta):
+    S, I, H, R = y.reshape(4, -1)
+    novos = beta * S * I.sum() / N
+    return np.concatenate([-novos, novos - GAMMA*I,
+                           P*GAMMA*I - DELTA*H, (1-P)*GAMMA*I + DELTA*H])
+
+def simular(cobertura, beta=BETA):
+    protegidos = Ni * np.asarray(cobertura) * EV
+    I = I0 * Ni / N
+    S = Ni - protegidos - I
+    y0 = np.concatenate([S, I, np.zeros(5), protegidos])
+    return odeint(sihr, y0, t, args=(beta,))
+\end{lstlisting}
+O código completo está no arquivo \texttt{modelo\_influenza\_recife.py}.
+
+\subsection*{7.2 Cenários de vacinação}
+\begin{table}[H]\centering\small
+\caption{Efeito da vacinação com $\Rz = 1{,}6$. Entre parênteses, a redução em relação a ``sem vacina''.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Cenário & Vacinados & Infectados & Casos de SRAG & Pico de internados\\\midrule
+Sem vacina & 0 & 955.867 & 136 & 26\\
+Cobertura de 2026 & 159.568 & 845.507 (12\%) & 109 (20\%) & 19 (27\%)\\
+Meta de 90\% & 327.238 & 726.095 (24\%) & 82 (40\%) & 13 (52\%)\\
+90\% só em 0–4 anos & 72.852 & 905.856 (5\%) & 119 (13\%) & 22 (17\%)\\
+90\% só em 50+ anos & 412.680 & 663.751 (31\%) & 84 (38\%) & 12 (54\%)\\\bottomrule
+\end{tabular}
+
+\vspace{3pt}{\footnotesize ``Cobertura de 2026'' e ``Meta de 90\%'' vacinam crianças de 6 meses a 5 anos e idosos de 60 anos ou mais.}
+\end{table}
+\fig{.95}{fig8_evitados_idade}{Infecções e casos de SRAG evitados em cada idade, em comparação com o cenário sem vacina. As escalas são diferentes.}
+
+\textbf{Crianças e idosos.} Com a meta de 90\%, as infecções e os casos de SRAG caem 50\% tanto na faixa de 0 a 4 anos quanto na de 65 anos ou mais. Com a cobertura de 2026, a queda é de 26\% nessas duas faixas.
+
+\textbf{Quem não se vacinou.} As faixas de 15 a 49 anos também têm menos casos (16\% com a meta), porque há menos gente transmitindo. É a proteção indireta.
+
+\textbf{Quem priorizar.} Vacinar só as crianças de 0 a 4 anos evita 0,24 caso de SRAG a cada mil vacinados, o maior valor entre os cenários. A meta de 90\% evita 0,16, e vacinar só quem tem 50 anos ou mais, 0,13. Já para reduzir as infecções e o pico de internados, vacinar quem tem 50 anos ou mais é o que mais rende, porque o grupo é grande.
+
+\subsection*{7.3 Ponto em que a epidemia é evitada}
+A epidemia não cresce se os suscetíveis iniciais ficarem abaixo de $N/\Rz$. Vacinando todas as idades por igual, a cobertura necessária é
+\begin{equation*} c^{*} = \frac{1 - 1/\Rz}{e}.\end{equation*}
+\fig{.82}{fig9_ponto_critico}{População infectada conforme a cobertura. Os pontos marcam a cobertura crítica $c^{*}$.}
+Com $\Rz = 1{,}6$, seria preciso vacinar \textbf{82,6\%} de toda a população. Com $\Rz = 1{,}28$, mediana da gripe sazonal [5], bastariam \textbf{48,2\%}. Vacinar só crianças e idosos reduz o surto, mas não o impede nesses dois casos.
+
+\section*{8. Casos Graves e Hospitalização (SRAG)}
+A hospitalização é medida pelos casos que evoluem para SRAG, quadro de gripe com sinais de gravidade, como falta de ar ou baixa oxigenação.
+\fig{.85}{fig6_internados_vacina}{Pessoas internadas com SRAG por influenza A ao mesmo tempo, por cenário de vacinação ($\Rz = 1{,}6$).}
+Sem vacina, o pico é de 26 internados no dia 79, cerca de 6 dias depois do pico de infectados. Com a meta de 90\%, ele cai para 13 e passa para o dia 101.
+\fig{.85}{fig7_srag_semanal}{Novos casos de SRAG por semana e idade no modelo, com a cobertura de 2026. A linha preta mostra o surto real de 2026, com o pico alinhado ao do modelo. O período crítico reúne as semanas com pelo menos metade do valor máximo.}
+
+\subsection*{8.1 Comparação com os dados reais}
+\begin{itemize}
+\item \textbf{Período crítico:} no modelo, 65\% dos casos de SRAG ficam em quatro semanas. No Recife, 59\% dos casos de 2026 ficaram em três semanas (7 a 9), e 78\% dos casos de 2021–22 ficaram em três semanas.
+\item \textbf{Pico semanal:} o modelo chega a 21 casos por semana, e o surto real de 2026 chegou a 25.
+\item \textbf{Idade:} no modelo, as crianças de 0 a 4 anos respondem por 23\% dos casos de SRAG e os idosos de 65 anos ou mais, por 37\%. Em 2026, foram 39\% e 35\%.
+\end{itemize}
+O surto real foi um pouco mais concentrado que o modelo, e as crianças pesaram mais do que a média de 2019 a 2026 indicava. O total de 109 casos coincide por construção, porque foi usado na calibração.
+
+Com $\Rz = 1{,}28$, mediana da gripe sazonal, os casos de SRAG caem para 85 sem vacina, 61 com a cobertura de 2026 e 38 com a meta de 90\%.
+
+\section*{9. Limitações}
+\begin{enumerate}
+\item \textbf{Casos graves subnotificados:} o modelo reproduz os casos de SRAG confirmados para influenza A. Muitos casos não são testados, e 31\% da SRAG de 2026 ficou sem vírus identificado, então o total real de casos graves é maior.
+\item \textbf{Calibração com um só ano:} o nível de $p_i$ vem de 2026, e o R efetivo varia de ano para ano, de 1,58 em 2026 a 1,88 em 2021–22.
+\item \textbf{Contato entre idades:} crianças e idosos têm padrões de contato diferentes, e o modelo trata todos da mesma forma.
+\item \textbf{Diferenças entre bairros:} densidade e condições sociais variam muito no Recife.
+\item \textbf{Período de incubação:} um modelo SEIR incluiria a fase em que a pessoa está infectada, mas ainda não transmite. Ignorá-la faz o surto parecer mais rápido.
+\item \textbf{Sazonalidade:} os surtos reais começaram em épocas diferentes (dezembro em 2021, fevereiro em 2026), e o modelo usa taxas constantes.
+\item \textbf{Efetividade da vacina:} o valor usado mede proteção contra atendimento médico e foi aplicado à infecção, igual para todas as idades.
+\end{enumerate}
+
+\section*{10. Conclusão}
+Os dados do SIVEP-Gripe mostram que o surto de 2026 no Recife cresceu com R efetivo de 1,58, próximo do $\Rz = 1{,}6$ do cenário base. Nesse cenário, o surto atinge o pico perto do dia 74, com cerca de 121 mil infectados ao mesmo tempo.
+
+Com o modelo calibrado, a cobertura vacinal de 2026 reduziria os casos de SRAG em 20\%, e a meta de 90\% em crianças e idosos, em 40\%. Crianças de 0 a 4 anos e idosos têm as maiores taxas de SRAG, e vacinar as crianças pequenas é o que mais evita casos graves por dose.
+
+Os casos graves se concentram em três a quatro semanas, tanto no modelo quanto nos surtos reais, o que mostra a importância de vacinar antes do surto. Como próximos passos, recomendo um modelo SEIR com sazonalidade e contatos por idade, calibrado com vários anos de dados.
+
+\section*{Referências}
+\begingroup\small\raggedright
+\begin{enumerate}[label={[\arabic*]},leftmargin=2.2em]
+\item IBGE. Censo Demográfico 2022. População por idade reproduzida em: Prefeitura do Recife, III Relatório Detalhado Quadrimestral 2024 (versão preliminar), Quadro 9. As linhas de 40 anos ou mais estão deslocadas nesse quadro e foram realinhadas. A soma confere com o total oficial de 1.488.920.
+\item Ministério da Saúde. Dados Públicos: SIVEP-Gripe e e-SUS Notifica, dados agregados de SRAG por município de residência, faixa etária e semana epidemiológica, 2019 a 2026 (até a semana 48). Acesso em 11 dez. 2026. \url{https://gitlab.com/cgcovid/dados-publicos}
+\item Folha de Pernambuco. Recife amplia vacinação contra a influenza para todos a partir dos seis meses de idade. Ago. 2026. \url{https://www.folhape.com.br/noticias/recife-amplia-vacinacao-contra-a-influenza-para-todos-a-partir-dos/505900/}
+\item Carrat F. et al. Time lines of infection and disease in human influenza: a review of volunteer challenge studies. Am J Epidemiol, 167(7):775–785, 2008. \url{https://pubmed.ncbi.nlm.nih.gov/18230677/}
+\item Biggerstaff M. et al. Estimates of the reproduction number for seasonal, pandemic, and zoonotic influenza. BMC Infect Dis, 14:480, 2014. \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC4169819/}
+\item Russ S. et al. Interim Effectiveness Estimates of 2025 Southern Hemisphere Influenza Vaccines. MMWR, 74(36), 2025. \url{https://www.cdc.gov/mmwr/volumes/74/wr/mm7436a3.htm}
+\end{enumerate}
+\endgroup
+\end{document}
